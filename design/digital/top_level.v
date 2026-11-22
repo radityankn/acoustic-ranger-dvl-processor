@@ -14,60 +14,73 @@ module top_level #(parameter GPIO_NUMBER = 2) (
     input RX_IN_N,
     input IN_BPF,
     input IN_SCHMITT,
-    input signal_input,
-    output [2:0] pga_gain_control,
-    output [2:0] bypass_pin_control,
+    input SIGNAL_INPUT,
+    output [2:0] PGA_GAIN_CONTROL,
+    output [2:0] BYPASS_PIN_CONTROL,
 
     // input/output to GPIOs
-    output [GPIO_NUMBER-1:0] PAD_A,
-    input [GPIO_NUMBER-1:0] PAD_Y,
+    input GPIO0_IN,
+    output GPIO0_OUT,
+    input GPIO1_IN,
+    output GPIO1_OUT,
 
     //configuration for bidirectional pads
-    output [GPIO_NUMBER-1:0] PAD_CS,
-    output [GPIO_NUMBER-1:0] PAD_OE,
-    output [GPIO_NUMBER-1:0] PAD_IE,
-    output [GPIO_NUMBER-1:0] PAD_PU,
-    output [GPIO_NUMBER-1:0] PAD_PD,
-    output [GPIO_NUMBER-1:0] PAD_SL,
-    output [GPIO_NUMBER-1:0] PAD_PDRV0,
-    output [GPIO_NUMBER-1:0] PAD_PDRV1,
+    output GPIO0_CS,
+    output GPIO0_OE,
+    output GPIO0_IE,
+    output GPIO0_PU,
+    output GPIO0_PD,
+    output GPIO0_SL,
+    output GPIO0_PDRV0,
+    output GPIO0_PDRV1,
+    output GPIO1_CS,
+    output GPIO1_OE,
+    output GPIO1_IE,
+    output GPIO1_PU,
+    output GPIO1_PD,
+    output GPIO1_SL,
+    output GPIO1_PDRV0,
+    output GPIO1_PDRV1,
 
     // ports for other pin configs
     // here are compatibility pins for every pins attached
     // I2C SCL: Schmitt Trigger Digital Input, Weak PU
-    input i2c_scl_in,
-    output i2c_scl_in_pu_control,
-    output i2c_scl_in_pd_control,
+    input I2C_SCL_IN,
+    output I2C_SCL_PU,
+    output I2C_SCL_PD,
 
     // I2C SDA: Digital Bidirectional, 16 mA, Tristate, Fast Slew, Weak PU, Schmitt
-    input i2c_sda_in,                   // wire this to A pin on digital tristate pad block 
-    output i2c_sda_out_pin_ctrl,        // to OE pin on digital tristate pad block
-    output i2c_sda_out_pin_ctrl_n,      // to IE pin on digital tristate pad block
-    output i2c_sda_out_sl_control,
-    output i2c_sda_out_pd_control,
-    output i2c_sda_out_pu_control,
-    output i2c_sda_out_cs_control,
-    output [1:0] i2c_sda_out_pdrv_control,
+    input I2C_SDA_IN,                   // wire this to Y pin on digital tristate pad block 
+    output I2C_SDA_OUT,                 // wire this to A pin on digital tristate pad block 
+    output I2C_SDA_OE,                  // to OE pin on digital tristate pad block
+    output I2C_SDA_IE,                  // to IE pin on digital tristate pad block
+    output I2C_SDA_SL,
+    output I2C_SDA_PD,
+    output I2C_SDA_PU,
+    output I2C_SDA_CS,
+    output I2C_SDA_PDRV0,
+    output I2C_SDA_PDRV1,
 
     // Trigger Out: Digital Bidirectional, 16 mA, Push-Pull, Fast Slew, Weak PD
-    output trigger_signal_out,
-    output trig_out_pd_control,
-    output trig_out_pu_control,
-    output trig_out_sl_control,
-    output trig_out_cs_control,
-    output trig_out_ie_control,
-    output trig_out_oe_control,
-    output [1:0] trig_out_pdrv_control,
+    output TRIG_OUT_OUT,
+    output TRIG_OUT_PD,
+    output TRIG_OUT_PU,
+    output TRIG_OUT_SL,
+    output TRIG_OUT_CS,
+    output TRIG_OUT_IE,
+    output TRIG_OUT_OE,
+    output TRIG_OUT_PDRV0,
+    output TRIG_OUT_PDRV1,
 
     // External Clock Input: CMOS Digital Input, No PU/PD
-    input ext_clk_in,
-    output ext_clk_in_pu_control,
-    output ext_clk_in_pd_control,
+    input EXT_CLK_IN,
+    output EXT_CLK_PU,
+    output EXT_CLK_PD,
 
     // External Reset Input: Schmitt Trigger Digital Input, Weak PU
-    input ext_rst_n_in,
-    output nrst_in_pu_control,
-    output nrst_in_pd_control
+    input NRST_IN,
+    output NRST_PU,
+    output NRST_PD
 );
     
     // I2C Registers
@@ -167,23 +180,23 @@ module top_level #(parameter GPIO_NUMBER = 2) (
 
     reg [1:0] rst_buffer;
 
-    assign rst_input_internal = ~ext_rst_n_in;
+    assign rst_input_internal = ~NRST_IN;
     assign ACK_BUS = (ACK_BUS_CLIENT[0] | ACK_BUS_CLIENT[1]);
     assign RTY_BUS = (RTY_BUS_CLIENT[0] | RTY_BUS_CLIENT[1]);
     assign ERR_BUS = (ERR_BUS_CLIENT[0] | ERR_BUS_CLIENT[1]);
     assign DATA_BUS_TO_MASTER = (DATA_BUS_TO_MASTER_CLIENT[0] | DATA_BUS_TO_MASTER_CLIENT[1]);
 
-    always @(posedge ext_clk_in) begin
+    always @(posedge EXT_CLK_IN) begin
         rst_buffer[0] <= rst_input_internal;
         rst_buffer[1] <= rst_buffer[0];
     end
 
     i2c_controller #(.WIDTH(WIDTH)) i2c_module (
-        .i2c_sda_in(i2c_sda_in),
-        .i2c_sda_out_pin_ctrl(i2c_sda_out_pin_ctrl),
-        .i2c_sda_out_pin_ctrl_n(i2c_sda_out_pin_ctrl_n),
-        .i2c_scl_in(i2c_scl_in),
-        .CLK_I(ext_clk_in),
+        .i2c_sda_in(I2C_SDA_IN),
+        .i2c_sda_out_pin_ctrl(I2C_SDA_IE),
+        .i2c_sda_out_pin_ctrl_n(I2C_SDA_OE),
+        .i2c_scl_in(I2C_SCL_IN),
+        .CLK_I(EXT_CLK_IN),
         .RST_I(rst_buffer[1]),
         .ADDR_O(ADDR_BUS),
         .DAT_I(DATA_BUS_TO_MASTER),
@@ -198,25 +211,25 @@ module top_level #(parameter GPIO_NUMBER = 2) (
 
     frequency_counter #(.WIDTH(WIDTH)) tdc_module (
 		.RST_I(rst_buffer[1]),
-		.CLK_I(ext_clk_in),
+		.CLK_I(EXT_CLK_IN),
 		.ADDR_I(ADDR_BUS),
 		.DAT_I(DATA_BUS_FROM_MASTER),
 		.WE_I(WE_BUS),
 		.CYC_I(CYC_BUS),
 		.STB_I(STB_BUS),
-		.signal_input(signal_input),
-		.trigger_signal_out(trigger_signal_out),
+		.signal_input(SIGNAL_INPUT),
+		.trigger_signal_out(TRIG_OUT_OUT),
 		.DAT_O(DATA_BUS_TO_MASTER_CLIENT[0]),
 		.ERR_O(ERR_BUS_CLIENT[0]),
 		.RTY_O(RTY_BUS_CLIENT[0]),
 		.ACK_O(ACK_BUS_CLIENT[0]),
-        .pga_gain_control(pga_gain_control),
-        .bypass_pin_control(bypass_pin_control)
+        .pga_gain_control(PGA_GAIN_CONTROL),
+        .bypass_pin_control(BYPASS_PIN_CONTROL)
     );
 
     register_bank_gpio #(.WIDTH(WIDTH), .GPIO_NUMBER(2)) reg_bank (
         .RST_I(rst_buffer[1]),
-        .CLK_I(ext_clk_in),
+        .CLK_I(EXT_CLK_IN),
         .ADDR_I(ADDR_BUS),
         .DAT_I(DATA_BUS_FROM_MASTER),
         .WE_I(WE_BUS),
@@ -226,34 +239,35 @@ module top_level #(parameter GPIO_NUMBER = 2) (
         .ERR_O(ERR_BUS_CLIENT[1]),
         .RTY_O(RTY_BUS_CLIENT[1]),
         .ACK_O(ACK_BUS_CLIENT[1]),
-        .PAD_A(PAD_A),
-        .PAD_Y(PAD_Y),
-        .PAD_CS(PAD_CS),
-        .PAD_OE(PAD_OE),
-        .PAD_IE(PAD_IE),
-        .PAD_PU(PAD_PU),
-        .PAD_PD(PAD_PD),
-        .PAD_SL(PAD_SL),
-        .PAD_PDRV0(PAD_PDRV0),
-        .PAD_PDRV1(PAD_PDRV1),
-        .i2c_scl_in_pu_control(i2c_scl_in_pu_control),
-        .i2c_scl_in_pd_control(i2c_scl_in_pd_control),
-        .i2c_sda_out_sl_control(i2c_sda_out_sl_control),
-        .i2c_sda_out_pd_control(i2c_sda_out_pd_control),
-        .i2c_sda_out_pu_control(i2c_sda_out_pu_control),
-        .i2c_sda_out_cs_control(i2c_sda_out_cs_control),
-        .i2c_sda_out_pdrv_control(i2c_sda_out_pdrv_control),
-        .trig_out_pd_control(trig_out_pd_control),
-        .trig_out_pu_control(trig_out_pu_control),
-        .trig_out_sl_control(trig_out_sl_control),
-        .trig_out_cs_control(trig_out_cs_control),
-        .trig_out_ie_control(trig_out_ie_control),
-        .trig_out_oe_control(trig_out_oe_control),
-        .trig_out_pdrv_control(trig_out_pdrv_control),
-        .ext_clk_in_pu_control(ext_clk_in_pu_control),
-        .ext_clk_in_pd_control(ext_clk_in_pd_control),
-        .nrst_in_pu_control(nrst_in_pu_control),
-        .nrst_in_pd_control(nrst_in_pd_control)
+        .PAD_A({GPIO1_OUT,GPIO0_OUT}),
+        .PAD_Y({GPIO1_IN,GPIO0_IN}),
+        .PAD_CS({GPIO1_CS,GPIO0_CS}),
+        .PAD_OE({GPIO1_OE,GPIO0_OE}),
+        .PAD_IE({GPIO1_IE,GPIO0_IE}),
+        .PAD_PU({GPIO1_PU,GPIO0_PU}),
+        .PAD_PD({GPIO1_PD,GPIO0_PD}),
+        .PAD_SL({GPIO1_SL,GPIO0_SL}),
+        .PAD_PDRV0({GPIO1_PDRV0,GPIO0_PDRV0}),
+        .PAD_PDRV1({GPIO1_PDRV1,GPIO0_PDRV1}),
+        .i2c_sda_out(I2C_SDA_OUT),
+        .i2c_scl_in_pu_control(I2C_SCL_PU),
+        .i2c_scl_in_pd_control(I2C_SCL_PD),
+        .i2c_sda_out_sl_control(I2C_SDA_SL),
+        .i2c_sda_out_pd_control(I2C_SDA_PD),
+        .i2c_sda_out_pu_control(I2C_SDA_PU),
+        .i2c_sda_out_cs_control(I2C_SDA_CS),
+        .i2c_sda_out_pdrv_control({I2C_SDA_PDRV1,I2C_SDA_PDRV0}),
+        .trig_out_pd_control(TRIG_OUT_PD),
+        .trig_out_pu_control(TRIG_OUT_PU),
+        .trig_out_sl_control(TRIG_OUT_SL),
+        .trig_out_cs_control(TRIG_OUT_CS),
+        .trig_out_ie_control(TRIG_OUT_IE),
+        .trig_out_oe_control(TRIG_OUT_OE),
+        .trig_out_pdrv_control({TRIG_OUT_PDRV1,TRIG_OUT_PDRV0}),
+        .ext_clk_in_pu_control(EXT_CLK_PU),
+        .ext_clk_in_pd_control(EXT_CLK_PD),
+        .nrst_in_pu_control(NRST_PU),
+        .nrst_in_pd_control(NRST_PD)
     );
 
 endmodule

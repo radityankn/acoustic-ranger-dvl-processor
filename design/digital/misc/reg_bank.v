@@ -38,6 +38,7 @@ module register_bank_gpio #(
     output i2c_scl_in_pd_control,
 
     // I2C SDA: Digital Bidirectional, 16 mA, Tristate, Fast Slew, Weak PU, Schmitt
+    output i2c_sda_out,
     output i2c_sda_out_sl_control,
     output i2c_sda_out_pd_control,
     output i2c_sda_out_pu_control,
@@ -114,6 +115,7 @@ module register_bank_gpio #(
     assign i2c_scl_in_pd_control = 1'b0;
 
     // I2C SDA: Digital Bidirectional, 16 mA, Tristate, Fast Slew, Weak PU, Schmitt
+    assign i2c_sda_out = 1'b0;
     assign i2c_sda_out_sl_control = 1'b0;
     assign i2c_sda_out_pd_control = 1'b0;
     assign i2c_sda_out_pu_control = 1'b1;
