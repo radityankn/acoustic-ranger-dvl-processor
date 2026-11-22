@@ -1,0 +1,1650 @@
++ define_corners nom_ff_n40C_5v50
+Reading timing models for corner nom_ff_n40C_5v50…
+Reading cell library for the 'nom_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib'…
+Reading top-level netlist at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-11-22_19-36-20/52-openroad-fillinsertion/top_level.nl.v'…
+Linking design 'top_level' from netlist…
+Reading design constraints file at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint_signoff.sdc'…
+Warning: constraint_signoff.sdc line 12, current_design for other than top cell not supported.
+Warning: constraint_signoff.sdc line 24, port 'CLK_I' not found.
+Warning: constraint_signoff.sdc line 25, port 'signal_input' not found.
+Warning: constraint_signoff.sdc line 39, port 'CLK_I' not found.
+Warning: constraint_signoff.sdc line 39, port 'signal_input' not found.
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+Warning: corner.tcl line 125, virtual clock system_clock can not be propagated.
+Warning: corner.tcl line 125, virtual clock signal_clock can not be propagated.
+Reading top-level design parasitics for the 'nom_ff_n40C_5v50' corner at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-11-22_19-36-20/54-openroad-rcx/nom/top_level.nom.spef'…
+%OL_CREATE_REPORT min.rpt
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+No paths found.
+
+%OL_END_REPORT
+%OL_CREATE_REPORT max.rpt
+
+===========================================================================
+report_checks -path_delay max (Setup)
+============================================================================
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+No paths found.
+
+%OL_END_REPORT
+%OL_CREATE_REPORT checks.rpt
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+Startpoint: SIGNAL_INPUT (input port clocked by system_clock)
+Endpoint: _4046_ (rising edge-triggered flip-flop)
+Path Group: unconstrained
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                 20.000000   20.000000 ^ input external delay
+     2    0.081383    0.000000    0.000000   20.000000 ^ SIGNAL_INPUT (in)
+                                                         SIGNAL_INPUT (net)
+                      0.009142    0.003739   20.003740 ^ delaybuf_0_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.037070    0.066880    0.141814   20.145554 ^ delaybuf_0_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_0_signal_clock (net)
+                      0.066898    0.001931   20.147484 ^ delaybuf_1_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.043322    0.069932    0.154060   20.301544 ^ delaybuf_1_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_1_signal_clock (net)
+                      0.069967    0.002579   20.304123 ^ delaybuf_2_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025698    0.059775    0.147374   20.451496 ^ delaybuf_2_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_2_signal_clock (net)
+                      0.059776    0.000641   20.452139 ^ delaybuf_3_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.037069    0.066438    0.150147   20.602285 ^ delaybuf_3_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_3_signal_clock (net)
+                      0.066456    0.001931   20.604216 ^ delaybuf_4_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.037834    0.066855    0.151818   20.756035 ^ delaybuf_4_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_4_signal_clock (net)
+                      0.066873    0.001879   20.757914 ^ delaybuf_5_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023439    0.058430    0.145613   20.903526 ^ delaybuf_5_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_5_signal_clock (net)
+                      0.058431    0.000265   20.903791 ^ delaybuf_6_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.045968    0.071403    0.153406   21.057198 ^ delaybuf_6_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_6_signal_clock (net)
+                      0.071452    0.003002   21.060200 ^ delaybuf_7_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025215    0.059487    0.147409   21.207609 ^ delaybuf_7_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_7_signal_clock (net)
+                      0.059489    0.000604   21.208212 ^ delaybuf_8_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025623    0.059731    0.145274   21.353487 ^ delaybuf_8_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_8_signal_clock (net)
+                      0.059733    0.000636   21.354122 ^ delaybuf_9_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023340    0.058374    0.144155   21.498278 ^ delaybuf_9_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_9_signal_clock (net)
+                      0.058374    0.000265   21.498543 ^ delaybuf_10_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025188    0.059470    0.144876   21.643419 ^ delaybuf_10_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_10_signal_clock (net)
+                      0.059470    0.000382   21.643801 ^ delaybuf_11_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028011    0.061334    0.146436   21.790236 ^ delaybuf_11_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_11_signal_clock (net)
+                      0.061337    0.000837   21.791073 ^ delaybuf_12_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026243    0.060202    0.145967   21.937040 ^ delaybuf_12_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_12_signal_clock (net)
+                      0.060204    0.000686   21.937725 ^ delaybuf_13_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028733    0.061742    0.146878   22.084602 ^ delaybuf_13_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_13_signal_clock (net)
+                      0.061745    0.000901   22.085505 ^ delaybuf_14_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026164    0.060138    0.146006   22.231510 ^ delaybuf_14_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_14_signal_clock (net)
+                      0.060140    0.000673   22.232183 ^ delaybuf_15_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.041199    0.068747    0.151827   22.384010 ^ delaybuf_15_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_15_signal_clock (net)
+                      0.068779    0.002528   22.386538 ^ delaybuf_16_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.042189    0.069302    0.153985   22.540524 ^ delaybuf_16_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_16_signal_clock (net)
+                      0.069333    0.002441   22.542963 ^ delaybuf_17_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028375    0.061539    0.148525   22.691488 ^ delaybuf_17_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_17_signal_clock (net)
+                      0.061542    0.000874   22.692362 ^ delaybuf_18_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026535    0.060435    0.146168   22.838530 ^ delaybuf_18_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_18_signal_clock (net)
+                      0.060437    0.000709   22.839239 ^ delaybuf_19_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027215    0.060885    0.146297   22.985537 ^ delaybuf_19_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_19_signal_clock (net)
+                      0.060887    0.000764   22.986300 ^ delaybuf_20_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026108    0.060092    0.145805   23.132105 ^ delaybuf_20_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_20_signal_clock (net)
+                      0.060094    0.000677   23.132782 ^ delaybuf_21_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023976    0.058751    0.144567   23.277349 ^ delaybuf_21_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_21_signal_clock (net)
+                      0.058751    0.000300   23.277649 ^ delaybuf_22_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.030602    0.062795    0.147352   23.425001 ^ delaybuf_22_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_22_signal_clock (net)
+                      0.062800    0.001091   23.426092 ^ delaybuf_23_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026405    0.060331    0.146343   23.572435 ^ delaybuf_23_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_23_signal_clock (net)
+                      0.060333    0.000698   23.573133 ^ delaybuf_24_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.035228    0.065391    0.149496   23.722630 ^ delaybuf_24_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_24_signal_clock (net)
+                      0.065405    0.001771   23.724401 ^ delaybuf_25_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.032813    0.064036    0.149541   23.873941 ^ delaybuf_25_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_25_signal_clock (net)
+                      0.064044    0.001366   23.875307 ^ delaybuf_26_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023395    0.058406    0.145032   24.020340 ^ delaybuf_26_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_26_signal_clock (net)
+                      0.058406    0.000270   24.020611 ^ delaybuf_27_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023626    0.058543    0.144048   24.164658 ^ delaybuf_27_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_27_signal_clock (net)
+                      0.058544    0.000275   24.164934 ^ delaybuf_28_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023349    0.058380    0.143926   24.308859 ^ delaybuf_28_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_28_signal_clock (net)
+                      0.058380    0.000270   24.309130 ^ delaybuf_29_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.033054    0.064174    0.148273   24.457401 ^ delaybuf_29_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_29_signal_clock (net)
+                      0.064182    0.001350   24.458752 ^ delaybuf_30_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.030553    0.062766    0.148397   24.607149 ^ delaybuf_30_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_30_signal_clock (net)
+                      0.062771    0.001098   24.608248 ^ delaybuf_31_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027593    0.061109    0.146960   24.755207 ^ delaybuf_31_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_31_signal_clock (net)
+                      0.061110    0.000572   24.755779 ^ delaybuf_32_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027856    0.061247    0.146697   24.902475 ^ delaybuf_32_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_32_signal_clock (net)
+                      0.061250    0.000822   24.903297 ^ delaybuf_33_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.029485    0.062167    0.147395   25.050694 ^ delaybuf_33_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_33_signal_clock (net)
+                      0.062170    0.000966   25.051659 ^ delaybuf_34_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.029430    0.062135    0.147551   25.199211 ^ delaybuf_34_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_34_signal_clock (net)
+                      0.062139    0.000972   25.200182 ^ delaybuf_35_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026504    0.060410    0.146265   25.346447 ^ delaybuf_35_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_35_signal_clock (net)
+                      0.060412    0.000705   25.347153 ^ delaybuf_36_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027067    0.060800    0.146228   25.493382 ^ delaybuf_36_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_36_signal_clock (net)
+                      0.060802    0.000748   25.494129 ^ delaybuf_37_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023509    0.058474    0.144457   25.638586 ^ delaybuf_37_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_37_signal_clock (net)
+                      0.058474    0.000265   25.638849 ^ delaybuf_38_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026226    0.060191    0.145452   25.784302 ^ delaybuf_38_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_38_signal_clock (net)
+                      0.060192    0.000453   25.784754 ^ delaybuf_39_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024159    0.058862    0.144636   25.929392 ^ delaybuf_39_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_39_signal_clock (net)
+                      0.058863    0.000519   25.929909 ^ delaybuf_40_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026397    0.060326    0.145564   26.075474 ^ delaybuf_40_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_40_signal_clock (net)
+                      0.060327    0.000696   26.076170 ^ delaybuf_41_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027878    0.061259    0.146549   26.222719 ^ delaybuf_41_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_41_signal_clock (net)
+                      0.061261    0.000815   26.223534 ^ delaybuf_42_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025764    0.059815    0.145695   26.369230 ^ delaybuf_42_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_42_signal_clock (net)
+                      0.059817    0.000647   26.369877 ^ delaybuf_43_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028198    0.061440    0.146583   26.516459 ^ delaybuf_43_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_43_signal_clock (net)
+                      0.061443    0.000849   26.517307 ^ delaybuf_44_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025641    0.059742    0.145665   26.662973 ^ delaybuf_44_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_44_signal_clock (net)
+                      0.059744    0.000639   26.663612 ^ delaybuf_45_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027736    0.061179    0.146379   26.809992 ^ delaybuf_45_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_45_signal_clock (net)
+                      0.061182    0.000801   26.810793 ^ delaybuf_46_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025978    0.059987    0.145794   26.956587 ^ delaybuf_46_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_46_signal_clock (net)
+                      0.059989    0.000664   26.957251 ^ delaybuf_47_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024219    0.058895    0.144677   27.101929 ^ delaybuf_47_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_47_signal_clock (net)
+                      0.058895    0.000311   27.102240 ^ delaybuf_48_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.031318    0.063193    0.147621   27.249861 ^ delaybuf_48_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_48_signal_clock (net)
+                      0.063201    0.001409   27.251268 ^ delaybuf_49_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023506    0.058471    0.144926   27.396194 ^ delaybuf_49_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_49_signal_clock (net)
+                      0.058472    0.000274   27.396467 ^ delaybuf_50_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027015    0.060768    0.145818   27.542286 ^ delaybuf_50_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_50_signal_clock (net)
+                      0.060770    0.000760   27.543045 ^ delaybuf_51_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027978    0.061316    0.146677   27.689724 ^ delaybuf_51_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_51_signal_clock (net)
+                      0.061318    0.000824   27.690548 ^ delaybuf_52_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027901    0.061272    0.146752   27.837299 ^ delaybuf_52_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_52_signal_clock (net)
+                      0.061274    0.000830   27.838129 ^ delaybuf_53_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026447    0.060365    0.146066   27.984196 ^ delaybuf_53_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_53_signal_clock (net)
+                      0.060367    0.000695   27.984890 ^ delaybuf_54_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027649    0.061131    0.146468   28.131357 ^ delaybuf_54_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_54_signal_clock (net)
+                      0.061134    0.000798   28.132154 ^ delaybuf_55_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025724    0.059791    0.145651   28.277805 ^ delaybuf_55_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_55_signal_clock (net)
+                      0.059793    0.000645   28.278450 ^ delaybuf_56_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.022978    0.058159    0.143975   28.422426 ^ delaybuf_56_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_56_signal_clock (net)
+                      0.058159    0.000233   28.422659 ^ delaybuf_57_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.029328    0.062078    0.146725   28.569384 ^ delaybuf_57_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_57_signal_clock (net)
+                      0.062082    0.000940   28.570324 ^ delaybuf_58_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026597    0.060484    0.146308   28.716631 ^ delaybuf_58_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_58_signal_clock (net)
+                      0.060486    0.000709   28.717340 ^ delaybuf_59_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028575    0.061653    0.146867   28.864208 ^ delaybuf_59_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_59_signal_clock (net)
+                      0.061655    0.000897   28.865105 ^ delaybuf_60_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025950    0.059964    0.145874   29.010979 ^ delaybuf_60_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_60_signal_clock (net)
+                      0.059966    0.000655   29.011635 ^ delaybuf_61_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024007    0.058770    0.144560   29.156195 ^ delaybuf_61_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_61_signal_clock (net)
+                      0.058770    0.000298   29.156492 ^ delaybuf_62_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.031712    0.063420    0.147816   29.304310 ^ delaybuf_62_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_62_signal_clock (net)
+                      0.063426    0.001174   29.305483 ^ delaybuf_63_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023419    0.058419    0.144924   29.450407 ^ delaybuf_63_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_63_signal_clock (net)
+                      0.058420    0.000265   29.450672 ^ delaybuf_64_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026429    0.060358    0.145551   29.596224 ^ delaybuf_64_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_64_signal_clock (net)
+                      0.060359    0.000467   29.596691 ^ delaybuf_65_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025081    0.059410    0.145157   29.741848 ^ delaybuf_65_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_65_signal_clock (net)
+                      0.059411    0.000592   29.742439 ^ delaybuf_66_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024998    0.059357    0.144979   29.887419 ^ delaybuf_66_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_66_signal_clock (net)
+                      0.059358    0.000369   29.887787 ^ delaybuf_67_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026643    0.060520    0.145796   30.033583 ^ delaybuf_67_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_67_signal_clock (net)
+                      0.060522    0.000714   30.034298 ^ delaybuf_68_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026026    0.060026    0.145690   30.179987 ^ delaybuf_68_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_68_signal_clock (net)
+                      0.060028    0.000668   30.180655 ^ delaybuf_69_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027462    0.061025    0.146322   30.326977 ^ delaybuf_69_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_69_signal_clock (net)
+                      0.061027    0.000778   30.327755 ^ delaybuf_70_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026439    0.060358    0.146009   30.473764 ^ delaybuf_70_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_70_signal_clock (net)
+                      0.060360    0.000714   30.474480 ^ delaybuf_71_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023074    0.058215    0.144137   30.618616 ^ delaybuf_71_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_71_signal_clock (net)
+                      0.058216    0.000242   30.618858 ^ delaybuf_72_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.029916    0.062410    0.146976   30.765833 ^ delaybuf_72_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_72_signal_clock (net)
+                      0.062413    0.000988   30.766821 ^ delaybuf_73_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025927    0.059945    0.146009   30.912830 ^ delaybuf_73_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_73_signal_clock (net)
+                      0.059947    0.000657   30.913488 ^ delaybuf_74_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026922    0.060712    0.146059   31.059547 ^ delaybuf_74_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_74_signal_clock (net)
+                      0.060714    0.000739   31.060286 ^ delaybuf_75_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023801    0.058647    0.144595   31.204882 ^ delaybuf_75_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_75_signal_clock (net)
+                      0.058647    0.000284   31.205166 ^ delaybuf_76_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026108    0.060094    0.145423   31.350588 ^ delaybuf_76_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_76_signal_clock (net)
+                      0.060095    0.000444   31.351032 ^ delaybuf_77_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024138    0.058847    0.144656   31.495689 ^ delaybuf_77_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_77_signal_clock (net)
+                      0.058847    0.000309   31.495998 ^ delaybuf_78_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025232    0.059496    0.144990   31.640987 ^ delaybuf_78_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_78_signal_clock (net)
+                      0.059497    0.000398   31.641386 ^ delaybuf_79_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.029767    0.062324    0.147157   31.788542 ^ delaybuf_79_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_79_signal_clock (net)
+                      0.062328    0.001005   31.789547 ^ delaybuf_80_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027993    0.061325    0.146997   31.936544 ^ delaybuf_80_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_80_signal_clock (net)
+                      0.061327    0.000806   31.937351 ^ delaybuf_81_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026519    0.060423    0.146116   32.083466 ^ delaybuf_81_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_81_signal_clock (net)
+                      0.060424    0.000714   32.084183 ^ delaybuf_82_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028081    0.061374    0.146656   32.230839 ^ delaybuf_82_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_82_signal_clock (net)
+                      0.061377    0.000835   32.231674 ^ delaybuf_83_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026113    0.060097    0.145906   32.377579 ^ delaybuf_83_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_83_signal_clock (net)
+                      0.060099    0.000675   32.378254 ^ delaybuf_84_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.022944    0.058139    0.144016   32.522270 ^ delaybuf_84_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_84_signal_clock (net)
+                      0.058139    0.000231   32.522503 ^ delaybuf_85_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028575    0.061653    0.146407   32.668907 ^ delaybuf_85_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_85_signal_clock (net)
+                      0.061655    0.000892   32.669800 ^ delaybuf_86_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025750    0.059807    0.145764   32.815563 ^ delaybuf_86_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_86_signal_clock (net)
+                      0.059809    0.000647   32.816212 ^ delaybuf_87_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028511    0.061618    0.146713   32.962925 ^ delaybuf_87_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_87_signal_clock (net)
+                      0.061620    0.000885   32.963810 ^ delaybuf_88_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023382    0.058398    0.144549   33.108356 ^ delaybuf_88_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_88_signal_clock (net)
+                      0.058398    0.000263   33.108620 ^ delaybuf_89_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026138    0.060119    0.145388   33.254009 ^ delaybuf_89_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_89_signal_clock (net)
+                      0.060120    0.000455   33.254463 ^ delaybuf_90_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024133    0.058844    0.144659   33.399124 ^ delaybuf_90_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_90_signal_clock (net)
+                      0.058844    0.000302   33.399426 ^ delaybuf_91_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026396    0.060325    0.145562   33.544987 ^ delaybuf_91_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_91_signal_clock (net)
+                      0.060326    0.000693   33.545681 ^ delaybuf_92_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023525    0.058483    0.144372   33.690052 ^ delaybuf_92_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_92_signal_clock (net)
+                      0.058483    0.000274   33.690323 ^ delaybuf_93_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027485    0.061037    0.146024   33.836349 ^ delaybuf_93_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_93_signal_clock (net)
+                      0.061039    0.000799   33.837147 ^ delaybuf_94_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028970    0.061884    0.147189   33.984337 ^ delaybuf_94_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_94_signal_clock (net)
+                      0.061886    0.000689   33.985027 ^ delaybuf_95_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027727    0.061175    0.146795   34.131821 ^ delaybuf_95_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_95_signal_clock (net)
+                      0.061177    0.000814   34.132633 ^ delaybuf_96_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025208    0.059490    0.145331   34.277966 ^ delaybuf_96_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_96_signal_clock (net)
+                      0.059493    0.000831   34.278797 ^ delaybuf_97_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028377    0.061529    0.146503   34.425301 ^ delaybuf_97_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_97_signal_clock (net)
+                      0.061536    0.001325   34.426624 ^ delaybuf_98_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025912    0.059933    0.145828   34.572453 ^ delaybuf_98_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_98_signal_clock (net)
+                      0.059935    0.000657   34.573109 ^ delaybuf_99_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027811    0.061222    0.146450   34.719559 ^ delaybuf_99_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_99_signal_clock (net)
+                      0.061224    0.000806   34.720367 ^ delaybuf_100_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025516    0.059668    0.145555   34.865921 ^ delaybuf_100_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_100_signal_clock (net)
+                      0.059670    0.000632   34.866554 ^ delaybuf_101_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028194    0.061448    0.146603   35.013157 ^ delaybuf_101_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_101_signal_clock (net)
+                      0.061449    0.000618   35.013775 ^ delaybuf_102_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.031328    0.063204    0.148187   35.161961 ^ delaybuf_102_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_102_signal_clock (net)
+                      0.063210    0.001140   35.163101 ^ delaybuf_103_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025665    0.059756    0.146027   35.309128 ^ delaybuf_103_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_103_signal_clock (net)
+                      0.059758    0.000636   35.309765 ^ delaybuf_104_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024309    0.058949    0.144677   35.454441 ^ delaybuf_104_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_104_signal_clock (net)
+                      0.058949    0.000327   35.454769 ^ delaybuf_105_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025378    0.059582    0.145089   35.599857 ^ delaybuf_105_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_105_signal_clock (net)
+                      0.059583    0.000394   35.600254 ^ delaybuf_106_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028571    0.061651    0.146688   35.746941 ^ delaybuf_106_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_106_signal_clock (net)
+                      0.061654    0.000878   35.747818 ^ delaybuf_107_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027677    0.061146    0.146727   35.894547 ^ delaybuf_107_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_107_signal_clock (net)
+                      0.061148    0.000803   35.895348 ^ delaybuf_108_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027565    0.061083    0.146585   36.041935 ^ delaybuf_108_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_108_signal_clock (net)
+                      0.061085    0.000774   36.042709 ^ delaybuf_109_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023111    0.058237    0.144301   36.187008 ^ delaybuf_109_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_109_signal_clock (net)
+                      0.058237    0.000242   36.187248 ^ delaybuf_110_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028721    0.061735    0.146485   36.333736 ^ delaybuf_110_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_110_signal_clock (net)
+                      0.061738    0.000892   36.334625 ^ delaybuf_111_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026927    0.060716    0.146418   36.481045 ^ delaybuf_111_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_111_signal_clock (net)
+                      0.060718    0.000739   36.481785 ^ delaybuf_112_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027362    0.060959    0.146365   36.628147 ^ delaybuf_112_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_112_signal_clock (net)
+                      0.060963    0.001034   36.629181 ^ delaybuf_113_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027329    0.060950    0.146450   36.775631 ^ delaybuf_113_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_113_signal_clock (net)
+                      0.060952    0.000789   36.776421 ^ delaybuf_114_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028897    0.061843    0.147139   36.923561 ^ delaybuf_114_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_114_signal_clock (net)
+                      0.061844    0.000671   36.924232 ^ delaybuf_115_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027756    0.061183    0.146752   37.070984 ^ delaybuf_115_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_115_signal_clock (net)
+                      0.061187    0.001062   37.072044 ^ delaybuf_116_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024046    0.058792    0.144819   37.216866 ^ delaybuf_116_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_116_signal_clock (net)
+                      0.058792    0.000298   37.217163 ^ delaybuf_117_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025002    0.059359    0.144858   37.362022 ^ delaybuf_117_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_117_signal_clock (net)
+                      0.059360    0.000369   37.362392 ^ delaybuf_118_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024410    0.059011    0.144603   37.506992 ^ delaybuf_118_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_118_signal_clock (net)
+                      0.059013    0.000544   37.507538 ^ delaybuf_119_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024830    0.059258    0.144809   37.652348 ^ delaybuf_119_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_119_signal_clock (net)
+                      0.059258    0.000369   37.652718 ^ delaybuf_120_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024824    0.059254    0.144855   37.797569 ^ delaybuf_120_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_120_signal_clock (net)
+                      0.059254    0.000355   37.797924 ^ delaybuf_121_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024349    0.058975    0.144553   37.942478 ^ delaybuf_121_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_121_signal_clock (net)
+                      0.058976    0.000536   37.943016 ^ delaybuf_122_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024838    0.059262    0.144805   38.087822 ^ delaybuf_122_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_122_signal_clock (net)
+                      0.059263    0.000369   38.088188 ^ delaybuf_123_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.026923    0.060712    0.145921   38.234112 ^ delaybuf_123_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_123_signal_clock (net)
+                      0.060714    0.000753   38.234863 ^ delaybuf_124_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.027323    0.060945    0.146393   38.381256 ^ delaybuf_124_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_124_signal_clock (net)
+                      0.060947    0.000796   38.382053 ^ delaybuf_125_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.022968    0.058153    0.144194   38.526245 ^ delaybuf_125_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_125_signal_clock (net)
+                      0.058153    0.000242   38.526489 ^ delaybuf_126_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024079    0.058813    0.144240   38.670727 ^ delaybuf_126_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_126_signal_clock (net)
+                      0.058813    0.000309   38.671036 ^ delaybuf_127_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.028059    0.061361    0.146322   38.817360 ^ delaybuf_127_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_127_signal_clock (net)
+                      0.061363    0.000860   38.818218 ^ delaybuf_128_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025770    0.059814    0.145775   38.963993 ^ delaybuf_128_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_128_signal_clock (net)
+                      0.059815    0.000423   38.964417 ^ delaybuf_129_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023992    0.058761    0.144521   39.108936 ^ delaybuf_129_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_129_signal_clock (net)
+                      0.058761    0.000298   39.109238 ^ delaybuf_130_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024979    0.059346    0.144837   39.254074 ^ delaybuf_130_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_130_signal_clock (net)
+                      0.059346    0.000377   39.254448 ^ delaybuf_131_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025528    0.059676    0.145189   39.399639 ^ delaybuf_131_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_131_signal_clock (net)
+                      0.059678    0.000647   39.400284 ^ delaybuf_132_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023878    0.058693    0.144432   39.544716 ^ delaybuf_132_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_132_signal_clock (net)
+                      0.058694    0.000306   39.545021 ^ delaybuf_133_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023615    0.058537    0.144098   39.689121 ^ delaybuf_133_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_133_signal_clock (net)
+                      0.058537    0.000284   39.689404 ^ delaybuf_134_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024012    0.058773    0.144279   39.833683 ^ delaybuf_134_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_134_signal_clock (net)
+                      0.058773    0.000302   39.833984 ^ delaybuf_135_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023051    0.058202    0.143814   39.977798 ^ delaybuf_135_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_135_signal_clock (net)
+                      0.058203    0.000242   39.978043 ^ delaybuf_136_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.025752    0.059809    0.145082   40.123123 ^ delaybuf_136_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_136_signal_clock (net)
+                      0.059811    0.000661   40.123783 ^ delaybuf_137_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.022939    0.058135    0.143956   40.267742 ^ delaybuf_137_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_137_signal_clock (net)
+                      0.058136    0.000231   40.267971 ^ delaybuf_138_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023876    0.058695    0.144077   40.412048 ^ delaybuf_138_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_138_signal_clock (net)
+                      0.058696    0.000504   40.412552 ^ delaybuf_139_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023441    0.058434    0.144006   40.556557 ^ delaybuf_139_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_139_signal_clock (net)
+                      0.058434    0.000263   40.556820 ^ delaybuf_140_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.023057    0.058206    0.143750   40.700573 ^ delaybuf_140_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_140_signal_clock (net)
+                      0.058206    0.000242   40.700813 ^ delaybuf_141_signal_clock/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.024660    0.059161    0.144507   40.845318 ^ delaybuf_141_signal_clock/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         delaynet_141_signal_clock (net)
+                      0.059162    0.000576   40.845894 ^ clkbuf_0_SIGNAL_INPUT/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.050200    0.073795    0.155939   41.001835 ^ clkbuf_0_SIGNAL_INPUT/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_SIGNAL_INPUT (net)
+                      0.073796    0.000444   41.002277 ^ clkbuf_1_0__f_SIGNAL_INPUT/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     1    0.009964    0.050261    0.139558   41.141834 ^ clkbuf_1_0__f_SIGNAL_INPUT/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_1_0__leaf_SIGNAL_INPUT (net)
+                      0.050261    0.000256   41.142094 ^ _3428_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     1    0.026441    0.279145    0.185260   41.327351 v _3428_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _1458_ (net)
+                      0.279151    0.000693   41.328045 v clkbuf_0__1458_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.048516    0.075332    0.212090   41.540134 v clkbuf_0__1458_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0__1458_ (net)
+                      0.075332    0.000334   41.540470 v clkbuf_1_1__f__1458_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.017693    0.053141    0.142776   41.683243 v clkbuf_1_1__f__1458_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_1_1__leaf__1458_ (net)
+                      0.053142    0.000448   41.683693 v _3442_/A1 (gf180mcu_fd_sc_mcu7t5v0__oai211_1)
+     1    0.027336    0.603158    0.370061   42.053753 ^ _3442_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai211_1)
+                                                         _1472_ (net)
+                      0.603159    0.000774   42.054527 ^ clkbuf_0__1472_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.047919    0.087577    0.246636   42.301167 ^ clkbuf_0__1472_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0__1472_ (net)
+                      0.087578    0.000274   42.301437 ^ clkbuf_1_0__f__1472_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.020588    0.056729    0.148066   42.449505 ^ clkbuf_1_0__f__1472_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_1_0__leaf__1472_ (net)
+                      0.056731    0.000696   42.450199 ^ _3443_/A2 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     1    0.028983    0.345021    0.327965   42.778168 ^ _3443_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                         _1473_ (net)
+                      0.345030    0.000956   42.779121 ^ clkbuf_0__1473_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.048519    0.078905    0.211138   42.990261 ^ clkbuf_0__1473_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0__1473_ (net)
+                      0.078905    0.000295   42.990555 ^ clkbuf_1_1__f__1473_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     9    0.090262    0.096088    0.176893   43.167446 ^ clkbuf_1_1__f__1473_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_1_1__leaf__1473_ (net)
+                      0.096098    0.001673   43.169121 ^ _3453_/B (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+     1    0.029764    0.381052    0.265445   43.434566 v _3453_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                         _1481_ (net)
+                      0.381053    0.001048   43.435616 v clkbuf_0__1481_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.049415    0.079626    0.236387   43.672001 v clkbuf_0__1481_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0__1481_ (net)
+                      0.079626    0.000345   43.672344 v clkbuf_1_1__f__1481_/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+     2    0.015718    0.051887    0.142801   43.815147 v clkbuf_1_1__f__1481_/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_1_1__leaf__1481_ (net)
+                      0.051887    0.000124   43.815269 v _3455_/B (gf180mcu_fd_sc_mcu7t5v0__aoi211_1)
+     1    0.003977    0.458136    0.215426   44.030697 ^ _3455_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi211_1)
+                                                         _0330_ (net)
+                      0.458136    0.000078   44.030773 ^ _4046_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             44.030773   data arrival time
+---------------------------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 44 unannotated drivers.
+ BPF_OUT
+ IN_BPF
+ IN_SCHMITT
+ JUNCTION
+ OTA_IN_M
+ RX_IN_N
+ RX_IN_P
+ clkload0/ZN
+ clkload1/ZN
+ clkload10/ZN
+ clkload11/ZN
+ clkload12/Z
+ clkload13/Z
+ clkload14/ZN
+ clkload15/Z
+ clkload16/ZN
+ clkload17/Z
+ clkload18/Z
+ clkload19/ZN
+ clkload2/ZN
+ clkload20/ZN
+ clkload21/Z
+ clkload22/Z
+ clkload23/ZN
+ clkload24/Z
+ clkload25/ZN
+ clkload26/Z
+ clkload27/Z
+ clkload28/Z
+ clkload29/Z
+ clkload3/Z
+ clkload30/Z
+ clkload31/ZN
+ clkload32/ZN
+ clkload33/Z
+ clkload34/Z
+ clkload35/Z
+ clkload36/ZN
+ clkload4/ZN
+ clkload5/ZN
+ clkload6/Z
+ clkload7/ZN
+ clkload8/Z
+ clkload9/ZN
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+%OL_METRIC_I design__max_slew_violation__count__corner:nom_ff_n40C_5v50 0
+max fanout violation count 0
+%OL_METRIC_I design__max_fanout_violation__count__corner:nom_ff_n40C_5v50 0
+max cap violation count 0
+%OL_METRIC_I design__max_cap_violation__count__corner:nom_ff_n40C_5v50 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 413 unclocked register/latch pins.
+  _3722_/CLK
+  _3723_/CLK
+  _3724_/CLK
+  _3725_/CLK
+  _3726_/CLK
+  _3727_/CLK
+  _3728_/CLK
+  _3729_/CLK
+  _3730_/CLK
+  _3731_/CLK
+  _3732_/CLK
+  _3733_/CLK
+  _3734_/CLK
+  _3735_/CLK
+  _3736_/CLK
+  _3737_/CLK
+  _3738_/CLK
+  _3739_/CLK
+  _3740_/CLK
+  _3741_/CLK
+  _3742_/CLK
+  _3743_/CLK
+  _3744_/CLK
+  _3745_/CLK
+  _3746_/CLK
+  _3747_/CLK
+  _3748_/CLK
+  _3749_/CLK
+  _3750_/CLK
+  _3751_/CLK
+  _3752_/CLK
+  _3753_/CLK
+  _3754_/CLK
+  _3755_/CLK
+  _3756_/CLK
+  _3757_/CLK
+  _3758_/CLK
+  _3759_/CLK
+  _3760_/CLK
+  _3761_/CLK
+  _3762_/CLK
+  _3763_/CLK
+  _3764_/CLK
+  _3765_/CLK
+  _3766_/CLK
+  _3767_/CLK
+  _3768_/CLK
+  _3769_/CLK
+  _3770_/CLK
+  _3771_/CLK
+  _3772_/CLK
+  _3773_/CLK
+  _3774_/CLK
+  _3775_/CLK
+  _3776_/CLK
+  _3777_/CLK
+  _3778_/CLK
+  _3779_/CLK
+  _3780_/CLK
+  _3781_/CLK
+  _3782_/CLK
+  _3783_/CLK
+  _3784_/CLK
+  _3785_/CLK
+  _3786_/CLK
+  _3787_/CLK
+  _3788_/CLK
+  _3789_/CLK
+  _3790_/CLK
+  _3791_/CLK
+  _3792_/CLK
+  _3793_/CLK
+  _3794_/CLK
+  _3795_/CLK
+  _3796_/CLK
+  _3797_/CLK
+  _3798_/CLK
+  _3799_/CLK
+  _3800_/CLK
+  _3801_/CLK
+  _3802_/CLK
+  _3803_/CLK
+  _3804_/CLK
+  _3805_/CLK
+  _3806_/CLK
+  _3807_/CLK
+  _3808_/CLK
+  _3809_/CLK
+  _3810_/CLK
+  _3811_/CLK
+  _3812_/CLK
+  _3813_/CLK
+  _3814_/CLK
+  _3815_/CLK
+  _3816_/CLK
+  _3817_/CLK
+  _3818_/CLK
+  _3819_/CLK
+  _3820_/CLK
+  _3821_/CLK
+  _3822_/CLK
+  _3823_/CLK
+  _3824_/CLK
+  _3825_/CLK
+  _3826_/CLK
+  _3827_/CLK
+  _3828_/CLK
+  _3829_/CLK
+  _3830_/CLK
+  _3831_/CLK
+  _3832_/CLK
+  _3833_/CLK
+  _3834_/CLK
+  _3835_/CLK
+  _3836_/CLK
+  _3837_/CLK
+  _3838_/CLK
+  _3839_/CLK
+  _3840_/CLK
+  _3841_/CLK
+  _3842_/CLK
+  _3843_/CLK
+  _3844_/CLK
+  _3845_/CLK
+  _3846_/CLK
+  _3847_/CLK
+  _3848_/CLK
+  _3849_/CLK
+  _3850_/CLK
+  _3851_/CLK
+  _3852_/CLK
+  _3853_/CLK
+  _3854_/CLK
+  _3855_/CLK
+  _3856_/CLK
+  _3857_/CLK
+  _3858_/CLK
+  _3859_/CLK
+  _3860_/CLK
+  _3861_/CLK
+  _3862_/CLK
+  _3863_/CLK
+  _3864_/CLK
+  _3865_/CLK
+  _3866_/CLK
+  _3867_/CLK
+  _3868_/CLK
+  _3869_/CLK
+  _3870_/CLK
+  _3871_/CLK
+  _3872_/CLK
+  _3873_/CLK
+  _3874_/CLK
+  _3875_/CLK
+  _3876_/CLK
+  _3877_/CLK
+  _3878_/CLK
+  _3879_/CLK
+  _3880_/CLK
+  _3881_/CLK
+  _3882_/CLK
+  _3883_/CLK
+  _3884_/CLK
+  _3885_/CLK
+  _3886_/CLK
+  _3887_/CLK
+  _3888_/CLK
+  _3889_/CLK
+  _3890_/CLK
+  _3891_/CLK
+  _3892_/CLK
+  _3893_/CLK
+  _3894_/CLK
+  _3895_/CLK
+  _3896_/CLK
+  _3897_/CLK
+  _3898_/CLK
+  _3899_/CLK
+  _3900_/CLK
+  _3901_/CLK
+  _3902_/CLK
+  _3903_/CLK
+  _3904_/CLK
+  _3905_/CLK
+  _3906_/CLK
+  _3907_/CLK
+  _3908_/CLK
+  _3909_/CLK
+  _3910_/CLK
+  _3911_/CLK
+  _3912_/CLK
+  _3913_/CLK
+  _3914_/CLK
+  _3915_/CLK
+  _3916_/CLK
+  _3917_/CLK
+  _3918_/CLK
+  _3919_/CLK
+  _3920_/CLK
+  _3921_/CLK
+  _3922_/CLK
+  _3923_/CLK
+  _3924_/CLK
+  _3925_/CLK
+  _3926_/CLK
+  _3927_/CLK
+  _3928_/CLK
+  _3929_/CLK
+  _3930_/CLK
+  _3931_/CLK
+  _3932_/CLK
+  _3933_/CLK
+  _3934_/CLK
+  _3935_/CLK
+  _3936_/CLK
+  _3937_/CLK
+  _3938_/CLK
+  _3939_/CLK
+  _3940_/CLK
+  _3941_/CLK
+  _3942_/CLK
+  _3943_/CLK
+  _3944_/CLK
+  _3945_/CLK
+  _3946_/CLK
+  _3947_/CLK
+  _3948_/CLK
+  _3949_/CLK
+  _3950_/CLK
+  _3951_/CLK
+  _3952_/CLK
+  _3953_/CLK
+  _3954_/CLK
+  _3955_/CLK
+  _3956_/CLK
+  _3957_/CLK
+  _3958_/CLK
+  _3959_/CLK
+  _3960_/CLK
+  _3961_/CLK
+  _3962_/CLK
+  _3963_/CLK
+  _3964_/CLK
+  _3965_/CLK
+  _3966_/CLK
+  _3967_/CLK
+  _3968_/CLK
+  _3969_/CLK
+  _3970_/CLK
+  _3971_/CLK
+  _3972_/CLK
+  _3973_/CLK
+  _3974_/CLK
+  _3975_/CLK
+  _3976_/CLK
+  _3977_/CLK
+  _3978_/CLK
+  _3979_/CLK
+  _3980_/CLK
+  _3981_/CLK
+  _3982_/CLK
+  _3983_/CLK
+  _3984_/CLK
+  _3985_/CLK
+  _3986_/CLK
+  _3987_/CLK
+  _3988_/CLK
+  _3989_/CLK
+  _3990_/CLK
+  _3991_/CLK
+  _3992_/CLK
+  _3993_/CLK
+  _3994_/CLK
+  _3995_/CLK
+  _3996_/CLK
+  _3997_/CLK
+  _3998_/CLK
+  _3999_/CLK
+  _4000_/CLK
+  _4001_/CLK
+  _4002_/CLK
+  _4003_/CLK
+  _4004_/CLK
+  _4005_/CLK
+  _4006_/CLK
+  _4007_/CLK
+  _4008_/CLK
+  _4009_/CLK
+  _4010_/CLK
+  _4011_/CLK
+  _4012_/CLK
+  _4013_/CLK
+  _4014_/CLK
+  _4015_/CLK
+  _4016_/CLK
+  _4017_/CLK
+  _4018_/CLK
+  _4019_/CLK
+  _4020_/CLK
+  _4021_/CLK
+  _4022_/CLK
+  _4023_/CLK
+  _4024_/CLK
+  _4025_/CLK
+  _4026_/CLK
+  _4027_/CLK
+  _4028_/CLK
+  _4029_/CLK
+  _4030_/CLK
+  _4031_/CLK
+  _4032_/CLK
+  _4033_/CLK
+  _4034_/CLK
+  _4035_/CLK
+  _4036_/CLK
+  _4037_/CLK
+  _4038_/CLK
+  _4039_/CLK
+  _4040_/CLK
+  _4041_/CLK
+  _4042_/CLK
+  _4043_/CLK
+  _4044_/CLK
+  _4045_/CLK
+  _4046_/CLK
+  _4047_/CLK
+  _4048_/CLK
+  _4049_/CLK
+  _4050_/CLK
+  _4051_/CLK
+  _4052_/CLK
+  _4053_/CLK
+  _4054_/CLK
+  _4055_/CLK
+  _4056_/CLK
+  _4057_/CLK
+  _4058_/CLK
+  _4059_/CLK
+  _4060_/CLK
+  _4061_/CLK
+  _4062_/CLK
+  _4063_/CLK
+  _4064_/CLK
+  _4065_/CLK
+  _4066_/CLK
+  _4067_/CLK
+  _4068_/CLK
+  _4069_/CLK
+  _4070_/CLK
+  _4071_/CLK
+  _4072_/CLK
+  _4073_/CLK
+  _4074_/CLK
+  _4075_/CLK
+  _4076_/CLK
+  _4077_/CLK
+  _4078_/CLK
+  _4079_/CLK
+  _4080_/CLK
+  _4081_/CLK
+  _4082_/CLK
+  _4083_/CLK
+  _4084_/CLK
+  _4085_/CLK
+  _4086_/CLK
+  _4087_/CLK
+  _4088_/CLK
+  _4089_/CLK
+  _4090_/CLK
+  _4091_/CLK
+  _4092_/CLK
+  _4093_/CLK
+  _4094_/CLK
+  _4095_/CLK
+  _4096_/CLK
+  _4097_/CLK
+  _4098_/CLK
+  _4099_/CLK
+  _4100_/CLK
+  _4101_/CLK
+  _4102_/CLK
+  _4103_/CLK
+  _4104_/CLK
+  _4105_/CLK
+  _4106_/CLK
+  _4107_/CLK
+  _4108_/CLK
+  _4109_/CLK
+  _4110_/CLK
+  _4111_/CLK
+  _4112_/CLK
+  _4113_/CLK
+  _4114_/CLK
+  _4115_/CLK
+  _4116_/CLK
+  _4117_/CLK
+  _4118_/CLK
+  _4119_/CLK
+  _4120_/CLK
+  _4121_/CLK
+  _4122_/CLK
+  _4123_/CLK
+  _4124_/CLK
+  _4125_/CLK
+  _4126_/CLK
+  _4127_/CLK
+  _4128_/CLK
+  _4129_/CLK
+  _4130_/CLK
+  _4131_/CLK
+  _4132_/CLK
+  _4133_/CLK
+  _4134_/CLK
+Warning: There are 436 unconstrained endpoints.
+  BYPASS_PIN_CONTROL[0]
+  BYPASS_PIN_CONTROL[1]
+  BYPASS_PIN_CONTROL[2]
+  GPIO0_CS
+  GPIO0_IE
+  GPIO0_OE
+  GPIO0_OUT
+  GPIO0_PD
+  GPIO0_PU
+  GPIO0_SL
+  GPIO1_CS
+  GPIO1_IE
+  GPIO1_OE
+  GPIO1_OUT
+  GPIO1_PD
+  GPIO1_PU
+  GPIO1_SL
+  I2C_SDA_IE
+  I2C_SDA_OE
+  PGA_GAIN_CONTROL[0]
+  PGA_GAIN_CONTROL[1]
+  PGA_GAIN_CONTROL[2]
+  TRIG_OUT_OUT
+  _3722_/D
+  _3723_/D
+  _3724_/D
+  _3725_/D
+  _3726_/D
+  _3727_/D
+  _3728_/D
+  _3729_/D
+  _3730_/D
+  _3731_/D
+  _3732_/D
+  _3733_/D
+  _3734_/D
+  _3735_/D
+  _3736_/D
+  _3737_/D
+  _3738_/D
+  _3739_/D
+  _3740_/D
+  _3741_/D
+  _3742_/D
+  _3743_/D
+  _3744_/D
+  _3745_/D
+  _3746_/D
+  _3747_/D
+  _3748_/D
+  _3749_/D
+  _3750_/D
+  _3751_/D
+  _3752_/D
+  _3753_/D
+  _3754_/D
+  _3755_/D
+  _3756_/D
+  _3757_/D
+  _3758_/D
+  _3759_/D
+  _3760_/D
+  _3761_/D
+  _3762_/D
+  _3763_/D
+  _3764_/D
+  _3765_/D
+  _3766_/D
+  _3767_/D
+  _3768_/D
+  _3769_/D
+  _3770_/D
+  _3771_/D
+  _3772_/D
+  _3773_/D
+  _3774_/D
+  _3775_/D
+  _3776_/D
+  _3777_/D
+  _3778_/D
+  _3779_/D
+  _3780_/D
+  _3781_/D
+  _3782_/D
+  _3783_/D
+  _3784_/D
+  _3785_/D
+  _3786_/D
+  _3787_/D
+  _3788_/D
+  _3789_/D
+  _3790_/D
+  _3791_/D
+  _3792_/D
+  _3793_/D
+  _3794_/D
+  _3795_/D
+  _3796_/D
+  _3797_/D
+  _3798_/D
+  _3799_/D
+  _3800_/D
+  _3801_/D
+  _3802_/D
+  _3803_/D
+  _3804_/D
+  _3805_/D
+  _3806_/D
+  _3807_/D
+  _3808_/D
+  _3809_/D
+  _3810_/D
+  _3811_/D
+  _3812_/D
+  _3813_/D
+  _3814_/D
+  _3815_/D
+  _3816_/D
+  _3817_/D
+  _3818_/D
+  _3819_/D
+  _3820_/D
+  _3821_/D
+  _3822_/D
+  _3823_/D
+  _3824_/D
+  _3825_/D
+  _3826_/D
+  _3827_/D
+  _3828_/D
+  _3829_/D
+  _3830_/D
+  _3831_/D
+  _3832_/D
+  _3833_/D
+  _3834_/D
+  _3835_/D
+  _3836_/D
+  _3837_/D
+  _3838_/D
+  _3839_/D
+  _3840_/D
+  _3841_/D
+  _3842_/D
+  _3843_/D
+  _3844_/D
+  _3845_/D
+  _3846_/D
+  _3847_/D
+  _3848_/D
+  _3849_/D
+  _3850_/D
+  _3851_/D
+  _3852_/D
+  _3853_/D
+  _3854_/D
+  _3855_/D
+  _3856_/D
+  _3857_/D
+  _3858_/D
+  _3859_/D
+  _3860_/D
+  _3861_/D
+  _3862_/D
+  _3863_/D
+  _3864_/D
+  _3865_/D
+  _3866_/D
+  _3867_/D
+  _3868_/D
+  _3869_/D
+  _3870_/D
+  _3871_/D
+  _3872_/D
+  _3873_/D
+  _3874_/D
+  _3875_/D
+  _3876_/D
+  _3877_/D
+  _3878_/D
+  _3879_/D
+  _3880_/D
+  _3881_/D
+  _3882_/D
+  _3883_/D
+  _3884_/D
+  _3885_/D
+  _3886_/D
+  _3887_/D
+  _3888_/D
+  _3889_/D
+  _3890_/D
+  _3891_/D
+  _3892_/D
+  _3893_/D
+  _3894_/D
+  _3895_/D
+  _3896_/D
+  _3897_/D
+  _3898_/D
+  _3899_/D
+  _3900_/D
+  _3901_/D
+  _3902_/D
+  _3903_/D
+  _3904_/D
+  _3905_/D
+  _3906_/D
+  _3907_/D
+  _3908_/D
+  _3909_/D
+  _3910_/D
+  _3911_/D
+  _3912_/D
+  _3913_/D
+  _3914_/D
+  _3915_/D
+  _3916_/D
+  _3917_/D
+  _3918_/D
+  _3919_/D
+  _3920_/D
+  _3921_/D
+  _3922_/D
+  _3923_/D
+  _3924_/D
+  _3925_/D
+  _3926_/D
+  _3927_/D
+  _3928_/D
+  _3929_/D
+  _3930_/D
+  _3931_/D
+  _3932_/D
+  _3933_/D
+  _3934_/D
+  _3935_/D
+  _3936_/D
+  _3937_/D
+  _3938_/D
+  _3939_/D
+  _3940_/D
+  _3941_/D
+  _3942_/D
+  _3943_/D
+  _3944_/D
+  _3945_/D
+  _3946_/D
+  _3947_/D
+  _3948_/D
+  _3949_/D
+  _3950_/D
+  _3951_/D
+  _3952_/D
+  _3953_/D
+  _3954_/D
+  _3955_/D
+  _3956_/D
+  _3957_/D
+  _3958_/D
+  _3959_/D
+  _3960_/D
+  _3961_/D
+  _3962_/D
+  _3963_/D
+  _3964_/D
+  _3965_/D
+  _3966_/D
+  _3967_/D
+  _3968_/D
+  _3969_/D
+  _3970_/D
+  _3971_/D
+  _3972_/D
+  _3973_/D
+  _3974_/D
+  _3975_/D
+  _3976_/D
+  _3977_/D
+  _3978_/D
+  _3979_/D
+  _3980_/D
+  _3981_/D
+  _3982_/D
+  _3983_/D
+  _3984_/D
+  _3985_/D
+  _3986_/D
+  _3987_/D
+  _3988_/D
+  _3989_/D
+  _3990_/D
+  _3991_/D
+  _3992_/D
+  _3993_/D
+  _3994_/D
+  _3995_/D
+  _3996_/D
+  _3997_/D
+  _3998_/D
+  _3999_/D
+  _4000_/D
+  _4001_/D
+  _4002_/D
+  _4003_/D
+  _4004_/D
+  _4005_/D
+  _4006_/D
+  _4007_/D
+  _4008_/D
+  _4009_/D
+  _4010_/D
+  _4011_/D
+  _4012_/D
+  _4013_/D
+  _4014_/D
+  _4015_/D
+  _4016_/D
+  _4017_/D
+  _4018_/D
+  _4019_/D
+  _4020_/D
+  _4021_/D
+  _4022_/D
+  _4023_/D
+  _4024_/D
+  _4025_/D
+  _4026_/D
+  _4027_/D
+  _4028_/D
+  _4029_/D
+  _4030_/D
+  _4031_/D
+  _4032_/D
+  _4033_/D
+  _4034_/D
+  _4035_/D
+  _4036_/D
+  _4037_/D
+  _4038_/D
+  _4039_/D
+  _4040_/D
+  _4041_/D
+  _4042_/D
+  _4043_/D
+  _4044_/D
+  _4045_/D
+  _4046_/D
+  _4047_/D
+  _4048_/D
+  _4049_/D
+  _4050_/D
+  _4051_/D
+  _4052_/D
+  _4053_/D
+  _4054_/D
+  _4055_/D
+  _4056_/D
+  _4057_/D
+  _4058_/D
+  _4059_/D
+  _4060_/D
+  _4061_/D
+  _4062_/D
+  _4063_/D
+  _4064_/D
+  _4065_/D
+  _4066_/D
+  _4067_/D
+  _4068_/D
+  _4069_/D
+  _4070_/D
+  _4071_/D
+  _4072_/D
+  _4073_/D
+  _4074_/D
+  _4075_/D
+  _4076_/D
+  _4077_/D
+  _4078_/D
+  _4079_/D
+  _4080_/D
+  _4081_/D
+  _4082_/D
+  _4083_/D
+  _4084_/D
+  _4085_/D
+  _4086_/D
+  _4087_/D
+  _4088_/D
+  _4089_/D
+  _4090_/D
+  _4091_/D
+  _4092_/D
+  _4093_/D
+  _4094_/D
+  _4095_/D
+  _4096_/D
+  _4097_/D
+  _4098_/D
+  _4099_/D
+  _4100_/D
+  _4101_/D
+  _4102_/D
+  _4103_/D
+  _4104_/D
+  _4105_/D
+  _4106_/D
+  _4107_/D
+  _4108_/D
+  _4109_/D
+  _4110_/D
+  _4111_/D
+  _4112_/D
+  _4113_/D
+  _4114_/D
+  _4115_/D
+  _4116_/D
+  _4117_/D
+  _4118_/D
+  _4119_/D
+  _4120_/D
+  _4121_/D
+  _4122_/D
+  _4123_/D
+  _4124_/D
+  _4125_/D
+  _4126_/D
+  _4127_/D
+  _4128_/D
+  _4129_/D
+  _4130_/D
+  _4131_/D
+  _4132_/D
+  _4133_/D
+  _4134_/D
+%OL_END_REPORT
+%OL_CREATE_REPORT power.rpt
+
+===========================================================================
+ report_power
+============================================================================
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           1.395380e-04 4.474474e-06 2.014222e-07 1.442139e-04  20.7%
+Combinational        4.033609e-04 1.493490e-04 4.618270e-07 5.531717e-04  79.3%
+Clock                0.000000e+00 0.000000e+00 1.810136e-07 1.810136e-07   0.0%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                5.428988e-04 1.538234e-04 8.442673e-07 6.975665e-04 100.0%
+                            77.8%        22.1%         0.1%
+%OL_METRIC_F power__internal__total 0.0005428988370113075
+%OL_METRIC_F power__switching__total 0.00015382343553937972
+%OL_METRIC_F power__leakage__total 8.442673333775019e-7
+%OL_METRIC_F power__total 0.0006975665455684066
+
+%OL_END_REPORT
+%OL_CREATE_REPORT skew.min.rpt
+
+===========================================================================
+Clock Skew (Hold)
+============================================================================
+%OL_METRIC_F clock__skew__worst_hold__corner:nom_ff_n40C_5v50 0.0
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+Clock signal_clock
+No launch/capture paths found.
+
+Clock system_clock
+No launch/capture paths found.
+
+%OL_END_REPORT
+%OL_CREATE_REPORT skew.max.rpt
+
+===========================================================================
+Clock Skew (Setup)
+============================================================================
+%OL_METRIC_F clock__skew__worst_setup__corner:nom_ff_n40C_5v50 0.0
+======================= nom_ff_n40C_5v50 Corner ===================================
+
+Clock signal_clock
+No launch/capture paths found.
+
+Clock system_clock
+No launch/capture paths found.
+
+%OL_END_REPORT
+%OL_CREATE_REPORT ws.min.rpt
+
+===========================================================================
+Worst Slack (Hold)
+============================================================================
+%OL_METRIC_F timing__hold__ws__corner:nom_ff_n40C_5v50 1.0000000433293989e+39
+nom_ff_n40C_5v50: 1.0000000433293989e+39
+%OL_END_REPORT
+%OL_CREATE_REPORT ws.max.rpt
+
+===========================================================================
+Worst Slack (Setup)
+============================================================================
+%OL_METRIC_F timing__setup__ws__corner:nom_ff_n40C_5v50 1.0000000433293989e+39
+nom_ff_n40C_5v50: 1.0000000433293989e+39
+%OL_END_REPORT
+%OL_CREATE_REPORT tns.min.rpt
+
+===========================================================================
+Total Negative Slack (Hold)
+============================================================================
+%OL_METRIC_F timing__hold__tns__corner:nom_ff_n40C_5v50 0.0
+nom_ff_n40C_5v50: 0.0
+%OL_END_REPORT
+%OL_CREATE_REPORT tns.max.rpt
+
+===========================================================================
+Total Negative Slack (Setup)
+============================================================================
+%OL_METRIC_F timing__setup__tns__corner:nom_ff_n40C_5v50 0.0
+nom_ff_n40C_5v50: 0.0
+%OL_END_REPORT
+%OL_CREATE_REPORT wns.min.rpt
+
+===========================================================================
+Worst Negative Slack (Hold)
+============================================================================
+%OL_METRIC_F timing__hold__wns__corner:nom_ff_n40C_5v50 0
+nom_ff_n40C_5v50: 0
+%OL_END_REPORT
+%OL_CREATE_REPORT wns.max.rpt
+
+===========================================================================
+Worst Negative Slack (Setup)
+============================================================================
+%OL_METRIC_F timing__setup__wns__corner:nom_ff_n40C_5v50 0.0
+nom_ff_n40C_5v50: 0.0
+%OL_END_REPORT
+%OL_CREATE_REPORT violator_list.rpt
+
+===========================================================================
+Violator List
+============================================================================
+%OL_METRIC_I timing__hold_vio__count__corner:nom_ff_n40C_5v50 0
+%OL_METRIC_F timing__hold_r2r__ws__corner:nom_ff_n40C_5v50 inf
+%OL_METRIC_I timing__hold_r2r_vio__count__corner:nom_ff_n40C_5v50 0
+%OL_METRIC_I timing__setup_vio__count__corner:nom_ff_n40C_5v50 0
+%OL_METRIC_F timing__setup_r2r__ws__corner:nom_ff_n40C_5v50 inf
+%OL_METRIC_I timing__setup_r2r_vio__count__corner:nom_ff_n40C_5v50 0
+%OL_END_REPORT
+%OL_CREATE_REPORT unpropagated.rpt
+system_clock
+signal_clock
+%OL_END_REPORT
+%OL_CREATE_REPORT clock.rpt
+Clock: system_clock
+Sources: 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 100.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+system_clock        100.000000    0.000000 50.000000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock system_clock
+rise -> rise
+    min     max
+0.000000 0.000000 source latency
+20.460260         network latency _4032_/CLK
+        20.684019 network latency _3934_/CLK
+---------------
+20.460260 20.684019 latency
+        0.223759 skew
+
+rise -> fall
+    min     max
+0.000000 0.000000 source latency
+20.451748         network latency _4032_/CLK
+        20.704758 network latency _3934_/CLK
+---------------
+20.451748 20.704758 latency
+        0.253010 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+system_clock period_min = 0.00 fmax = inf
+Clock: signal_clock
+Sources: 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 4000.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+signal_clock        4000.000000    0.0000002000.000000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock signal_clock
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+signal_clock period_min = 0.00 fmax = inf
+%OL_END_REPORT
+Writing SDF files for all corners…
+Removing Clock latencies before writing libs…
+Writing timing models for all corners…
+Writing timing models for the nom_ff_n40C_5v50 corner to /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-11-22_19-36-20/55-openroad-stapostpnr/nom_ff_n40C_5v50/top_level__nom_ff_n40C_5v50.lib…

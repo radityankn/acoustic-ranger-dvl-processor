@@ -1,0 +1,306 @@
+library (top_level) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1mA";
+  pulling_resistance_unit        : "1ohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 30;
+  slew_lower_threshold_pct_fall : 30;
+  slew_upper_threshold_pct_rise : 70;
+  slew_upper_threshold_pct_fall : 70;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : 125.0;
+  nom_voltage                    : 4.50;
+
+  type ("BYPASS_PIN_CONTROL") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 3;
+    bit_from : 2;
+    bit_to : 0;
+  }
+  type ("PGA_GAIN_CONTROL") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 3;
+    bit_from : 2;
+    bit_to : 0;
+  }
+
+  cell ("top_level") {
+    area : 113867.852 
+    is_macro_cell : true;
+    pin("BPF_OUT") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("EXT_CLK_IN") {
+      direction : input;
+      capacitance : 0.0513;
+    }
+    pin("EXT_CLK_PD") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("EXT_CLK_PU") {
+      direction : output;
+      capacitance : 0.0017;
+    }
+    pin("GPIO0_CS") {
+      direction : output;
+      capacitance : 0.0077;
+    }
+    pin("GPIO0_IE") {
+      direction : output;
+      capacitance : 0.0071;
+    }
+    pin("GPIO0_IN") {
+      direction : input;
+      capacitance : 0.0064;
+    }
+    pin("GPIO0_OE") {
+      direction : output;
+      capacitance : 0.0066;
+    }
+    pin("GPIO0_OUT") {
+      direction : output;
+      capacitance : 0.0032;
+    }
+    pin("GPIO0_PD") {
+      direction : output;
+      capacitance : 0.0055;
+    }
+    pin("GPIO0_PDRV0") {
+      direction : output;
+      capacitance : 0.0286;
+    }
+    pin("GPIO0_PDRV1") {
+      direction : output;
+      capacitance : 0.0245;
+    }
+    pin("GPIO0_PU") {
+      direction : output;
+      capacitance : 0.0068;
+    }
+    pin("GPIO0_SL") {
+      direction : output;
+      capacitance : 0.0057;
+    }
+    pin("GPIO1_CS") {
+      direction : output;
+      capacitance : 0.0012;
+    }
+    pin("GPIO1_IE") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("GPIO1_IN") {
+      direction : input;
+      capacitance : 0.0043;
+    }
+    pin("GPIO1_OE") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("GPIO1_OUT") {
+      direction : output;
+      capacitance : 0.0012;
+    }
+    pin("GPIO1_PD") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("GPIO1_PDRV0") {
+      direction : output;
+      capacitance : 0.0581;
+    }
+    pin("GPIO1_PDRV1") {
+      direction : output;
+      capacitance : 0.0318;
+    }
+    pin("GPIO1_PU") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("GPIO1_SL") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("I2C_SCL_IN") {
+      direction : input;
+      capacitance : 0.0043;
+    }
+    pin("I2C_SCL_PD") {
+      direction : output;
+      capacitance : 0.0014;
+    }
+    pin("I2C_SCL_PU") {
+      direction : output;
+      capacitance : 0.0014;
+    }
+    pin("I2C_SDA_CS") {
+      direction : output;
+      capacitance : 0.0175;
+    }
+    pin("I2C_SDA_IE") {
+      direction : output;
+      capacitance : 0.0020;
+    }
+    pin("I2C_SDA_IN") {
+      direction : input;
+      capacitance : 0.0044;
+    }
+    pin("I2C_SDA_OE") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("I2C_SDA_OUT") {
+      direction : output;
+      capacitance : 0.0045;
+    }
+    pin("I2C_SDA_PD") {
+      direction : output;
+      capacitance : 0.0082;
+    }
+    pin("I2C_SDA_PDRV0") {
+      direction : output;
+      capacitance : 0.0161;
+    }
+    pin("I2C_SDA_PDRV1") {
+      direction : output;
+      capacitance : 0.0154;
+    }
+    pin("I2C_SDA_PU") {
+      direction : output;
+      capacitance : 0.0057;
+    }
+    pin("I2C_SDA_SL") {
+      direction : output;
+      capacitance : 0.0061;
+    }
+    pin("IN_BPF") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("IN_SCHMITT") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("JUNCTION") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("NRST_IN") {
+      direction : input;
+      capacitance : 0.0044;
+    }
+    pin("NRST_PD") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("NRST_PU") {
+      direction : output;
+      capacitance : 0.0010;
+    }
+    pin("OTA_IN_M") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("RX_IN_N") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("RX_IN_P") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("SIGNAL_INPUT") {
+      direction : input;
+      capacitance : 0.0860;
+    }
+    pin("TRIG_OUT_CS") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("TRIG_OUT_IE") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("TRIG_OUT_OE") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("TRIG_OUT_OUT") {
+      direction : output;
+      capacitance : 0.0020;
+    }
+    pin("TRIG_OUT_PD") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("TRIG_OUT_PDRV0") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("TRIG_OUT_PDRV1") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    pin("TRIG_OUT_PU") {
+      direction : output;
+      capacitance : 0.0014;
+    }
+    pin("TRIG_OUT_SL") {
+      direction : output;
+      capacitance : 0.0011;
+    }
+    bus("BYPASS_PIN_CONTROL") {
+      bus_type : BYPASS_PIN_CONTROL;
+      direction : output;
+      capacitance : 0.0000;
+    pin("BYPASS_PIN_CONTROL[2]") {
+      direction : output;
+      capacitance : 0.0041;
+    }
+    pin("BYPASS_PIN_CONTROL[1]") {
+      direction : output;
+      capacitance : 0.0033;
+    }
+    pin("BYPASS_PIN_CONTROL[0]") {
+      direction : output;
+      capacitance : 0.0025;
+    }
+    }
+    bus("PGA_GAIN_CONTROL") {
+      bus_type : PGA_GAIN_CONTROL;
+      direction : output;
+      capacitance : 0.0000;
+    pin("PGA_GAIN_CONTROL[2]") {
+      direction : output;
+      capacitance : 0.0059;
+    }
+    pin("PGA_GAIN_CONTROL[1]") {
+      direction : output;
+      capacitance : 0.0069;
+    }
+    pin("PGA_GAIN_CONTROL[0]") {
+      direction : output;
+      capacitance : 0.0073;
+    }
+    }
+  }
+
+}
