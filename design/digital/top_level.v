@@ -15,6 +15,7 @@ module top_level #(parameter GPIO_NUMBER = 2) (
     input IN_BPF,
     input IN_SCHMITT,
     input SIGNAL_INPUT,
+    output BETA_MULTIPLIER_INIT,
     output [2:0] PGA_GAIN_CONTROL,
     output [2:0] BYPASS_PIN_CONTROL,
 
@@ -268,6 +269,12 @@ module top_level #(parameter GPIO_NUMBER = 2) (
         .ext_clk_in_pd_control(EXT_CLK_PD),
         .nrst_in_pu_control(NRST_PU),
         .nrst_in_pd_control(NRST_PD)
+    );
+
+    beta_multiplier_init beta_multiplier(
+        .CLK_I(EXT_CLK_IN),
+        .RST_I(rst_buffer[1]),
+        .beta_multiplier_init(BETA_MULTIPLIER_INIT)
     );
 
 endmodule
