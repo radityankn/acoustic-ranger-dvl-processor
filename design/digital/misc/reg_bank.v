@@ -46,6 +46,7 @@ module register_bank_gpio #(
     output [1:0] i2c_sda_out_pdrv_control,
 
     // Trigger Out: Digital Bidirectional, 16 mA, Push-Pull, Fast Slew, Weak PD
+    input trig_out_in,
     output trig_out_pd_control,
     output trig_out_pu_control,
     output trig_out_sl_control,

@@ -4,7 +4,7 @@ module beta_multiplier_init (
     input CLK_I,
     input RST_I,
     output reg beta_multiplier_init
-)
+);
 
     reg [14:0] delay_timer;
     reg latch_off;
