@@ -1,1 +1,0 @@
-openroad -exit -no_splash -metrics /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-11-22_19-36-20/44-openroad-detailedrouting/or_metrics_out.json /usr/local/lib/python3.12/dist-packages/librelane/scripts/openroad/drt.tcl

@@ -7,17 +7,13 @@ module top_level #(parameter GPIO_NUMBER = 2) (
     inout VSS,
     `endif    
     // Analog and Internal Pins
-    // input BPF_OUT,
-    // input OTA_IN_M,
-    // input JUNCTION,
-    // input RX_IN_P,
-    // input RX_IN_N,
-    // input IN_BPF,
-    // input IN_SCHMITT,
-    input SIGNAL_INPUT,
-    // output BETA_MULTIPLIER_INIT,
-    // output [2:0] PGA_GAIN_CONTROL,
-    // output [2:0] BYPASS_PIN_CONTROL,
+    inout BPF_OUT,
+    inout OTA_IN_M,
+    inout JUNCTION,
+    input RX_IN_P,
+    input RX_IN_N,
+    inout IN_BPF,
+    inout IN_SCHMITT,
 
     // input/output to GPIOs
     input GPIO0_IN,
@@ -192,8 +188,11 @@ module top_level #(parameter GPIO_NUMBER = 2) (
     // It resolves the compatibility and matching problem between Yosys and the design
     // Without this, it will be declared implicit pin because it is never declared (and not supposed to be) here
     wire BETA_MULTIPLIER_INIT;
+    wire SIGNAL_INPUT;
     wire [2:0] PGA_GAIN_CONTROL;
     wire [2:0] BYPASS_PIN_CONTROL;
+
+    assign SIGNAL_INPUT = RX_IN_P;
 
 
     always @(posedge CLK_IN) begin
