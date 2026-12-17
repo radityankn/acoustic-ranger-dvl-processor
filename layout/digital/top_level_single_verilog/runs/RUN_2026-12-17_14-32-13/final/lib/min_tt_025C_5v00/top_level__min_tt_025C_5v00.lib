@@ -1,0 +1,744 @@
+library (top_level) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1mA";
+  pulling_resistance_unit        : "1ohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 30;
+  slew_lower_threshold_pct_fall : 30;
+  slew_upper_threshold_pct_rise : 70;
+  slew_upper_threshold_pct_fall : 70;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : 25.0;
+  nom_voltage                    : 5.00;
+
+  lu_table_template(template_1) {
+    variable_1 : total_output_net_capacitance;
+    index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+  }
+
+  cell ("top_level") {
+    area : 637432.875 
+    is_macro_cell : true;
+    pin("BPF_OUT") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("CLK_IN") {
+      direction : input;
+      clock : true;
+      capacitance : 0.0776;
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : min_clock_tree_path;
+        cell_rise(scalar) {
+          values("0.99223");
+        }
+        cell_fall(scalar) {
+          values("1.02456");
+        }
+      }
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : max_clock_tree_path;
+        cell_rise(scalar) {
+          values("1.06764");
+        }
+        cell_fall(scalar) {
+          values("1.10957");
+        }
+      }
+    }
+    pin("CLK_IN_PD") {
+      direction : output;
+      capacitance : 0.0009;
+    }
+    pin("CLK_IN_PU") {
+      direction : output;
+      capacitance : 0.0008;
+    }
+    pin("GPIO0_CS") {
+      direction : output;
+      capacitance : 0.0016;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.71918,2.73765,2.79412,2.89418,3.05020,3.27106,3.56329,3.93168,4.38407,4.92345");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10949,0.13228,0.21567,0.38512,0.66299,1.05722,1.57700,2.23700,3.04078,4.00022");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.57828,2.59525,2.64382,2.71975,2.82495,2.96645,3.15185,3.38576,3.67176,4.01323");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10119,0.11778,0.16869,0.26092,0.40997,0.63447,0.94067,1.33100,1.80747,2.37653");
+        }
+      }
+    }
+    pin("GPIO0_IE") {
+      direction : output;
+      capacitance : 0.0018;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.63190,2.64837,2.70259,2.80313,2.96139,3.18474,3.47854,3.84936,4.30236,4.84254");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08630,0.11067,0.19826,0.37549,0.65785,1.05666,1.57883,2.23800,3.04217,4.00231");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.81642,2.83227,2.87828,2.95229,3.05662,3.19845,3.38442,3.61912,3.90512,4.24693");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08503,0.10171,0.15367,0.24949,0.40397,0.63200,0.94020,1.33100,1.80781,2.37700");
+        }
+      }
+    }
+    pin("GPIO0_IN") {
+      direction : input;
+      capacitance : 0.0051;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : hold_rising;
+        rise_constraint(scalar) {
+          values("0.90905");
+        }
+        fall_constraint(scalar) {
+          values("0.92777");
+        }
+      }
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : setup_rising;
+        rise_constraint(scalar) {
+          values("-0.65041");
+        }
+        fall_constraint(scalar) {
+          values("-0.61389");
+        }
+      }
+    }
+    pin("GPIO0_OE") {
+      direction : output;
+      capacitance : 0.0035;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.52717,2.54493,2.60019,2.69990,2.85584,3.07701,3.36994,3.73899,4.19199,4.73203");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10168,0.12541,0.20947,0.38043,0.65915,1.05596,1.57704,2.23704,3.04204,3.99900");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.40444,2.42090,2.46813,2.54298,2.64747,2.78899,2.97442,3.20912,3.49512,3.83617");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09341,0.11000,0.16124,0.25469,0.40626,0.63323,0.94020,1.33100,1.80705,2.37700");
+        }
+      }
+    }
+    pin("GPIO0_OUT") {
+      direction : output;
+      capacitance : 0.0030;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("4.31441,4.33145,4.38600,4.48577,4.64258,4.86481,5.15839,5.52814,5.98114,6.52189");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09449,0.11864,0.20385,0.37744,0.65837,1.05525,1.57775,2.23775,3.04275,3.99900");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("4.12546,4.14192,4.18914,4.26399,4.36848,4.50999,4.69543,4.93013,5.21613,5.55718");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09338,0.10997,0.16121,0.25467,0.40625,0.63322,0.94020,1.33100,1.80705,2.37700");
+        }
+      }
+    }
+    pin("GPIO0_PD") {
+      direction : output;
+      capacitance : 0.0019;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.70517,2.72360,2.77997,2.88001,3.03603,3.25690,3.54918,3.91761,4.37004,4.90948");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10896,0.13181,0.21524,0.38480,0.66272,1.05713,1.57700,2.23700,3.04087,4.00013");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.56537,2.58231,2.63078,2.70664,2.81179,2.95329,3.13869,3.37265,3.65865,4.00009");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10065,0.11724,0.16818,0.26048,0.40971,0.63439,0.94063,1.33100,1.80744,2.37656");
+        }
+      }
+    }
+    pin("GPIO0_PDRV0") {
+      direction : output;
+      capacitance : 0.0038;
+    }
+    pin("GPIO0_PDRV1") {
+      direction : output;
+      capacitance : 0.0036;
+    }
+    pin("GPIO0_PU") {
+      direction : output;
+      capacitance : 0.0018;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.40228,2.41945,2.47411,2.57387,2.73054,2.95259,3.24607,3.61570,4.06870,4.60934");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09567,0.11975,0.20477,0.37793,0.65850,1.05536,1.57764,2.23764,3.04264,3.99900");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.29466,2.31074,2.35718,2.43150,2.53589,2.67761,2.86338,3.09808,3.38408,3.72561");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08808,0.10472,0.15642,0.25137,0.40480,0.63245,0.94020,1.33100,1.80753,2.37700");
+        }
+      }
+    }
+    pin("GPIO0_SL") {
+      direction : output;
+      capacitance : 0.0019;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.30568,2.32246,2.37676,2.47660,2.63377,2.85641,3.15021,3.52026,3.97326,4.51421");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09167,0.11597,0.20169,0.37635,0.65809,1.05510,1.57805,2.23800,3.04295,3.99919");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.20863,2.22445,2.27038,2.34434,2.44867,2.59051,2.77651,3.01121,3.29721,3.63907");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08456,0.10124,0.15325,0.24919,0.40384,0.63193,0.94020,1.33100,1.80785,2.37700");
+        }
+      }
+    }
+    pin("GPIO1_CS") {
+      direction : output;
+      capacitance : 0.0017;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.82191,2.84068,2.89767,2.99790,3.15398,3.37473,3.66665,4.03476,4.48687,5.02599");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.11284,0.13521,0.21832,0.38717,0.66470,1.05778,1.57700,2.23700,3.04022,4.00078");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.67331,2.69050,2.73965,2.81606,2.92159,3.06309,3.24849,3.48202,3.76802,4.10971");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10454,0.12114,0.17193,0.26365,0.41162,0.63502,0.94089,1.33100,1.80769,2.37631");
+        }
+      }
+    }
+    pin("GPIO1_IE") {
+      direction : output;
+      capacitance : 0.0017;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("3.05751,3.07429,3.12858,3.22843,3.38561,3.60827,3.90207,4.27212,4.72512,5.26607");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09160,0.11591,0.20165,0.37634,0.65808,1.05512,1.57806,2.23800,3.04294,3.99923");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("3.32916,3.34563,3.39288,3.46774,3.57223,3.71375,3.89917,4.13387,4.41987,4.76090");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09355,0.11013,0.16136,0.25477,0.40630,0.63325,0.94020,1.33100,1.80703,2.37700");
+        }
+      }
+    }
+    pin("GPIO1_IN") {
+      direction : input;
+      capacitance : 0.0060;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : hold_rising;
+        rise_constraint(scalar) {
+          values("0.91806");
+        }
+        fall_constraint(scalar) {
+          values("0.93724");
+        }
+      }
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : setup_rising;
+        rise_constraint(scalar) {
+          values("-0.65978");
+        }
+        fall_constraint(scalar) {
+          values("-0.62357");
+        }
+      }
+    }
+    pin("GPIO1_OE") {
+      direction : output;
+      capacitance : 0.0030;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.83689,2.85579,2.91300,3.01331,3.16941,3.39011,3.68191,4.04991,4.50191,5.04090");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.11425,0.13645,0.21944,0.38803,0.66543,1.05803,1.57702,2.23700,3.04000,4.00099");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.68535,2.70263,2.75204,2.82865,2.93432,3.07582,3.26122,3.49459,3.78059,4.12237");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10598,0.12257,0.17331,0.26481,0.41232,0.63525,0.94098,1.33100,1.80778,2.37622");
+        }
+      }
+    }
+    pin("GPIO1_OUT") {
+      direction : output;
+      capacitance : 0.0029;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("4.42014,4.43821,4.49400,4.59385,4.74980,4.97080,5.26342,5.63216,6.08491,6.62466");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10516,0.12848,0.21223,0.38247,0.66077,1.05651,1.57700,2.23700,3.04149,3.99951");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("4.25325,4.27002,4.31805,4.39355,4.49845,4.63995,4.82535,5.05959,5.34559,5.68686");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09810,0.11469,0.16573,0.25840,0.40845,0.63398,0.94047,1.33100,1.80727,2.37673");
+        }
+      }
+    }
+    pin("GPIO1_PD") {
+      direction : output;
+      capacitance : 0.0019;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.79307,2.81181,2.86874,2.96896,3.12503,3.34579,3.63774,4.00589,4.45803,4.99717");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.11247,0.13488,0.21803,0.38694,0.66451,1.05771,1.57700,2.23700,3.04029,4.00071");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.64538,2.66254,2.71163,2.78799,2.89348,3.03498,3.22038,3.45395,3.73995,4.08162");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.10418,0.12077,0.17157,0.26335,0.41144,0.63496,0.94086,1.33100,1.80766,2.37634");
+        }
+      }
+    }
+    pin("GPIO1_PDRV0") {
+      direction : output;
+      capacitance : 0.0027;
+    }
+    pin("GPIO1_PDRV1") {
+      direction : output;
+      capacitance : 0.0027;
+    }
+    pin("GPIO1_PU") {
+      direction : output;
+      capacitance : 0.0019;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.38658,2.40368,2.45828,2.55805,2.71479,2.93694,3.23048,3.60018,4.05318,4.59388");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09501,0.11913,0.20425,0.37765,0.65843,1.05530,1.57770,2.23770,3.04270,3.99900");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.28063,2.29666,2.34302,2.41728,2.52166,2.66340,2.84921,3.08391,3.36991,3.71149");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08749,0.10414,0.15589,0.25101,0.40464,0.63236,0.94020,1.33100,1.80759,2.37700");
+        }
+      }
+    }
+    pin("GPIO1_SL") {
+      direction : output;
+      capacitance : 0.0018;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.31251,2.32930,2.38360,2.48341,2.64052,2.86313,3.15693,3.52694,3.97994,4.52093");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09194,0.11624,0.20186,0.37639,0.65810,1.05502,1.57801,2.23800,3.04299,3.99904");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.21432,2.23015,2.27612,2.35011,2.45444,2.59627,2.78226,3.01696,3.30296,3.64479");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08480,0.10148,0.15346,0.24934,0.40390,0.63197,0.94020,1.33100,1.80783,2.37700");
+        }
+      }
+    }
+    pin("IN_BPF") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("IN_SCHMITT") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("JUNCTION") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("NRST_IN") {
+      direction : input;
+      capacitance : 0.0044;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : hold_rising;
+        rise_constraint(scalar) {
+          values("0.86021");
+        }
+        fall_constraint(scalar) {
+          values("0.76190");
+        }
+      }
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : setup_rising;
+        rise_constraint(scalar) {
+          values("-0.54559");
+        }
+        fall_constraint(scalar) {
+          values("-0.50460");
+        }
+      }
+    }
+    pin("NRST_IN_PD") {
+      direction : output;
+      capacitance : 0.0016;
+    }
+    pin("NRST_IN_PU") {
+      direction : output;
+      capacitance : 0.0014;
+    }
+    pin("OTA_IN_M") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("RX_IN_N") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("RX_IN_P") {
+      direction : input;
+      clock : true;
+      capacitance : 0.0713;
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : min_clock_tree_path;
+        cell_rise(scalar) {
+          values("0.71047");
+        }
+        cell_fall(scalar) {
+          values("0.69667");
+        }
+      }
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : max_clock_tree_path;
+        cell_rise(scalar) {
+          values("0.71231");
+        }
+        cell_fall(scalar) {
+          values("0.69849");
+        }
+      }
+    }
+    pin("SCL") {
+      direction : input;
+      capacitance : 0.0036;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : hold_rising;
+        rise_constraint(scalar) {
+          values("0.77549");
+        }
+        fall_constraint(scalar) {
+          values("0.79786");
+        }
+      }
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : setup_rising;
+        rise_constraint(scalar) {
+          values("-0.50350");
+        }
+        fall_constraint(scalar) {
+          values("-0.48435");
+        }
+      }
+    }
+    pin("SCL_PD") {
+      direction : output;
+      capacitance : 0.0009;
+    }
+    pin("SCL_PU") {
+      direction : output;
+      capacitance : 0.0009;
+    }
+    pin("SDA_CS") {
+      direction : output;
+      capacitance : 0.0008;
+    }
+    pin("SDA_IE") {
+      direction : output;
+      capacitance : 0.0010;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.20507,2.22177,2.27605,2.37608,2.53354,2.75637,3.05017,3.42043,3.87343,4.41417");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.09023,0.11455,0.20077,0.37612,0.65802,1.05551,1.57826,2.23800,3.04274,4.00003");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.11429,2.13001,2.17576,2.24959,2.35389,2.49578,2.68186,2.91656,3.20256,3.54453");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08327,0.09997,0.15208,0.24839,0.40349,0.63175,0.94020,1.33100,1.80797,2.37700");
+        }
+      }
+    }
+    pin("SDA_IN") {
+      direction : input;
+      capacitance : 0.0045;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : hold_rising;
+        rise_constraint(scalar) {
+          values("0.88288");
+        }
+        fall_constraint(scalar) {
+          values("0.90001");
+        }
+      }
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : setup_rising;
+        rise_constraint(scalar) {
+          values("-0.62437");
+        }
+        fall_constraint(scalar) {
+          values("-0.58566");
+        }
+      }
+    }
+    pin("SDA_OE") {
+      direction : output;
+      capacitance : 0.0011;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.17129,2.18769,2.24209,2.34406,2.50363,2.72733,3.02220,3.39320,3.84620,4.38718");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08090,0.10618,0.19545,0.37471,0.65858,1.05602,1.57802,2.23800,3.04200,3.99811");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.28108,2.29669,2.34267,2.41684,2.52123,2.66350,2.84960,3.08467,3.37067,3.71267");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.07974,0.09666,0.14986,0.24700,0.40294,0.63216,0.94029,1.33100,1.80707,2.37700");
+        }
+      }
+    }
+    pin("SDA_OUT") {
+      direction : output;
+      capacitance : 0.0015;
+    }
+    pin("SDA_PD") {
+      direction : output;
+      capacitance : 0.0012;
+    }
+    pin("SDA_PDRV0") {
+      direction : output;
+      capacitance : 0.0012;
+    }
+    pin("SDA_PDRV1") {
+      direction : output;
+      capacitance : 0.0016;
+    }
+    pin("SDA_PU") {
+      direction : output;
+      capacitance : 0.0009;
+    }
+    pin("SDA_SL") {
+      direction : output;
+      capacitance : 0.0008;
+    }
+    pin("TRIG_OUT_CS") {
+      direction : output;
+      capacitance : 0.0008;
+    }
+    pin("TRIG_OUT_IE") {
+      direction : output;
+      capacitance : 0.0009;
+    }
+    pin("TRIG_OUT_IN") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("TRIG_OUT_OE") {
+      direction : output;
+      capacitance : 0.0014;
+    }
+    pin("TRIG_OUT_OUT") {
+      direction : output;
+      capacitance : 0.0008;
+      timing() {
+        related_pin : "CLK_IN";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("2.00211,2.01851,2.07283,2.17436,2.33355,2.55718,2.85168,3.22268,3.67567,4.21631");
+        }
+        rise_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.08238,0.10735,0.19617,0.37492,0.65831,1.05637,1.57837,2.23800,3.04200,3.99983");
+        }
+        cell_fall(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("1.94310,1.95871,2.00469,2.07887,2.18327,2.32555,2.51165,2.74673,3.03273,3.37473");
+        }
+        fall_transition(template_1) {
+          index_1("0.00100,  0.00264,  0.00840,  0.01941,  0.03655,  0.06060,  0.09225,  0.13210,  0.18080,  0.23880");
+          values("0.07965,0.09657,0.14980,0.24696,0.40292,0.63218,0.94030,1.33100,1.80705,2.37700");
+        }
+      }
+    }
+    pin("TRIG_OUT_PD") {
+      direction : output;
+      capacitance : 0.0012;
+    }
+    pin("TRIG_OUT_PDRV0") {
+      direction : output;
+      capacitance : 0.0015;
+    }
+    pin("TRIG_OUT_PDRV1") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("TRIG_OUT_PU") {
+      direction : output;
+      capacitance : 0.0009;
+    }
+    pin("TRIG_OUT_SL") {
+      direction : output;
+      capacitance : 0.0010;
+    }
+  }
+
+}

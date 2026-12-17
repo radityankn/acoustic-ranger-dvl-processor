@@ -279,11 +279,7 @@ module top_level #(parameter GPIO_NUMBER = 2) (
         .nrst_in_pu_control(NRST_IN_PU),
         .nrst_in_pd_control(NRST_IN_PD)
     );
-
-    beta_multiplier_init beta_multiplier(
-        .CLK_I(CLK_IN),
-        .RST_I(rst_buffer[1]),
-        .beta_multiplier_init(BETA_MULTIPLIER_INIT)
-    );
+    // analog_module my_analog()
+    // analog macro instantiated here
 
 endmodule

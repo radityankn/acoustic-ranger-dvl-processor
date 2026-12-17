@@ -21,8 +21,8 @@ set_units -time ns -capacitance pF
 
 # Define the existing clock in the file for analysis. Here we are using 2 clocks
 # because there are 2 different clocks for this block's operation
-create_clock -name system_clock -period 100 -waveform {0.0 50.0} [get_ports EXT_CLK_IN]
-create_clock -name signal_clock -period 4000 -waveform {0.0 2000.0} [get_ports SIGNAL_INPUT]
+create_clock -name system_clock -period 100 -waveform {0.0 50.0} [get_ports CLK_IN]
+create_clock -name signal_clock -period 4000 -waveform {0.0 2000.0} [get_ports RX_IN_P]
 
 # group the aforementioned clock, declare them as asynchronous to avoid analysis error
 # involving paths between these domains
@@ -36,7 +36,7 @@ set_clock_uncertainty $clock_uncertainty [get_clocks system_clock]
 # set input and output delay to represent the time needed before it reaches the FF's
 # input pin. The input ones needed supposedly for setup time information, while the 
 # output ones are used for the desired hold time information of the design. 
-set non_clock_inputs [lsearch -inline -all -not -exact [all_inputs] [get_ports {EXT_CLK_IN SIGNAL_INPUT}]]
+set non_clock_inputs [lsearch -inline -all -not -exact [all_inputs] [get_ports {CLK_IN RX_IN_P}]]
 set_input_delay [expr $clock_period * $io_delay_percentage] -clock [get_clocks system_clock] $non_clock_inputs
 set_output_delay [expr $clock_period * $io_delay_percentage] -clock [get_clocks system_clock] [all_outputs]
 

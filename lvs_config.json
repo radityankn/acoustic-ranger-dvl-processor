@@ -24,10 +24,7 @@
 		""
 	],
 	"LVS_VERILOG_FILES": [
-		"$UPRJ_ROOT/design/digital/top_level.v",
-        "$UPRJ_ROOT/design/digital/I2C/i2c_controller_wb_master.v",
-		"$UPRJ_ROOT/design/digital/TDC/frequency_counter.v",
-		"$UPRJ_ROOT/design/digital/misc/reg_bank.v"
+		"$UPRJ_ROOT/layout/top_level/pnl/top_level.pnl.v"
 	],
-	"LAYOUT_FILE": "$UPRJ_ROOT/layout/top_level/$TOP_LAYOUT.gds"
+	"LAYOUT_FILE": "$UPRJ_ROOT/layout/top_level/gds/$TOP_LAYOUT.gds"
 }
