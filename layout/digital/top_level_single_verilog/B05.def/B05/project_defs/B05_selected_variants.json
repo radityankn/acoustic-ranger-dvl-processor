@@ -1,38 +1,218 @@
 {
   "project_size": {
-    "source_gds": "/Users/kanobailey/chipathon/2026/data/B05/layout/top_level/top_level.gds",
+    "source_gds": "/home/mitch/2026/integration-data/B05/layout/top_level/top_level.gds",
     "top_cell": "top_level",
     "block_type": "digital",
     "layout_dbu_microns": 0.001,
     "physical_bbox_dbu": [
       7410,
-      19170,
-      245710,
-      494350
+      15250,
+      282670,
+      427710
     ],
     "physical_bbox_microns": [
       "7.41",
-      "19.17",
-      "245.71",
-      "494.35"
+      "15.25",
+      "282.67",
+      "427.71"
     ],
     "prboundary_dbu": [
       0,
       0,
-      253120,
-      510720
+      290390,
+      446780
     ],
     "prboundary_microns": [
       "0",
       "0",
-      "253.12",
-      "510.72"
+      "290.39",
+      "446.78"
     ],
-    "width_microns": "238.3",
-    "height_microns": "475.18",
+    "width_microns": "275.26",
+    "height_microns": "412.46",
     "top_cell_text": [
       {
         "text": "BPF_OUT",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "EXT_CLK_IN",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "EXT_CLK_PD",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "EXT_CLK_PU",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_CS",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_IE",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_IN",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_OE",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_OUT",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_PD",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_PDRV0",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_PDRV1",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_PU",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO0_SL",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_CS",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_IE",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_IN",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_OE",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_OUT",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_PD",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_PDRV0",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_PDRV1",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_PU",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "GPIO1_SL",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SCL_IN",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SCL_PD",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SCL_PU",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_CS",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_IE",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_IN",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_OE",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_OUT",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_PD",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_PDRV0",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_PDRV1",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_PU",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "I2C_SDA_SL",
         "layer": 42,
         "datatype": 10
       },
@@ -52,107 +232,22 @@
         "datatype": 10
       },
       {
+        "text": "NRST_IN",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "NRST_PD",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
+        "text": "NRST_PU",
+        "layer": 42,
+        "datatype": 10
+      },
+      {
         "text": "OTA_IN_M",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_A[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_A[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_CS[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_CS[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_IE[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_IE[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_OE[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_OE[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PDRV0[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PDRV0[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PDRV1[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PDRV1[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PD[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PD[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PU[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_PU[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_SL[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_SL[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_Y[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "PAD_Y[1]",
         "layer": 42,
         "datatype": 10
       },
@@ -167,143 +262,83 @@
         "datatype": 10
       },
       {
-        "text": "ext_clk_in",
+        "text": "TRIG_OUT_CS",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "ext_clk_in_pd_control",
+        "text": "TRIG_OUT_IE",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "ext_clk_in_pu_control",
+        "text": "TRIG_OUT_OE",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "ext_rst_n_in",
+        "text": "TRIG_OUT_OUT",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "i2c_scl_in",
+        "text": "TRIG_OUT_PD",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "i2c_scl_in_pd_control",
+        "text": "TRIG_OUT_PDRV0",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "i2c_scl_in_pu_control",
+        "text": "TRIG_OUT_PDRV1",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_in",
+        "text": "TRIG_OUT_PU",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_cs_control",
+        "text": "TRIG_OUT_SL",
         "layer": 42,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_pd_control",
-        "layer": 42,
+        "text": "BYPASS_PIN_CONTROL[0]",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_pdrv_control[0]",
-        "layer": 42,
+        "text": "BYPASS_PIN_CONTROL[1]",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_pdrv_control[1]",
-        "layer": 42,
+        "text": "BYPASS_PIN_CONTROL[2]",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_pin_ctrl",
-        "layer": 42,
+        "text": "PGA_GAIN_CONTROL[0]",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_pin_ctrl_n",
-        "layer": 42,
+        "text": "PGA_GAIN_CONTROL[1]",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_pu_control",
-        "layer": 42,
+        "text": "PGA_GAIN_CONTROL[2]",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "i2c_sda_out_sl_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "nrst_in_pd_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "nrst_in_pu_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_cs_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_ie_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_oe_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_pd_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_pdrv_control[0]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_pdrv_control[1]",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_pu_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trig_out_sl_control",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "trigger_signal_out",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "VDD",
-        "layer": 81,
+        "text": "SIGNAL_INPUT",
+        "layer": 36,
         "datatype": 10
       },
       {
@@ -354,48 +389,12 @@
       {
         "text": "VSS",
         "layer": 46,
-        "datatype": 10
-      },
-      {
-        "text": "bypass_pin_control[0]",
-        "layer": 36,
-        "datatype": 10
-      },
-      {
-        "text": "bypass_pin_control[1]",
-        "layer": 36,
-        "datatype": 10
-      },
-      {
-        "text": "bypass_pin_control[2]",
-        "layer": 36,
-        "datatype": 10
-      },
-      {
-        "text": "pga_gain_control[0]",
-        "layer": 36,
-        "datatype": 10
-      },
-      {
-        "text": "pga_gain_control[1]",
-        "layer": 36,
-        "datatype": 10
-      },
-      {
-        "text": "pga_gain_control[2]",
-        "layer": 36,
-        "datatype": 10
-      },
-      {
-        "text": "signal_input",
-        "layer": 36,
         "datatype": 10
       }
     ]
   },
   "participant_pin_count": 16,
   "selected_variants": [
-    "BV",
-    "BH"
+    "BV"
   ]
 }

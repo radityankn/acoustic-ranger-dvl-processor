@@ -1,0 +1,81 @@
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+# Chipathon 2026: Project configuration
+# LICENSE: Apache License Version 2.0
+# http://www.apache.org/licenses/
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+
+# data will be pulled from main branch of the repo.
+# please be sure that the main branch contains the data you want to submit.
+# This file will be updated with more information later
+
+# ======================================================
+# Project metadata (used for documentation / review)
+# ======================================================
+project:
+  title: "Ultrasonic Array Receiver for Doppler Velocity Logger"
+  team: "B05-Acoustic Ranger"
+  discord: "Raditya Putra"
+  description: "Acoustic Ranging and Doppler Effect Detector"
+  lvs_config: "lvs_config.json"
+  gf_def_ready: true
+  ws_def_ready: true
+  drc_ready: false
+  lvs_ready: false
+  export_control: "documents/Export_Control_GF_Rev8.2_B05.docx"
+
+pins:
+  # 1
+  - name: VSS
+    io_type: ground
+  # 2
+  - name: VDD
+    io_type: power
+  # 3
+  - name: SCL
+    io_type: input_schmitt
+  # 4
+  - name: SDA
+    io_type: bidirectional
+  # 5
+  - name: BPF_OUT
+    io_type: analog
+    secondary_esd: true
+  # 6
+  - name: OTA_IN_M
+    io_type: analog
+    secondary_esd: true
+  # 7
+  - name: JUNCTION
+    io_type: analog
+    secondary_esd: true
+  # 8
+  - name: TRIG_OUT
+    io_type: bidirectional
+  # 9
+  - name: RX_IN_P
+    io_type: analog
+    secondary_esd: true
+  # 10
+  - name: RX_IN_N
+    io_type: analog
+    secondary_esd: true
+  # 11
+  - name: CLK_IN
+    io_type: input_cmos
+  # 12
+  - name: NRST_IN 
+    io_type: input_schmitt
+  # 13
+  - name: IN_BPF
+    io_type: analog
+    secondary_esd: true
+  # 14
+  - name: IN_SCHMITT
+    io_type: analog
+    secondary_esd: true
+  # 15
+  - name: GPIO0
+    io_type: bidirectional
+  # 16
+  - name: GPIO1
+    io_type: bidirectional

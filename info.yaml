@@ -31,10 +31,10 @@ pins:
   - name: VDD
     io_type: power
   # 3
-  - name: SCL
+  - name: I2C_SCL
     io_type: input_schmitt
   # 4
-  - name: SDA
+  - name: I2C_SDA
     io_type: bidirectional
   # 5
   - name: BPF_OUT
@@ -60,7 +60,7 @@ pins:
     io_type: analog
     secondary_esd: true
   # 11
-  - name: CLK_IN
+  - name: EXT_CLK_IN
     io_type: input_cmos
   # 12
   - name: NRST_IN 

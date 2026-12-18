@@ -1,6 +1,6 @@
-spec_blob_sha: 7398a4da36e4d6ad9f9b76c06813b073c9c0ed2f
-source_info: data/B05/info.yaml
-source_template: /Users/kanobailey/chipathon/2026/padring/chipathon2026-system/padring_template.cfg
+spec_blob_sha: 781c8681fb7ed87259f9f2f0781f88d103ddd308
+source_info: /home/mitch/2026/integration-data/B05/info.yaml
+source_template: /home/mitch/padring_chipathon2026/chipathon2026-system/padring_template.cfg
 block: BV
 team_code: B05_BV
 design_name: B05_BV_padring
@@ -20,13 +20,13 @@ pads:
   io_type: power
   cell: gf180mcu_fd_io__dvdd
 - pin_index: 2
-  pin_name: SCL
+  pin_name: I2C_SCL_IN
   slot: W14
   instance: W14
   io_type: input_schmitt
   cell: gf180mcu_fd_io__in_s
 - pin_index: 3
-  pin_name: SDA
+  pin_name: I2C_SDA
   slot: W15
   instance: W15
   io_type: bidirectional
@@ -73,7 +73,7 @@ pads:
   cell: gf180mcu_fd_io__asig_5p0
   secondary_esd: true
 - pin_index: 10
-  pin_name: CLK_IN
+  pin_name: EXT_CLK_IN
   slot: W22
   instance: W22
   io_type: input_cmos

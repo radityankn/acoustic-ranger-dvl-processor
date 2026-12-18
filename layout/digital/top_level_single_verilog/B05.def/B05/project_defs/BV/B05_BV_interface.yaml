@@ -1,6 +1,6 @@
-spec_blob_sha: 7398a4da36e4d6ad9f9b76c06813b073c9c0ed2f
-source_mapping: build/padframes/B05/project_defs/BV/B05_BV_pad_map.yaml
-source_padring_def: build/padframes/B05/project_defs/BV/B05_BV_padring.def
+spec_blob_sha: 781c8681fb7ed87259f9f2f0781f88d103ddd308
+source_mapping: /home/mitch/2026/runs/20261217-1/padframes/B05/project_defs/BV/B05_BV_pad_map.yaml
+source_padring_def: /home/mitch/2026/runs/20261217-1/padframes/B05/project_defs/BV/B05_BV_padring.def
 variant: BV
 origin_microns:
 - '350'
@@ -238,9 +238,9 @@ pins:
     - 21272
     - 200
     - 23172
-- user_pin_name: SCL
-  default_project_pin: SCL_PU
-  project_pin: SCL_PU
+- user_pin_name: I2C_SCL_IN
+  default_project_pin: I2C_SCL_IN_PU
+  project_pin: I2C_SCL_IN_PU
   cell_terminal: PU
   padring_instance: W14
   physical_pad_slot: W14
@@ -264,9 +264,9 @@ pins:
     - 54731
     - 200
     - 54807
-- user_pin_name: SCL
-  default_project_pin: SCL_PD
-  project_pin: SCL_PD
+- user_pin_name: I2C_SCL_IN
+  default_project_pin: I2C_SCL_IN_PD
+  project_pin: I2C_SCL_IN_PD
   cell_terminal: PD
   padring_instance: W14
   physical_pad_slot: W14
@@ -290,9 +290,9 @@ pins:
     - 53858
     - 200
     - 53934
-- user_pin_name: SCL
-  default_project_pin: SCL
-  project_pin: SCL
+- user_pin_name: I2C_SCL_IN
+  default_project_pin: I2C_SCL_IN
+  project_pin: I2C_SCL_IN
   cell_terminal: Y
   padring_instance: W14
   physical_pad_slot: W14
@@ -316,9 +316,9 @@ pins:
     - 41752
     - 200
     - 41828
-- user_pin_name: SDA
-  default_project_pin: SDA_CS
-  project_pin: SDA_CS
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_CS
+  project_pin: I2C_SDA_CS
   cell_terminal: CS
   padring_instance: W15
   physical_pad_slot: W15
@@ -342,9 +342,9 @@ pins:
     - 75252
     - 200
     - 75328
-- user_pin_name: SDA
-  default_project_pin: SDA_SL
-  project_pin: SDA_SL
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_SL
+  project_pin: I2C_SDA_SL
   cell_terminal: SL
   padring_instance: W15
   physical_pad_slot: W15
@@ -368,9 +368,9 @@ pins:
     - 62190
     - 200
     - 62266
-- user_pin_name: SDA
-  default_project_pin: SDA_IE
-  project_pin: SDA_IE
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_IE
+  project_pin: I2C_SDA_IE
   cell_terminal: IE
   padring_instance: W15
   physical_pad_slot: W15
@@ -394,9 +394,9 @@ pins:
     - 73647
     - 200
     - 73723
-- user_pin_name: SDA
-  default_project_pin: SDA_OE
-  project_pin: SDA_OE
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_OE
+  project_pin: I2C_SDA_OE
   cell_terminal: OE
   padring_instance: W15
   physical_pad_slot: W15
@@ -420,9 +420,9 @@ pins:
     - 61898
     - 200
     - 61974
-- user_pin_name: SDA
-  default_project_pin: SDA_PU
-  project_pin: SDA_PU
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_PU
+  project_pin: I2C_SDA_PU
   cell_terminal: PU
   padring_instance: W15
   physical_pad_slot: W15
@@ -446,9 +446,9 @@ pins:
     - 74731
     - 200
     - 74807
-- user_pin_name: SDA
-  default_project_pin: SDA_PD
-  project_pin: SDA_PD
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_PD
+  project_pin: I2C_SDA_PD
   cell_terminal: PD
   padring_instance: W15
   physical_pad_slot: W15
@@ -472,9 +472,9 @@ pins:
     - 73858
     - 200
     - 73934
-- user_pin_name: SDA
-  default_project_pin: SDA_OUT
-  project_pin: SDA_OUT
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_OUT
+  project_pin: I2C_SDA_OUT
   cell_terminal: A
   padring_instance: W15
   physical_pad_slot: W15
@@ -498,9 +498,9 @@ pins:
     - 62044
     - 200
     - 62120
-- user_pin_name: SDA
-  default_project_pin: SDA_PDRV0
-  project_pin: SDA_PDRV0
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_PDRV0
+  project_pin: I2C_SDA_PDRV0
   cell_terminal: PDRV0
   padring_instance: W15
   physical_pad_slot: W15
@@ -524,9 +524,9 @@ pins:
     - 74502
     - 200
     - 74578
-- user_pin_name: SDA
-  default_project_pin: SDA_PDRV1
-  project_pin: SDA_PDRV1
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_PDRV1
+  project_pin: I2C_SDA_PDRV1
   cell_terminal: PDRV1
   padring_instance: W15
   physical_pad_slot: W15
@@ -550,9 +550,9 @@ pins:
     - 74360
     - 200
     - 74436
-- user_pin_name: SDA
-  default_project_pin: SDA_IN
-  project_pin: SDA_IN
+- user_pin_name: I2C_SDA
+  default_project_pin: I2C_SDA_IN
+  project_pin: I2C_SDA_IN
   cell_terminal: Y
   padring_instance: W15
   physical_pad_slot: W15
@@ -1526,9 +1526,9 @@ pins:
     - 184068
     - 200
     - 184576
-- user_pin_name: CLK_IN
-  default_project_pin: CLK_IN_PU
-  project_pin: CLK_IN_PU
+- user_pin_name: EXT_CLK_IN
+  default_project_pin: EXT_CLK_IN_PU
+  project_pin: EXT_CLK_IN_PU
   cell_terminal: PU
   padring_instance: W22
   physical_pad_slot: W22
@@ -1552,9 +1552,9 @@ pins:
     - 214731
     - 200
     - 214807
-- user_pin_name: CLK_IN
-  default_project_pin: CLK_IN_PD
-  project_pin: CLK_IN_PD
+- user_pin_name: EXT_CLK_IN
+  default_project_pin: EXT_CLK_IN_PD
+  project_pin: EXT_CLK_IN_PD
   cell_terminal: PD
   padring_instance: W22
   physical_pad_slot: W22
@@ -1578,9 +1578,9 @@ pins:
     - 213858
     - 200
     - 213934
-- user_pin_name: CLK_IN
-  default_project_pin: CLK_IN
-  project_pin: CLK_IN
+- user_pin_name: EXT_CLK_IN
+  default_project_pin: EXT_CLK_IN
+  project_pin: EXT_CLK_IN
   cell_terminal: Y
   padring_instance: W22
   physical_pad_slot: W22
@@ -2479,34 +2479,142 @@ pins:
     - 86828
     - 222000
 project_gds_size:
-  source_gds: /Users/kanobailey/chipathon/2026/data/B05/layout/top_level/top_level.gds
+  source_gds: /home/mitch/2026/integration-data/B05/layout/top_level/top_level.gds
   top_cell: top_level
   block_type: digital
   layout_dbu_microns: 0.001
   physical_bbox_dbu:
   - 7410
-  - 19170
-  - 245710
-  - 494350
+  - 15250
+  - 282670
+  - 427710
   physical_bbox_microns:
   - '7.41'
-  - '19.17'
-  - '245.71'
-  - '494.35'
+  - '15.25'
+  - '282.67'
+  - '427.71'
   prboundary_dbu:
   - 0
   - 0
-  - 253120
-  - 510720
+  - 290390
+  - 446780
   prboundary_microns:
   - '0'
   - '0'
-  - '253.12'
-  - '510.72'
-  width_microns: '238.3'
-  height_microns: '475.18'
+  - '290.39'
+  - '446.78'
+  width_microns: '275.26'
+  height_microns: '412.46'
   top_cell_text:
   - text: BPF_OUT
+    layer: 42
+    datatype: 10
+  - text: EXT_CLK_IN
+    layer: 42
+    datatype: 10
+  - text: EXT_CLK_PD
+    layer: 42
+    datatype: 10
+  - text: EXT_CLK_PU
+    layer: 42
+    datatype: 10
+  - text: GPIO0_CS
+    layer: 42
+    datatype: 10
+  - text: GPIO0_IE
+    layer: 42
+    datatype: 10
+  - text: GPIO0_IN
+    layer: 42
+    datatype: 10
+  - text: GPIO0_OE
+    layer: 42
+    datatype: 10
+  - text: GPIO0_OUT
+    layer: 42
+    datatype: 10
+  - text: GPIO0_PD
+    layer: 42
+    datatype: 10
+  - text: GPIO0_PDRV0
+    layer: 42
+    datatype: 10
+  - text: GPIO0_PDRV1
+    layer: 42
+    datatype: 10
+  - text: GPIO0_PU
+    layer: 42
+    datatype: 10
+  - text: GPIO0_SL
+    layer: 42
+    datatype: 10
+  - text: GPIO1_CS
+    layer: 42
+    datatype: 10
+  - text: GPIO1_IE
+    layer: 42
+    datatype: 10
+  - text: GPIO1_IN
+    layer: 42
+    datatype: 10
+  - text: GPIO1_OE
+    layer: 42
+    datatype: 10
+  - text: GPIO1_OUT
+    layer: 42
+    datatype: 10
+  - text: GPIO1_PD
+    layer: 42
+    datatype: 10
+  - text: GPIO1_PDRV0
+    layer: 42
+    datatype: 10
+  - text: GPIO1_PDRV1
+    layer: 42
+    datatype: 10
+  - text: GPIO1_PU
+    layer: 42
+    datatype: 10
+  - text: GPIO1_SL
+    layer: 42
+    datatype: 10
+  - text: I2C_SCL_IN
+    layer: 42
+    datatype: 10
+  - text: I2C_SCL_PD
+    layer: 42
+    datatype: 10
+  - text: I2C_SCL_PU
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_CS
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_IE
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_IN
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_OE
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_OUT
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_PD
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_PDRV0
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_PDRV1
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_PU
+    layer: 42
+    datatype: 10
+  - text: I2C_SDA_SL
     layer: 42
     datatype: 10
   - text: IN_BPF
@@ -2518,67 +2626,16 @@ project_gds_size:
   - text: JUNCTION
     layer: 42
     datatype: 10
+  - text: NRST_IN
+    layer: 42
+    datatype: 10
+  - text: NRST_PD
+    layer: 42
+    datatype: 10
+  - text: NRST_PU
+    layer: 42
+    datatype: 10
   - text: OTA_IN_M
-    layer: 42
-    datatype: 10
-  - text: PAD_A[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_A[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_CS[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_CS[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_IE[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_IE[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_OE[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_OE[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_PDRV0[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_PDRV0[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_PDRV1[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_PDRV1[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_PD[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_PD[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_PU[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_PU[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_SL[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_SL[1]
-    layer: 42
-    datatype: 10
-  - text: PAD_Y[0]
-    layer: 42
-    datatype: 10
-  - text: PAD_Y[1]
     layer: 42
     datatype: 10
   - text: RX_IN_N
@@ -2587,89 +2644,53 @@ project_gds_size:
   - text: RX_IN_P
     layer: 42
     datatype: 10
-  - text: ext_clk_in
+  - text: TRIG_OUT_CS
     layer: 42
     datatype: 10
-  - text: ext_clk_in_pd_control
+  - text: TRIG_OUT_IE
     layer: 42
     datatype: 10
-  - text: ext_clk_in_pu_control
+  - text: TRIG_OUT_OE
     layer: 42
     datatype: 10
-  - text: ext_rst_n_in
+  - text: TRIG_OUT_OUT
     layer: 42
     datatype: 10
-  - text: i2c_scl_in
+  - text: TRIG_OUT_PD
     layer: 42
     datatype: 10
-  - text: i2c_scl_in_pd_control
+  - text: TRIG_OUT_PDRV0
     layer: 42
     datatype: 10
-  - text: i2c_scl_in_pu_control
+  - text: TRIG_OUT_PDRV1
     layer: 42
     datatype: 10
-  - text: i2c_sda_in
+  - text: TRIG_OUT_PU
     layer: 42
     datatype: 10
-  - text: i2c_sda_out_cs_control
+  - text: TRIG_OUT_SL
     layer: 42
     datatype: 10
-  - text: i2c_sda_out_pd_control
-    layer: 42
+  - text: BYPASS_PIN_CONTROL[0]
+    layer: 36
     datatype: 10
-  - text: i2c_sda_out_pdrv_control[0]
-    layer: 42
+  - text: BYPASS_PIN_CONTROL[1]
+    layer: 36
     datatype: 10
-  - text: i2c_sda_out_pdrv_control[1]
-    layer: 42
+  - text: BYPASS_PIN_CONTROL[2]
+    layer: 36
     datatype: 10
-  - text: i2c_sda_out_pin_ctrl
-    layer: 42
+  - text: PGA_GAIN_CONTROL[0]
+    layer: 36
     datatype: 10
-  - text: i2c_sda_out_pin_ctrl_n
-    layer: 42
+  - text: PGA_GAIN_CONTROL[1]
+    layer: 36
     datatype: 10
-  - text: i2c_sda_out_pu_control
-    layer: 42
+  - text: PGA_GAIN_CONTROL[2]
+    layer: 36
     datatype: 10
-  - text: i2c_sda_out_sl_control
-    layer: 42
-    datatype: 10
-  - text: nrst_in_pd_control
-    layer: 42
-    datatype: 10
-  - text: nrst_in_pu_control
-    layer: 42
-    datatype: 10
-  - text: trig_out_cs_control
-    layer: 42
-    datatype: 10
-  - text: trig_out_ie_control
-    layer: 42
-    datatype: 10
-  - text: trig_out_oe_control
-    layer: 42
-    datatype: 10
-  - text: trig_out_pd_control
-    layer: 42
-    datatype: 10
-  - text: trig_out_pdrv_control[0]
-    layer: 42
-    datatype: 10
-  - text: trig_out_pdrv_control[1]
-    layer: 42
-    datatype: 10
-  - text: trig_out_pu_control
-    layer: 42
-    datatype: 10
-  - text: trig_out_sl_control
-    layer: 42
-    datatype: 10
-  - text: trigger_signal_out
-    layer: 42
-    datatype: 10
-  - text: VDD
-    layer: 81
+  - text: SIGNAL_INPUT
+    layer: 36
     datatype: 10
   - text: VDD
     layer: 81
@@ -2700,26 +2721,5 @@ project_gds_size:
     datatype: 10
   - text: VSS
     layer: 46
-    datatype: 10
-  - text: bypass_pin_control[0]
-    layer: 36
-    datatype: 10
-  - text: bypass_pin_control[1]
-    layer: 36
-    datatype: 10
-  - text: bypass_pin_control[2]
-    layer: 36
-    datatype: 10
-  - text: pga_gain_control[0]
-    layer: 36
-    datatype: 10
-  - text: pga_gain_control[1]
-    layer: 36
-    datatype: 10
-  - text: pga_gain_control[2]
-    layer: 36
-    datatype: 10
-  - text: signal_input
-    layer: 36
     datatype: 10
 participant_pin_count: 16
