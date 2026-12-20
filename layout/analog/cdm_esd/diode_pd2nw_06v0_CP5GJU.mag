@@ -1,0 +1,87 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1797796467
+<< nwell >>
+rect -876 -876 876 876
+<< pwell >>
+rect -1052 876 1052 1052
+rect -1052 -876 -876 876
+rect 876 -876 1052 876
+rect -1052 -1052 1052 -876
+<< mvpsubdiff >>
+rect -1020 1007 1020 1020
+rect -1020 961 -904 1007
+rect 904 961 1020 1007
+rect -1020 948 1020 961
+rect -1020 904 -948 948
+rect -1020 -904 -1007 904
+rect -961 -904 -948 904
+rect 948 904 1020 948
+rect -1020 -948 -948 -904
+rect 948 -904 961 904
+rect 1007 -904 1020 904
+rect 948 -948 1020 -904
+rect -1020 -961 1020 -948
+rect -1020 -1007 -904 -961
+rect 904 -1007 1020 -961
+rect -1020 -1020 1020 -1007
+<< mvnsubdiff >>
+rect -844 831 844 844
+rect -844 785 -728 831
+rect 728 785 844 831
+rect -844 772 844 785
+rect -844 728 -772 772
+rect -844 -728 -831 728
+rect -785 -728 -772 728
+rect 772 728 844 772
+rect -844 -772 -772 -728
+rect 772 -728 785 728
+rect 831 -728 844 728
+rect 772 -772 844 -728
+rect -844 -785 844 -772
+rect -844 -831 -728 -785
+rect 728 -831 844 -785
+rect -844 -844 844 -831
+<< mvpsubdiffcont >>
+rect -904 961 904 1007
+rect -1007 -904 -961 904
+rect 961 -904 1007 904
+rect -904 -1007 904 -961
+<< mvnsubdiffcont >>
+rect -728 785 728 831
+rect -831 -728 -785 728
+rect 785 -728 831 728
+rect -728 -831 728 -785
+<< mvpdiode >>
+rect -700 687 700 700
+rect -700 -687 -687 687
+rect 687 -687 700 687
+rect -700 -700 700 -687
+<< mvpdiodec >>
+rect -687 -687 687 687
+<< metal1 >>
+rect -1007 961 -904 1007
+rect 904 961 1007 1007
+rect -1007 904 -961 961
+rect 961 904 1007 961
+rect -831 785 -728 831
+rect 728 785 831 831
+rect -831 728 -785 785
+rect 785 728 831 785
+rect -698 -687 -687 687
+rect 687 -687 698 687
+rect -831 -785 -785 -728
+rect 785 -785 831 -728
+rect -831 -831 -728 -785
+rect 728 -831 831 -785
+rect -1007 -961 -961 -904
+rect 961 -961 1007 -904
+rect -1007 -1007 -904 -961
+rect 904 -1007 1007 -961
+<< properties >>
+string FIXED_BBOX -808 -808 808 808
+string gencell diode_pd2nw_06v0
+string library gf180mcu
+string parameters w 7 l 7 area 49.0 peri 28.0 nx 1 ny 1 dummy 0 lmin 0.45 wmin 0.45 class diode elc 1 erc 1 etc 1 ebc 1 glc 1 grc 1 gtc 1 gbc 1 doverlap 0 full_metal 1 compatible {diode_pd2nw_03v3 diode_pd2nw_06v0}
+<< end >>

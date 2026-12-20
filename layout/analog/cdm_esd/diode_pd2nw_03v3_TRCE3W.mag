@@ -1,0 +1,64 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1797796467
+<< error_p >>
+rect -43 -32 -32 32
+<< nwell >>
+rect -205 -205 205 205
+<< pwell >>
+rect -367 205 367 367
+rect -367 -205 -205 205
+rect 205 -205 367 205
+rect -367 -367 367 -205
+<< psubdiff >>
+rect -343 271 343 343
+rect -343 -271 -271 271
+rect 271 -271 343 271
+rect -343 -343 343 -271
+<< nsubdiff >>
+rect -181 168 181 181
+rect -181 118 -61 168
+rect 61 118 181 168
+rect -181 105 181 118
+rect -181 61 -105 105
+rect -181 -61 -168 61
+rect -118 -61 -105 61
+rect 105 61 181 105
+rect -181 -105 -105 -61
+rect 105 -61 118 61
+rect 168 -61 181 61
+rect 105 -105 181 -61
+rect -181 -118 181 -105
+rect -181 -168 -61 -118
+rect 61 -168 181 -118
+rect -181 -181 181 -168
+<< nsubdiffcont >>
+rect -61 118 61 168
+rect -168 -61 -118 61
+rect 118 -61 168 61
+rect -61 -168 61 -118
+<< pdiode >>
+rect -45 32 45 45
+rect -45 -32 -32 32
+rect 32 -32 45 32
+rect -45 -45 45 -32
+<< pdiodec >>
+rect -32 -32 32 32
+<< metal1 >>
+rect -72 118 -61 168
+rect 61 118 72 168
+rect -168 61 -118 72
+rect 118 61 168 72
+rect -43 -32 -32 32
+rect 32 -32 43 32
+rect -168 -72 -118 -61
+rect 118 -72 168 -61
+rect -72 -168 -61 -118
+rect 61 -168 72 -118
+<< properties >>
+string FIXED_BBOX -143 -143 143 143
+string gencell diode_pd2nw_03v3
+string library gf180mcu
+string parameters w 0.45 l 0.45 area 202.5m peri 1.8 nx 1 ny 1 dummy 0 lmin 0.45 wmin 0.45 class diode elc 1 erc 1 etc 1 ebc 1 glc 0 grc 0 gtc 0 gbc 0 doverlap 1 full_metal 0 compatible {diode_pd2nw_03v3 diode_pd2nw_06v0}
+<< end >>

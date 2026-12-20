@@ -1,0 +1,87 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1797796467
+<< nwell >>
+rect -976 -976 976 976
+<< pwell >>
+rect -1152 976 1152 1152
+rect -1152 -976 -976 976
+rect 976 -976 1152 976
+rect -1152 -1152 1152 -976
+<< mvpsubdiff >>
+rect -1120 1107 1120 1120
+rect -1120 1061 -1004 1107
+rect 1004 1061 1120 1107
+rect -1120 1048 1120 1061
+rect -1120 1004 -1048 1048
+rect -1120 -1004 -1107 1004
+rect -1061 -1004 -1048 1004
+rect 1048 1004 1120 1048
+rect -1120 -1048 -1048 -1004
+rect 1048 -1004 1061 1004
+rect 1107 -1004 1120 1004
+rect 1048 -1048 1120 -1004
+rect -1120 -1061 1120 -1048
+rect -1120 -1107 -1004 -1061
+rect 1004 -1107 1120 -1061
+rect -1120 -1120 1120 -1107
+<< mvnsubdiff >>
+rect -944 931 944 944
+rect -944 885 -828 931
+rect 828 885 944 931
+rect -944 872 944 885
+rect -944 828 -872 872
+rect -944 -828 -931 828
+rect -885 -828 -872 828
+rect 872 828 944 872
+rect -944 -872 -872 -828
+rect 872 -828 885 828
+rect 931 -828 944 828
+rect 872 -872 944 -828
+rect -944 -885 944 -872
+rect -944 -931 -828 -885
+rect 828 -931 944 -885
+rect -944 -944 944 -931
+<< mvpsubdiffcont >>
+rect -1004 1061 1004 1107
+rect -1107 -1004 -1061 1004
+rect 1061 -1004 1107 1004
+rect -1004 -1107 1004 -1061
+<< mvnsubdiffcont >>
+rect -828 885 828 931
+rect -931 -828 -885 828
+rect 885 -828 931 828
+rect -828 -931 828 -885
+<< mvpdiode >>
+rect -800 787 800 800
+rect -800 -787 -787 787
+rect 787 -787 800 787
+rect -800 -800 800 -787
+<< mvpdiodec >>
+rect -787 -787 787 787
+<< metal1 >>
+rect -1107 1061 -1004 1107
+rect 1004 1061 1107 1107
+rect -1107 1004 -1061 1061
+rect 1061 1004 1107 1061
+rect -931 885 -828 931
+rect 828 885 931 931
+rect -931 828 -885 885
+rect 885 828 931 885
+rect -798 -787 -787 787
+rect 787 -787 798 787
+rect -931 -885 -885 -828
+rect 885 -885 931 -828
+rect -931 -931 -828 -885
+rect 828 -931 931 -885
+rect -1107 -1061 -1061 -1004
+rect 1061 -1061 1107 -1004
+rect -1107 -1107 -1004 -1061
+rect 1004 -1107 1107 -1061
+<< properties >>
+string FIXED_BBOX -908 -908 908 908
+string gencell diode_pd2nw_06v0
+string library gf180mcu
+string parameters w 8 l 8 area 64.0 peri 32.0 nx 1 ny 1 dummy 0 lmin 0.45 wmin 0.45 class diode elc 1 erc 1 etc 1 ebc 1 glc 1 grc 1 gtc 1 gbc 1 doverlap 0 full_metal 1 compatible {diode_pd2nw_03v3 diode_pd2nw_06v0}
+<< end >>

@@ -1,0 +1,54 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1797796467
+<< error_p >>
+rect -43 -32 -32 32
+<< pwell >>
+rect -221 -221 221 221
+<< mvpsubdiff >>
+rect -197 184 197 197
+rect -197 138 -81 184
+rect 81 138 197 184
+rect -197 125 197 138
+rect -197 81 -125 125
+rect -197 -81 -184 81
+rect -138 -81 -125 81
+rect 125 81 197 125
+rect -197 -125 -125 -81
+rect 125 -81 138 81
+rect 184 -81 197 81
+rect 125 -125 197 -81
+rect -197 -138 197 -125
+rect -197 -184 -81 -138
+rect 81 -184 197 -138
+rect -197 -197 197 -184
+<< mvpsubdiffcont >>
+rect -81 138 81 184
+rect -184 -81 -138 81
+rect 138 -81 184 81
+rect -81 -184 81 -138
+<< mvndiode >>
+rect -45 32 45 45
+rect -45 -32 -32 32
+rect 32 -32 45 32
+rect -45 -45 45 -32
+<< mvndiodec >>
+rect -32 -32 32 32
+<< metal1 >>
+rect -184 138 -81 184
+rect 81 138 184 184
+rect -184 81 -138 138
+rect 138 81 184 138
+rect -43 -32 -32 32
+rect 32 -32 43 32
+rect -184 -138 -138 -81
+rect 138 -138 184 -81
+rect -184 -184 -81 -138
+rect 81 -184 184 -138
+<< properties >>
+string FIXED_BBOX -161 -161 161 161
+string gencell diode_nd2ps_06v0
+string library gf180mcu
+string parameters w 0.45 l 0.45 area 202.5m peri 1.8 nx 1 ny 1 dummy 0 lmin 0.45 wmin 0.45 class diode elc 1 erc 1 etc 1 ebc 1 doverlap 0 full_metal 1 compatible {diode_nd2ps_03v3 diode_nd2ps_06v0}
+<< end >>
