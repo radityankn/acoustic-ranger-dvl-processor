@@ -22,9 +22,11 @@ FP_DEF_TEMPLATE: dir::B05.def/B05/project_defs/BV/B05_BV.def
 MAX_FANOUT_CONSTRAINT: 6
 
 #enable PDN and power-related configs
+PDN_MACRO_CONNECTIONS: ["top_level", "VDD", "VSS", "VDD", "VSS"]
 VDD_NETS: ["VDD"]
 GND_NETS: ["VSS"]
 VERILOG_POWER_DEFINE: "USE_POWER_PINS"
+ERROR_ON_PDN_VIOLATIONS: false
 
 KLAYOUT_DRC_RUNSET: /foss/pdks/gf180mcuD/libs.tech/klayout/tech/drc/gf180mcu.drc
 
