@@ -6,10 +6,7 @@
         "hdlname": "top_level",
         "dynports": "00000000000000000000000000000001",
         "top": "00000000000000000000000000000001",
-        "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:4.1-285.10"
-      },
-      "parameter_default_values": {
-        "GPIO_NUMBER": "00000000000000000000000000000010"
+        "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:4.1-287.10"
       },
       "ports": {
         "VDD": {
@@ -246,7 +243,7 @@
         }
       },
       "cells": {
-        "$/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:181$not$287": {
+        "$/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:182$not$287": {
           "hide_name": 1,
           "type": "$not",
           "parameters": {
@@ -255,7 +252,7 @@
             "Y_WIDTH": "00000000000000000000000000000001"
           },
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:181.33-181.41"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:182.33-182.41"
           },
           "port_directions": {
             "A": "input",
@@ -266,7 +263,7 @@
             "Y": [ 35 ]
           }
         },
-        "$/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:182$or$288": {
+        "$/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:183$or$288": {
           "hide_name": 1,
           "type": "$or",
           "parameters": {
@@ -277,7 +274,7 @@
             "Y_WIDTH": "00000000000000000000000000000001"
           },
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:182.23-182.60"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:183.23-183.60"
           },
           "port_directions": {
             "A": "input",
@@ -290,7 +287,7 @@
             "Y": [ 38 ]
           }
         },
-        "$/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:185$or$291": {
+        "$/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:186$or$291": {
           "hide_name": 1,
           "type": "$or",
           "parameters": {
@@ -301,7 +298,7 @@
             "Y_WIDTH": "00000000000000000000000000001000"
           },
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:185.34-185.93"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:186.34-186.93"
           },
           "port_directions": {
             "A": "input",
@@ -23399,7 +23396,7 @@
             "WIDTH": "00000000000000000000000000000010"
           },
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:198.5-201.8"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:200.5-203.8"
           },
           "port_directions": {
             "CLK": "input",
@@ -29006,7 +29003,7 @@
           "hide_name": 0,
           "bits": [ 38 ],
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:170.10-170.17"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:171.10-171.17"
           }
         },
         "ACK_BUS_CLIENT[0]": {
@@ -29014,7 +29011,7 @@
           "bits": [ 36 ],
           "attributes": {
             "single_bit_vector": "00000000000000000000000000000001",
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:175.10-175.24"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:176.10-176.24"
           }
         },
         "ACK_BUS_CLIENT[1]": {
@@ -29022,7 +29019,7 @@
           "bits": [ 37 ],
           "attributes": {
             "single_bit_vector": "00000000000000000000000000000001",
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:175.10-175.24"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:176.10-176.24"
           }
         },
         "ADDR_BUS": {
@@ -29064,7 +29061,7 @@
           "hide_name": 0,
           "bits": [ 410 ],
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:167.10-167.17"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:168.10-168.17"
           }
         },
         "DATA_BUS_FROM_MASTER": {
@@ -29085,14 +29082,14 @@
           "hide_name": 0,
           "bits": [ 39, 40, 41, 42, 43, 44, 45, 46 ],
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:174.22-174.47"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:175.22-175.47"
           }
         },
         "DATA_BUS_TO_MASTER_CLIENT[1]": {
           "hide_name": 0,
           "bits": [ 47, 48, 49, 50, 51, 52, 53, 54 ],
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:174.22-174.47"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:175.22-175.47"
           }
         },
         "ERR_BUS_CLIENT[0]": {
@@ -29100,7 +29097,7 @@
           "bits": [ 2116 ],
           "attributes": {
             "single_bit_vector": "00000000000000000000000000000001",
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:177.10-177.24"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:178.10-178.24"
           }
         },
         "ERR_BUS_CLIENT[1]": {
@@ -29108,7 +29105,7 @@
           "bits": [ 1023 ],
           "attributes": {
             "single_bit_vector": "00000000000000000000000000000001",
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:177.10-177.24"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:178.10-178.24"
           }
         },
         "GPIO0_CS": {
@@ -29305,7 +29302,7 @@
           "bits": [ 2118 ],
           "attributes": {
             "single_bit_vector": "00000000000000000000000000000001",
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:176.10-176.24"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:177.10-177.24"
           }
         },
         "RTY_BUS_CLIENT[1]": {
@@ -29313,7 +29310,7 @@
           "bits": [ 1025 ],
           "attributes": {
             "single_bit_vector": "00000000000000000000000000000001",
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:176.10-176.24"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:177.10-177.24"
           }
         },
         "RX_IN_N": {
@@ -29425,7 +29422,7 @@
           "hide_name": 0,
           "bits": [ 412 ],
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:168.10-168.17"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:169.10-169.17"
           }
         },
         "TRIG_OUT_CS": {
@@ -29516,7 +29513,7 @@
           "hide_name": 0,
           "bits": [ 414 ],
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:169.10-169.16"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:170.10-170.16"
           }
         },
         "i2c_module.addr_pointer_register_internal": {
@@ -29843,7 +29840,7 @@
           "hide_name": 0,
           "bits": [ 4153, 499 ],
           "attributes": {
-            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:179.15-179.25"
+            "src": "/foss/designs/acoustic-ranger-dvl-processor/design/digital/top_level.v:180.15-180.25"
           }
         },
         "rst_input_internal": {
