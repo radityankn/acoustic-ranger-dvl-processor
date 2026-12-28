@@ -76,40 +76,50 @@ proc pad_net_shapes { nets } {
 }
 
 # Drops a via array filling the rectangle between two adjacent metal layers.
+# It must be a VIARULE-generated via, as pdngen makes: Magic drops or shifts cuts
+# when a DEF via lists its cuts as plain RECTs (XOR and Via4 spacing errors).
 proc pad_add_via { swire lower x1 y1 x2 y2 } {
     set block [ord::get_db_block]
     set tech [ord::get_db_tech]
+    set grid [expr {round(0.005 * $::pad_dbu)}]
     set cut [expr {round(0.26 * $::pad_dbu)}]
-    set pitch [expr {round(0.62 * $::pad_dbu)}] ;# 0.36um space, legal for big arrays
-    set enc [expr {round(0.10 * $::pad_dbu)}]
+    set space [expr {round(0.36 * $::pad_dbu)}] ;# legal for large arrays
+    set pitch [expr {$cut + $space}]
+    set min_enc [expr {round(0.10 * $::pad_dbu)}]
     set w [expr {$x2 - $x1}]
     set h [expr {$y2 - $y1}]
-    set name "pad_via${lower}_${w}_${h}"
+    set upper [expr {$lower + 1}]
+    set name "pad_via${lower}_${upper}_${w}_${h}"
     set via [$block findVia $name]
     if { $via == "NULL" } {
+        set rule [$tech findViaGenerateRule "Via${lower}_GEN_HH"]
+        if { $rule == "NULL" } { error "No via rule Via${lower}_GEN_HH" }
+        set nx [expr {($w - 2 * $min_enc - $cut) / $pitch + 1}]
+        set ny [expr {($h - 2 * $min_enc - $cut) / $pitch + 1}]
+        # Metal enclosure that fills the rectangle, rounded down to the grid
+        set ex [expr {($w - ($nx - 1) * $pitch - $cut) / 2 / $grid * $grid}]
+        set ey [expr {($h - ($ny - 1) * $pitch - $cut) / 2 / $grid * $grid}]
         set via [odb::dbVia_create $block $name]
-        set hw [expr {$w / 2}]
-        set hh [expr {$h / 2}]
-        foreach l [list $lower [expr {$lower + 1}]] {
-            odb::dbBox_create $via [$tech findLayer Metal$l] -$hw -$hh $hw $hh
-        }
-        set nx [expr {($w - 2 * $enc - $cut) / $pitch + 1}]
-        set ny [expr {($h - 2 * $enc - $cut) / $pitch + 1}]
-        # Start on a 0.005um grid point
-        set g [expr {round(0.005 * $::pad_dbu)}]
-        set sx [expr {-((($nx - 1) * $pitch + $cut) / 2 / $g) * $g}]
-        set sy [expr {-((($ny - 1) * $pitch + $cut) / 2 / $g) * $g}]
-        for { set i 0 } { $i < $nx } { incr i } {
-            for { set j 0 } { $j < $ny } { incr j } {
-                set cx [expr {$sx + $i * $pitch}]
-                set cy [expr {$sy + $j * $pitch}]
-                odb::dbBox_create $via [$tech findLayer Via$lower] \
-                    $cx $cy [expr {$cx + $cut}] [expr {$cy + $cut}]
-            }
-        }
+        $via setViaGenerateRule $rule
+        set params [$via getViaParams]
+        $params setXCutSize $cut
+        $params setYCutSize $cut
+        $params setXCutSpacing $space
+        $params setYCutSpacing $space
+        $params setXBottomEnclosure $ex
+        $params setYBottomEnclosure $ey
+        $params setXTopEnclosure $ex
+        $params setYTopEnclosure $ey
+        $params setNumCutRows $ny
+        $params setNumCutCols $nx
+        $params setBottomLayer [$tech findLayer Metal$lower]
+        $params setCutLayer [$tech findLayer Via$lower]
+        $params setTopLayer [$tech findLayer Metal$upper]
+        $via setViaParams $params
     }
     odb::dbSBox_create $swire $via \
-        [expr {($x1 + $x2) / 2}] [expr {($y1 + $y2) / 2}] "STRIPE"
+        [expr {($x1 + $x2) / 2 / $grid * $grid}] \
+        [expr {($y1 + $y2) / 2 / $grid * $grid}] "STRIPE"
 }
 
 proc pad_connect {} {

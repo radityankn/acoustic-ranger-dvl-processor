@@ -3245,12 +3245,12 @@ module top_level (BPF_OUT,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_2 (.I(\reg_bank.blinker_reset_register[1] ),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_2 (.I(\DATA_BUS_FROM_MASTER[1] ),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_3 (.I(net55),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_3 (.I(\i2c_module.RST_I ),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -3260,7 +3260,27 @@ module top_level (BPF_OUT,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_5 (.I(\reg_bank.blinker_reset_register[1] ),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_5 (.I(net55),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_6 (.I(\reg_bank.blinker_reset_register[1] ),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_7 (.I(\reg_bank.blinker_reset_register[1] ),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_8 (.I(\reg_bank.blinker_reset_register[1] ),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_9 (.I(\reg_bank.blinker_reset_register[1] ),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -20917,23 +20937,35 @@ module top_level (BPF_OUT,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_170_527 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_170_527 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_170_559 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_170_529 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_170_584 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_170_532 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_170_592 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_170_564 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_170_594 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_170_572 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_170_574 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_170_584 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_170_587 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -22461,11 +22493,23 @@ module top_level (BPF_OUT,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_176_527 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_176_527 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_176_591 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_176_559 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_176_575 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_176_583 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_176_587 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -35877,11 +35921,15 @@ module top_level (BPF_OUT,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_227_438 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_227_438 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_227_446 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_227_441 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_227_445 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));

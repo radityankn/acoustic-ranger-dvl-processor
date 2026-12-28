@@ -1,0 +1,1989 @@
+[
+  {
+   "pins": [
+      [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "top_level",
+      "top_level"
+   ],
+   "devices": [
+       [
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_64", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_16", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 74],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 593],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_32", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_4", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_1", 127],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_1", 13],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_8", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffq_1", 405],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_1", 201],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_2", 15],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 228],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 32],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 87],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 177],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_2", 6],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 11],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand4_1", 27],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_16", 60],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 12],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_2", 84],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_8", 117],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 95],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 98],
+         ["gf180mcu_fd_sc_mcu7t5v0__antenna", 5],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi22_1", 129],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_1", 128],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 5],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_1", 16],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_1", 11],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_1", 18],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_2", 19],
+         ["gf180mcu_fd_sc_mcu7t5v0__xnor2_1", 30],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 25],
+         ["gf180mcu_fd_sc_mcu7t5v0__mux2_2", 35],
+         ["gf180mcu_fd_sc_mcu7t5v0__mux4_1", 11],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 4],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_4", 40],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 25],
+         ["gf180mcu_fd_sc_mcu7t5v0__dlyc_1", 50],
+         ["gf180mcu_fd_sc_mcu7t5v0__and4_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__or2_1", 18],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor3_1", 19],
+         ["gf180mcu_fd_sc_mcu7t5v0__and4_1", 15],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_1", 14],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai222_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_2", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_2", 39],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 11],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_4", 4],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_4", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand4_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai222_1", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__or3_1", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_3", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_4", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_1", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_8", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__tieh", 14],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_4", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor3_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__tiel", 11],
+         ["gf180mcu_fd_sc_mcu7t5v0__xnor2_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_3", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__or4_1", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_4", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_4", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_2", 1 ]
+       ], [
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_64", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_16", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 74 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 593 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_32", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_4", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_1", 127 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_1", 13 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_8", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffq_1", 405 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_1", 201 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_2", 15 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 228 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 32 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 87 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 177 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_2", 6 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 11 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand4_1", 27 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_16", 60 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 12 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_2", 84 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_8", 117 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 95 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 98 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__antenna", 5 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi22_1", 129 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_1", 128 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 5 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_1", 16 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_1", 11 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_1", 18 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_2", 19 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xnor2_1", 30 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 25 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__mux2_2", 35 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__mux4_1", 11 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 4 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_4", 40 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 25 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dlyc_1", 50 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and4_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__or2_1", 18 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor3_1", 19 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and4_1", 15 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_1", 14 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai222_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_2", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_2", 39 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 11 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_4", 4 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_4", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand4_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai222_1", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__or3_1", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_3", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_4", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_1", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_8", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__tieh", 14 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_4", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor3_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__tiel", 11 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xnor2_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_3", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__or4_1", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_4", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_4", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_2", 1 ]
+       ]
+   ],
+   "nets": [
+    3204,
+    3204
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "CLK_IN",
+        "SDA_IN",
+        "SCL",
+        "NRST_IN",
+        "GPIO1_IN",
+        "GPIO0_IN",
+        "GPIO0_CS",
+        "GPIO1_SL",
+        "GPIO1_PU",
+        "GPIO1_PD",
+        "GPIO1_CS",
+        "GPIO0_SL",
+        "GPIO0_PU",
+        "GPIO0_PD",
+        "SDA_IE",
+        "GPIO1_IE",
+        "GPIO0_IE",
+        "GPIO1_OE",
+        "GPIO0_OE",
+        "TRIG_OUT_OUT",
+        "GPIO1_OUT",
+        "GPIO0_OUT",
+        "SDA_OE",
+        "CLK_IN_PD",
+        "SDA_PD",
+        "SDA_OUT",
+        "SCL_PD",
+        "NRST_IN_PD",
+        "CLK_IN_PU",
+        "TRIG_OUT_SL",
+        "TRIG_OUT_PU",
+        "TRIG_OUT_IE",
+        "TRIG_OUT_CS",
+        "SDA_SL",
+        "NRST_IN_PU",
+        "GPIO1_PDRV1",
+        "TRIG_OUT_PDRV1",
+        "GPIO1_PDRV0",
+        "TRIG_OUT_PDRV0",
+        "GPIO0_PDRV1",
+        "TRIG_OUT_PD",
+        "GPIO0_PDRV0",
+        "TRIG_OUT_OE",
+        "SDA_PU",
+        "SDA_PDRV1",
+        "SDA_PDRV0",
+        "SDA_CS",
+        "SCL_PU",
+        "RX_IN_P",
+        "VDD",
+        "VSS",
+        "BPF_OUT",
+        "IN_BPF",
+        "IN_SCHMITT",
+        "JUNCTION",
+        "OTA_IN_M",
+        "RX_IN_N",
+        "TRIG_OUT_IN"
+      ], [
+        "CLK_IN",
+        "SDA_IN",
+        "SCL",
+        "NRST_IN",
+        "GPIO1_IN",
+        "GPIO0_IN",
+        "GPIO0_CS",
+        "GPIO1_SL",
+        "GPIO1_PU",
+        "GPIO1_PD",
+        "GPIO1_CS",
+        "GPIO0_SL",
+        "GPIO0_PU",
+        "GPIO0_PD",
+        "SDA_IE",
+        "GPIO1_IE",
+        "GPIO0_IE",
+        "GPIO1_OE",
+        "GPIO0_OE",
+        "TRIG_OUT_OUT",
+        "GPIO1_OUT",
+        "GPIO0_OUT",
+        "SDA_OE",
+        "CLK_IN_PD",
+        "SDA_PD",
+        "SDA_OUT",
+        "SCL_PD",
+        "NRST_IN_PD",
+        "CLK_IN_PU",
+        "TRIG_OUT_SL",
+        "TRIG_OUT_PU",
+        "TRIG_OUT_IE",
+        "TRIG_OUT_CS",
+        "SDA_SL",
+        "NRST_IN_PU",
+        "GPIO1_PDRV1",
+        "TRIG_OUT_PDRV1",
+        "GPIO1_PDRV0",
+        "TRIG_OUT_PDRV0",
+        "GPIO0_PDRV1",
+        "TRIG_OUT_PD",
+        "GPIO0_PDRV0",
+        "TRIG_OUT_OE",
+        "SDA_PU",
+        "SDA_PDRV1",
+        "SDA_PDRV0",
+        "SDA_CS",
+        "SCL_PU",
+        "RX_IN_P",
+        "VDD",
+        "VSS",
+        "BPF_OUT",
+        "IN_BPF",
+        "IN_SCHMITT",
+        "JUNCTION",
+        "OTA_IN_M",
+        "RX_IN_N",
+        "TRIG_OUT_IN"
+      ]
+   ]
+  }
+]

@@ -1,0 +1,16 @@
+[WARNING ORD-0039] .openroad ignored with -python
+[WARNING] VSS not found in design but found in config.
+[WARNING] VDD not found in design but found in config.
+Top-level design name: top_level
+Block boundaries: 0 0 1210000 2220000
+Horizontal Tracks Origin: 560, Count: 1982, Step: 1120
+Vertical Tracks Origin: 560, Count: 1080, Step: 1120
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  56
+Total pin count:  56
+Tracks count:  991
+Tracks per pin:  17
+Used tracks count:  936
+Unused track count:  55
+Starting track index:  27

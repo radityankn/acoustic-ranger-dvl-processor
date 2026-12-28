@@ -1,0 +1,241 @@
+[WARNING ORD-0039] .openroad ignored with -python
+[WARNING] Bterm VDD is declared as a 'POWER' pin. It will be ignored.
+[WARNING] Bterm VSS is declared as a 'GROUND' pin. It will be ignored.
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via1 :"
+  	EOLENCLOSURE 0.34 0.06 ;"
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via2 :" EOLENCLOSURE 0.34 0.06 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via3 :" EOLENCLOSURE 0.34 0.06 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via4 :" EOLENCLOSURE 0.34 0.06 ; "
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/techlef/gf180mcu_fd_sc_mcu7t5v0__nom.tlef, created 15 layers, 56 vias
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef at line 2.
+
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef, created 229 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_ef_io__bi_t.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_ef_io__bi_t references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_ef_io__bi_t.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__asig_5p0.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__asig_5p0 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__asig_5p0.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_24t.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__bi_24t references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_24t.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_t.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__bi_t references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_t.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk2.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__brk2 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk2.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk5.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__brk5 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk5.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__cor.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__cor references unknown site GF_COR_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__cor.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvdd.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__dvdd references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvdd.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvss.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__dvss references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvss.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill1.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fill1 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill1.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill10.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fill10 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill10.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill5.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fill5 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill5.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fillnc.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fillnc references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fillnc.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_c.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__in_c references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_c.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_s.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__in_s references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_s.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/B05.def/B05/project_defs/BV/B05_BV.def
+[INFO ODB-0128] Design: B05_BV
+[INFO ODB-0130]     Created 58 pins.
+[INFO ODB-0134] Finished DEF file: /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/B05.def/B05/project_defs/BV/B05_BV.def
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via1 :"
+  	EOLENCLOSURE 0.34 0.06 ;"
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via2 :" EOLENCLOSURE 0.34 0.06 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via3 :" EOLENCLOSURE 0.34 0.06 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer Via4 :" EOLENCLOSURE 0.34 0.06 ; "
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/techlef/gf180mcu_fd_sc_mcu7t5v0__nom.tlef, created 15 layers, 56 vias
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef at line 2.
+
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef, created 229 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_ef_io__bi_t.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_ef_io__bi_t references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_ef_io__bi_t.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__asig_5p0.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__asig_5p0 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__asig_5p0.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_24t.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__bi_24t references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_24t.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_t.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__bi_t references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__bi_t.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk2.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__brk2 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk2.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk5.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__brk5 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__brk5.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__cor.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__cor references unknown site GF_COR_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__cor.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvdd.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__dvdd references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvdd.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvss.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__dvss references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__dvss.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill1.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fill1 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill1.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill10.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fill10 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill10.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill5.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fill5 references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fill5.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fillnc.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__fillnc references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__fillnc.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_c.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__in_c references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_c.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_s.lef at line 2.
+
+[WARNING ODB-0186] macro gf180mcu_fd_io__in_s references unknown site GF_IO_Site
+[INFO ODB-0227] LEF file: /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lef/gf180mcu_fd_io__in_s.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/B05.def/B05/project_defs/BV/B05_BV.def
+[INFO ODB-0128] Design: B05_BV
+[INFO ODB-0130]     Created 58 pins.
+[INFO ODB-0134] Finished DEF file: /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/B05.def/B05/project_defs/BV/B05_BV.def
+Using manufacturing grid: 10 Using dbu per mircons: 2000
+Found 56 block terminals in existing database...
+Found 58 template_bterms…
+Wrote pin BPF_OUT at layer Metal2 at (0, 890160, 2000, 895240, 'FIRM')...
+Wrote pin CLK_IN at layer Metal2 at (0, 2017520, 2000, 2018280, 'FIRM')...
+Wrote pin CLK_IN_PD at layer Metal2 at (0, 2138580, 2000, 2139340, 'FIRM')...
+Wrote pin CLK_IN_PU at layer Metal2 at (0, 2147310, 2000, 2148070, 'FIRM')...
+Wrote pin GPIO0_CS at layer Metal2 at (802520, 2218000, 803280, 2220000, 'FIRM')...
+Wrote pin GPIO0_IE at layer Metal2 at (786470, 2218000, 787230, 2220000, 'FIRM')...
+Wrote pin GPIO0_IN at layer Metal2 at (667520, 2218000, 668280, 2220000, 'FIRM')...
+Wrote pin GPIO0_OE at layer Metal2 at (668980, 2218000, 669740, 2220000, 'FIRM')...
+Wrote pin GPIO0_OUT at layer Metal2 at (670440, 2218000, 671200, 2220000, 'FIRM')...
+Wrote pin GPIO0_PD at layer Metal2 at (788580, 2218000, 789340, 2220000, 'FIRM')...
+Wrote pin GPIO0_PDRV0 at layer Metal2 at (795020, 2218000, 795780, 2220000, 'FIRM')...
+Wrote pin GPIO0_PDRV1 at layer Metal2 at (793600, 2218000, 794360, 2220000, 'FIRM')...
+Wrote pin GPIO0_PU at layer Metal2 at (797310, 2218000, 798070, 2220000, 'FIRM')...
+Wrote pin GPIO0_SL at layer Metal2 at (671900, 2218000, 672660, 2220000, 'FIRM')...
+Wrote pin GPIO1_CS at layer Metal2 at (1002520, 2218000, 1003280, 2220000, 'FIRM')...
+Wrote pin GPIO1_IE at layer Metal2 at (986470, 2218000, 987230, 2220000, 'FIRM')...
+Wrote pin GPIO1_IN at layer Metal2 at (867520, 2218000, 868280, 2220000, 'FIRM')...
+Wrote pin GPIO1_OE at layer Metal2 at (868980, 2218000, 869740, 2220000, 'FIRM')...
+Wrote pin GPIO1_OUT at layer Metal2 at (870440, 2218000, 871200, 2220000, 'FIRM')...
+Wrote pin GPIO1_PD at layer Metal2 at (988580, 2218000, 989340, 2220000, 'FIRM')...
+Wrote pin GPIO1_PDRV0 at layer Metal2 at (995020, 2218000, 995780, 2220000, 'FIRM')...
+Wrote pin GPIO1_PDRV1 at layer Metal2 at (993600, 2218000, 994360, 2220000, 'FIRM')...
+Wrote pin GPIO1_PU at layer Metal2 at (997310, 2218000, 998070, 2220000, 'FIRM')...
+Wrote pin GPIO1_SL at layer Metal2 at (871900, 2218000, 872660, 2220000, 'FIRM')...
+Wrote pin IN_BPF at layer Metal2 at (340160, 2218000, 345240, 2220000, 'FIRM')...
+Wrote pin IN_SCHMITT at layer Metal2 at (540160, 2218000, 545240, 2220000, 'FIRM')...
+Wrote pin JUNCTION at layer Metal2 at (0, 1290160, 2000, 1295240, 'FIRM')...
+Wrote pin NRST_IN at layer Metal2 at (67520, 2218000, 68280, 2220000, 'FIRM')...
+Wrote pin NRST_IN_PD at layer Metal2 at (188580, 2218000, 189340, 2220000, 'FIRM')...
+Wrote pin NRST_IN_PU at layer Metal2 at (197310, 2218000, 198070, 2220000, 'FIRM')...
+Wrote pin OTA_IN_M at layer Metal2 at (0, 1090160, 2000, 1095240, 'FIRM')...
+Wrote pin RX_IN_N at layer Metal2 at (0, 1890160, 2000, 1895240, 'FIRM')...
+Wrote pin RX_IN_P at layer Metal2 at (0, 1674760, 2000, 1679840, 'FIRM')...
+Wrote pin SCL at layer Metal2 at (0, 417520, 2000, 418280, 'FIRM')...
+Wrote pin SCL_PD at layer Metal2 at (0, 538580, 2000, 539340, 'FIRM')...
+Wrote pin SCL_PU at layer Metal2 at (0, 547310, 2000, 548070, 'FIRM')...
+Wrote pin SDA_CS at layer Metal2 at (0, 752520, 2000, 753280, 'FIRM')...
+Wrote pin SDA_IE at layer Metal2 at (0, 736470, 2000, 737230, 'FIRM')...
+Wrote pin SDA_IN at layer Metal2 at (0, 617520, 2000, 618280, 'FIRM')...
+Wrote pin SDA_OE at layer Metal2 at (0, 618980, 2000, 619740, 'FIRM')...
+Wrote pin SDA_OUT at layer Metal2 at (0, 620440, 2000, 621200, 'FIRM')...
+Wrote pin SDA_PD at layer Metal2 at (0, 738580, 2000, 739340, 'FIRM')...
+Wrote pin SDA_PDRV0 at layer Metal2 at (0, 745020, 2000, 745780, 'FIRM')...
+Wrote pin SDA_PDRV1 at layer Metal2 at (0, 743600, 2000, 744360, 'FIRM')...
+Wrote pin SDA_PU at layer Metal2 at (0, 747310, 2000, 748070, 'FIRM')...
+Wrote pin SDA_SL at layer Metal2 at (0, 621900, 2000, 622660, 'FIRM')...
+Wrote pin TRIG_OUT_CS at layer Metal2 at (0, 1552520, 2000, 1553280, 'FIRM')...
+Wrote pin TRIG_OUT_IE at layer Metal2 at (0, 1536470, 2000, 1537230, 'FIRM')...
+Wrote pin TRIG_OUT_IN at layer Metal2 at (0, 1417520, 2000, 1418280, 'FIRM')...
+Wrote pin TRIG_OUT_OE at layer Metal2 at (0, 1418980, 2000, 1419740, 'FIRM')...
+Wrote pin TRIG_OUT_OUT at layer Metal2 at (0, 1420440, 2000, 1421200, 'FIRM')...
+Wrote pin TRIG_OUT_PD at layer Metal2 at (0, 1538580, 2000, 1539340, 'FIRM')...
+Wrote pin TRIG_OUT_PDRV0 at layer Metal2 at (0, 1545020, 2000, 1545780, 'FIRM')...
+Wrote pin TRIG_OUT_PDRV1 at layer Metal2 at (0, 1543600, 2000, 1544360, 'FIRM')...
+Wrote pin TRIG_OUT_PU at layer Metal2 at (0, 1547310, 2000, 1548070, 'FIRM')...
+Wrote pin TRIG_OUT_SL at layer Metal2 at (0, 1421900, 2000, 1422660, 'FIRM')...
+%OL_METRIC design__die__bbox 0.0 0.0 6050.0 11100.0

@@ -1,0 +1,860 @@
++ define_corners nom_tt_025C_5v00
+Reading timing models for corner nom_tt_025C_5v00…
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+Reading OpenROAD database at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/39-openroad-globalrouting/top_level.odb'…
++ read_db /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/39-openroad-globalrouting/top_level.odb
++ read_current_sdc 
+Reading design constraints file at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc'…
++ read_sdc /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ set_propagated_clock _003c7fe7fb550000_p_Clock _60407fe7fb550000_p_Clock
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Sun Dec 27 19:11:57 2026
+###############################################################################
+current_design top_level
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name system_clock -period 100.0000 [get_ports {CLK_IN}]
+set_clock_uncertainty 0.5000 system_clock
+set_propagated_clock [get_clocks {system_clock}]
+create_clock -name signal_clock -period 4000.0000 [get_ports {RX_IN_P}]
+set_propagated_clock [get_clocks {signal_clock}]
+set_clock_groups -name asynchronous_clock -asynchronous \
+ -group [get_clocks {signal_clock}]\
+ -group [get_clocks {system_clock}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_N}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_P}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IN}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_SL}]
+###############################################################################
+# Environment
+###############################################################################
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 3.5000 [current_design]
+set_max_capacitance 0.0790 [get_ports {BPF_OUT}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_SL}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_SL}]
+set_max_capacitance 0.0790 [get_ports {IN_BPF}]
+set_max_capacitance 0.0790 [get_ports {IN_SCHMITT}]
+set_max_capacitance 0.0790 [get_ports {JUNCTION}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {OTA_IN_M}]
+set_max_capacitance 0.0790 [get_ports {SCL_PD}]
+set_max_capacitance 0.0790 [get_ports {SCL_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_CS}]
+set_max_capacitance 0.0790 [get_ports {SDA_IE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OUT}]
+set_max_capacitance 0.0790 [get_ports {SDA_PD}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {SDA_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_SL}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_CS}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_IE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OUT}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PD}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PU}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_SL}]
+%OL_END_REPORT
+%OL_CREATE_REPORT /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/40-openroad-checkantennas/reports/antenna.rpt
+Net: _1415_
+  Pin:   _2771_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    2.54
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.54
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.22
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   10.22
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.27
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.41
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    2.64
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    5.19
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.35
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   20.57
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _2863_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:   27.71
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   27.71
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  107.20
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  107.20
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.27
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.41
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    2.64
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   30.36
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.35
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  117.55
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3018_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:   27.71
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   27.71
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  107.20
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  107.20
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.27
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.41
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    2.64
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   30.36
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.35
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  117.55
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3045_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    3.49
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    3.49
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   14.08
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   14.08
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.27
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.41
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    2.64
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    6.14
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.35
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   24.42
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3070_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:  172.19
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  172.19
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  664.77
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  664.77
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.54
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.68
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    2.64
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  174.83
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.35
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  675.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3098_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    1.63
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    1.63
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    6.88
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    6.88
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.27
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.41
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    2.64
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    4.27
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.35
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   17.23
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+
+Net: _1770_
+  Pin:   _3258_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.12
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:   17.65
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   17.66
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   68.36
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   69.49
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.26
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.39
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    1.06
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   18.72
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    4.30
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   73.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3264_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.12
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    2.49
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.50
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   10.19
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   11.31
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.26
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.39
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    1.06
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    3.56
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    4.30
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   15.61
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3272_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.12
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:   17.65
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   17.66
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   68.36
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   69.49
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.26
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.39
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    1.06
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   18.72
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    4.30
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   73.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3280_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.12
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    8.52
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    8.53
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   33.16
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   34.29
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.20
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.33
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    1.06
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    9.60
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    4.30
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   38.59
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3287_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.12
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    8.52
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    8.53
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   33.16
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   34.29
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.20
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.33
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    1.06
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    9.60
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    4.30
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   38.59
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3294_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.12
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:  174.69
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  174.70
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  674.39
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  675.51
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.52
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.65
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    1.06
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  175.76
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    4.30
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  679.81
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+
+Net: tdc_module.range_timing_register\[4\]
+  Pin:   _2700_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+    Layer: Metal1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    0.55
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.55
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.06
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.06
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    1.71
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    1.71
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    6.89
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    7.43
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.19
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    0.35
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.06
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.45
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    8.88
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _2918_/I0 (gf180mcu_fd_sc_mcu7t5v0__mux4_1)
+    Layer: Via1
+      Partial area ratio:    0.13
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:  124.33
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  124.33
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  480.17
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  480.17
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.27
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.40
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    0.35
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  124.68
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.45
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  481.62
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+
+Net: net58
+  Pin:   _2466_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:  190.44
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  190.44
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  735.14
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  735.14
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.54
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.68
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    0.51
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  190.95
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    2.04
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  737.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _2770_/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+    Layer: Via1
+      Partial area ratio:    0.14
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    2.89
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.89
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   11.74
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   11.74
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.27
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.41
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    0.51
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    3.40
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    2.04
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   13.78
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3866_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor3_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    0.68
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.68
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.08
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.08
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    1.57
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    1.58
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    6.21
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    6.89
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.11
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.19
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    0.51
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.09
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    2.04
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    8.93
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _3871_/B (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+    Layer: Metal1
+      Partial area ratio:    0.01
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.01
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    0.66
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.66
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via1
+      Partial area ratio:    0.07
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal2
+      Partial area ratio:    1.57
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    1.58
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    6.21
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    6.87
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: Via2
+      Partial area ratio:    0.11
+      Required ratio:   20.00 (Gate area) 
+      Cumulative area ratio:    0.19
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: Metal3
+      Partial area ratio:    0.51
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.09
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    2.04
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    8.91
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+
+[INFO ANT-0002] Found 4 net violations.
+[INFO ANT-0001] Found 4 pin violations.
+%OL_END_REPORT

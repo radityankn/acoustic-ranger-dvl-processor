@@ -1,0 +1,1 @@
+netgen -noconsole -batch source /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/70-netgen-lvs/lvs_script.lvs

@@ -1,0 +1,33 @@
+[INFO] Using 12 threads…
+[INFO] Using a tile size of 500 µm (square)…
+[INFO] Preparing layers for XOR…
+[INFO] Starting XOR…
+[INFO] Processing XOR report…
+	112/1: 0 differences
+	21/0: 0 differences
+	204/0: 0 differences
+	55/0: 0 differences
+	32/0: 0 differences
+	31/0: 0 differences
+	22/0: 0 differences
+	30/0: 0 differences
+	33/0: 0 differences
+	34/0: 0 differences
+	34/10: 0 differences
+	0/0: 0 differences
+	63/63: 0 differences
+	21/10: 0 differences
+	204/10: 0 differences
+	115/5: 0 differences
+	35/0: 0 differences
+	36/0: 0 differences
+	38/0: 0 differences
+	42/0: 0 differences
+	40/0: 0 differences
+	46/0: 0 differences
+	41/0: 0 differences
+	81/0: 0 differences
+	36/10: 0 differences
+---
+Total XOR differences: 0
+%OL_METRIC_I design__xor_difference__count 0

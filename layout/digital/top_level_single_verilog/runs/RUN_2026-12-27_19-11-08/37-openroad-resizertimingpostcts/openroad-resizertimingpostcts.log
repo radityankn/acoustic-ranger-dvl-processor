@@ -1,0 +1,272 @@
++ define_corners max_ff_n40C_5v50 max_tt_025C_5v00 nom_ff_n40C_5v50 nom_tt_025C_5v00 min_ss_125C_4v50 min_ff_n40C_5v50 min_tt_025C_5v00 max_ss_125C_4v50 nom_ss_125C_4v50
+Reading timing models for corner max_ff_n40C_5v50…
+Reading timing library for the 'max_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+Reading timing library for the 'max_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+Reading timing models for corner max_tt_025C_5v00…
+Reading timing library for the 'max_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner max_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+Reading timing library for the 'max_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner max_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+Reading timing models for corner nom_ff_n40C_5v50…
+Reading timing library for the 'nom_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50 already exists.
+Reading timing library for the 'nom_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_io__ff_n40C_5v50 already exists.
+Reading timing models for corner nom_tt_025C_5v00…
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00 already exists.
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_io__tt_025C_5v00 already exists.
+Reading timing models for corner min_ss_125C_4v50…
+Reading timing library for the 'min_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner min_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+Reading timing library for the 'min_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner min_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+Reading timing models for corner min_ff_n40C_5v50…
+Reading timing library for the 'min_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50 already exists.
+Reading timing library for the 'min_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_io__ff_n40C_5v50 already exists.
+Reading timing models for corner min_tt_025C_5v00…
+Reading timing library for the 'min_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner min_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00 already exists.
+Reading timing library for the 'min_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner min_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_io__tt_025C_5v00 already exists.
+Reading timing models for corner max_ss_125C_4v50…
+Reading timing library for the 'max_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner max_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50 already exists.
+Reading timing library for the 'max_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner max_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_io__ss_125C_4v50 already exists.
+Reading timing models for corner nom_ss_125C_4v50…
+Reading timing library for the 'nom_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner nom_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50 already exists.
+Reading timing library for the 'nom_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner nom_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_io__ss_125C_4v50 already exists.
+Reading OpenROAD database at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.odb'…
++ read_db /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.odb
++ read_current_sdc 
+Reading design constraints file at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc'…
++ read_sdc /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ set_propagated_clock _d0758e0fb1550000_p_Clock _e0798e0fb1550000_p_Clock
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Sun Dec 27 19:11:51 2026
+###############################################################################
+current_design top_level
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name system_clock -period 100.0000 [get_ports {CLK_IN}]
+set_clock_uncertainty 0.5000 system_clock
+set_propagated_clock [get_clocks {system_clock}]
+create_clock -name signal_clock -period 4000.0000 [get_ports {RX_IN_P}]
+set_propagated_clock [get_clocks {signal_clock}]
+set_clock_groups -name asynchronous_clock -asynchronous \
+ -group [get_clocks {signal_clock}]\
+ -group [get_clocks {system_clock}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_N}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_P}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IN}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_SL}]
+###############################################################################
+# Environment
+###############################################################################
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 3.5000 [current_design]
+set_max_capacitance 0.0790 [get_ports {BPF_OUT}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_SL}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_SL}]
+set_max_capacitance 0.0790 [get_ports {IN_BPF}]
+set_max_capacitance 0.0790 [get_ports {IN_SCHMITT}]
+set_max_capacitance 0.0790 [get_ports {JUNCTION}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {OTA_IN_M}]
+set_max_capacitance 0.0790 [get_ports {SCL_PD}]
+set_max_capacitance 0.0790 [get_ports {SCL_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_CS}]
+set_max_capacitance 0.0790 [get_ports {SDA_IE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OUT}]
+set_max_capacitance 0.0790 [get_ports {SDA_PD}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {SDA_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_SL}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_CS}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_IE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OUT}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PD}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PU}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_SL}]
+%OL_END_REPORT
++ repair_timing -verbose -setup -setup_margin 0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent 50.0
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.93s
++ repair_timing -verbose -hold -setup_margin 0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.1000000000000000055511151231257827021181583404541015625 -max_buffer_percent 50.0
+[INFO RSZ-0046] Found 49 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -0.168 |  -0.548 | _4702_/D
+       10 |       0 |       9 |            0 |    +0.5% |   0.038 |   0.000 | _4994_/D
+       20 |       0 |      19 |            0 |    +1.0% |   0.059 |   0.000 | _5062_/D
+       30 |       0 |      29 |            0 |    +1.6% |   0.068 |   0.000 | _5068_/D
+       40 |       0 |      39 |            0 |    +2.1% |   0.083 |   0.000 | _5038_/D
+    final |       0 |      50 |            0 |    +2.7% |   0.101 |   0.000 | _4930_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 50 hold buffers.
+[INFO RSZ-0506] Runtime: 0.54s
++ detailed_placement -max_displacement  500 100 
+[INFO DPL-0006] Core area: 637486.08 um^2
+[INFO DPL-0007] Movable instances area: 84758.87 um^2
+[INFO DPL-0008] Fixed instances area within core: 20656.83 um^2
+[INFO DPL-0009] Utilization: 16.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 892 sites horizontally, +/- 25 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-892 sites, +/-25 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 7900 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        201 |        17 |       184
+        1 |          4 |         2 |         2
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 0.03s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                 574
+total displacement       7999.4 u
+average displacement        1.0 u
+max displacement           28.0 u
+original HPWL          189262.7 u
+legalized HPWL         193383.3 u
+delta HPWL                    2 %
+
+[INFO DPL-0020] Mirrored 1401 instances
+[INFO DPL-0021] HPWL before          193383.3 u
+[INFO DPL-0022] HPWL after           189259.2 u
+[INFO DPL-0023] HPWL delta               -2.1 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 200 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count        Area
+  Endcap cell                             550     2414.72
+  Tap cell                               4155    18242.11
+  Tie cell                                 25      219.52
+  Buffer                                  338     4706.51
+  Clock buffer                            270    15041.51
+  Timing Repair Buffer                    124     4407.96
+  Inverter                                143     1255.65
+  Clock inverter                           23      364.40
+  Sequential cell                         405    25782.62
+  Multi-Input combinational cell         1867    32980.68
+  Total                                  7900   105415.70
+Writing OpenROAD database to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/37-openroad-resizertimingpostcts/top_level.odb'…
+Writing netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/37-openroad-resizertimingpostcts/top_level.nl.v'…
+Writing powered netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/37-openroad-resizertimingpostcts/top_level.pnl.v'…
+Writing layout to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/37-openroad-resizertimingpostcts/top_level.def'…
+Writing timing constraints to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/37-openroad-resizertimingpostcts/top_level.sdc'…

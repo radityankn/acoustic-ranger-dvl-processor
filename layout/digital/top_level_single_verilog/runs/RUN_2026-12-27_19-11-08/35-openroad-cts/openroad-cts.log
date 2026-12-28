@@ -1,0 +1,965 @@
++ define_corners max_ff_n40C_5v50 max_tt_025C_5v00 nom_ff_n40C_5v50 nom_tt_025C_5v00 min_ss_125C_4v50 min_ff_n40C_5v50 min_tt_025C_5v00 max_ss_125C_4v50 nom_ss_125C_4v50
+Reading timing models for corner max_ff_n40C_5v50…
+Reading timing library for the 'max_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+Reading timing library for the 'max_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+Reading timing models for corner max_tt_025C_5v00…
+Reading timing library for the 'max_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner max_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+Reading timing library for the 'max_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner max_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+Reading timing models for corner nom_ff_n40C_5v50…
+Reading timing library for the 'nom_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50 already exists.
+Reading timing library for the 'nom_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_io__ff_n40C_5v50 already exists.
+Reading timing models for corner nom_tt_025C_5v00…
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00 already exists.
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_io__tt_025C_5v00 already exists.
+Reading timing models for corner min_ss_125C_4v50…
+Reading timing library for the 'min_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner min_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+Reading timing library for the 'min_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner min_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+Reading timing models for corner min_ff_n40C_5v50…
+Reading timing library for the 'min_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50 already exists.
+Reading timing library for the 'min_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_io__ff_n40C_5v50 already exists.
+Reading timing models for corner min_tt_025C_5v00…
+Reading timing library for the 'min_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner min_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00 already exists.
+Reading timing library for the 'min_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner min_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_io__tt_025C_5v00 already exists.
+Reading timing models for corner max_ss_125C_4v50…
+Reading timing library for the 'max_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner max_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50 already exists.
+Reading timing library for the 'max_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner max_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_io__ss_125C_4v50 already exists.
+Reading timing models for corner nom_ss_125C_4v50…
+Reading timing library for the 'nom_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner nom_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50 already exists.
+Reading timing library for the 'nom_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner nom_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_io__ss_125C_4v50 already exists.
+Reading OpenROAD database at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/34-openroad-detailedplacement/top_level.odb'…
++ read_db /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/34-openroad-detailedplacement/top_level.odb
++ read_current_sdc 
+Reading design constraints file at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc'…
++ read_sdc /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ set_propagated_clock _d0fca81237560000_p_Clock _1001a91237560000_p_Clock
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Sun Dec 27 19:11:39 2026
+###############################################################################
+current_design top_level
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name system_clock -period 100.0000 [get_ports {CLK_IN}]
+set_clock_uncertainty 0.5000 system_clock
+set_propagated_clock [get_clocks {system_clock}]
+create_clock -name signal_clock -period 4000.0000 [get_ports {RX_IN_P}]
+set_propagated_clock [get_clocks {signal_clock}]
+set_clock_groups -name asynchronous_clock -asynchronous \
+ -group [get_clocks {signal_clock}]\
+ -group [get_clocks {system_clock}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_N}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_P}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IN}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_SL}]
+###############################################################################
+# Environment
+###############################################################################
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 3.5000 [current_design]
+set_max_capacitance 0.0790 [get_ports {BPF_OUT}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_SL}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_SL}]
+set_max_capacitance 0.0790 [get_ports {IN_BPF}]
+set_max_capacitance 0.0790 [get_ports {IN_SCHMITT}]
+set_max_capacitance 0.0790 [get_ports {JUNCTION}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {OTA_IN_M}]
+set_max_capacitance 0.0790 [get_ports {SCL_PD}]
+set_max_capacitance 0.0790 [get_ports {SCL_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_CS}]
+set_max_capacitance 0.0790 [get_ports {SDA_IE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OUT}]
+set_max_capacitance 0.0790 [get_ports {SDA_PD}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {SDA_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_SL}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_CS}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_IE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OUT}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PD}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PU}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_SL}]
+%OL_END_REPORT
+[INFO] Configuring cts characterization…
++ configure_cts_characterization 
+[INFO] Performing clock tree synthesis…
+[INFO] Looking for the following net(s): CLK_IN
+[INFO] Running Clock Tree Synthesis…
++ clock_tree_synthesis -buf_list gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 -root_buf gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 -sink_clustering_enable -apply_ndr half
+[INFO CTS-0050] Root buffer is gf180mcu_fd_sc_mcu7t5v0__clkbuf_16.
+[INFO CTS-0051] Sink buffer is gf180mcu_fd_sc_mcu7t5v0__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+                    gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+                    gf180mcu_fd_sc_mcu7t5v0__clkbuf_8
+[INFO CTS-0049] Characterization buffer is gf180mcu_fd_sc_mcu7t5v0__clkbuf_8.
+[INFO CTS-0007] Net "CLK_IN" found for clock "system_clock".
+[INFO CTS-0010]  Clock net "CLK_IN" has 388 sinks.
+[INFO CTS-0007] Net "RX_IN_P" found for clock "signal_clock".
+[INFO CTS-0011]  Clock net "RX_IN_P" for macros has 2 sinks.
+[INFO CTS-0011]  Clock net "RX_IN_P_regs" for registers has 17 sinks.
+[INFO CTS-0010]  Clock net "_2197_" has 3 sinks.
+[INFO CTS-0010]  Clock net "_2208_" has 2 sinks.
+[INFO CTS-0010]  Clock net "_2219_" has 5 sinks.
+[INFO CTS-0010]  Clock net "_2231_" has 3 sinks.
+[INFO CTS-0010]  Clock net "_2233_" has 5 sinks.
+[WARNING CTS-0041] Net "_2234_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0386_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1483_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1484_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0198_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1341_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1342_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0231_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1336_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1337_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0234_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1318_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1319_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1320_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0241_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2232_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0387_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "_1313_" has 5 sinks.
+[WARNING CTS-0041] Net "_1339_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1340_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0232_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1334_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1335_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0235_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "_1332_" has 2 sinks.
+[WARNING CTS-0041] Net "_0233_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1333_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0236_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1317_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0242_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1314_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1315_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0243_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "_2225_" has 2 sinks.
+[INFO CTS-0010]  Clock net "_2228_" has 2 sinks.
+[WARNING CTS-0041] Net "_2229_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0388_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1358_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1359_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1360_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0227_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2226_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2227_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0389_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2222_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2223_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2224_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0390_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2220_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0391_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1355_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1356_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1357_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0228_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "_2212_" has 4 sinks.
+[WARNING CTS-0041] Net "_2216_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0392_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "_2213_" has 2 sinks.
+[INFO CTS-0010]  Clock net "_2221_" has 6 sinks.
+[WARNING CTS-0041] Net "_1338_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "_2214_" has 4 sinks.
+[INFO CTS-0010]  Clock net "_2215_" has 6 sinks.
+[INFO CTS-0010]  Clock net "_1316_" has 6 sinks.
+[WARNING CTS-0041] Net "_1354_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0229_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1351_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1352_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2198_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_2199_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0393_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "_1344_" has 2 sinks.
+[WARNING CTS-0041] Net "_1347_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1348_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1349_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1350_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_0230_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_1346_" has 1 sinks. Skipping...
+[INFO CTS-0008] TritonCTS found 19 clock nets.
+[INFO CTS-0097] Characterization used 3 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net CLK_IN.
+[INFO CTS-0028]  Total number of sinks: 388.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 12 and max clustering diameter of 191.
+[INFO CTS-0019]  Total number of sinks after clustering: 42.
+[INFO CTS-0024]  Normalized sink region: [(4.41225, 10.3), (24.6159, 53.6455)].
+[INFO CTS-0025]     Width:  20.2036.
+[INFO CTS-0026]     Height: 43.3455.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 21
+    Sub-region size: 20.2036 X 21.6727
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 10.1018 X 21.6727
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 42.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net RX_IN_P.
+[INFO CTS-0028]  Total number of sinks: 2.
+[INFO CTS-0060]  Macro  sinks will be clustered in groups of up to 4 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(433236, 1452553), (459785, 1767920)].
+[INFO CTS-0024]  Normalized sink region: [(11.0519, 37.0549), (11.7292, 45.1)].
+[INFO CTS-0025]     Width:  0.6773.
+[INFO CTS-0026]     Height: 8.0451.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.6773 X 4.0225
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 2.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net RX_IN_P_regs.
+[INFO CTS-0028]  Total number of sinks: 17.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(453600, 1854160), (646240, 2159920)].
+[INFO CTS-0024]  Normalized sink region: [(11.5714, 47.3), (16.4857, 55.1)].
+[INFO CTS-0025]     Width:  4.9143.
+[INFO CTS-0026]     Height: 7.8000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 9
+    Sub-region size: 4.9143 X 3.9000
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 17.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2197_.
+[INFO CTS-0028]  Total number of sinks: 3.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(382111, 1226288), (479302, 1668395)].
+[INFO CTS-0024]  Normalized sink region: [(9.74773, 31.2829), (12.2271, 42.5611)].
+[INFO CTS-0025]     Width:  2.4794.
+[INFO CTS-0026]     Height: 11.2782.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 2
+    Sub-region size: 2.4794 X 5.6391
+[INFO CTS-0034]     Segment length (rounded): 3.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 3.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2208_.
+[INFO CTS-0028]  Total number of sinks: 2.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(366108, 1169882), (394704, 1277135)].
+[INFO CTS-0024]  Normalized sink region: [(9.33949, 29.8439), (10.069, 32.58)].
+[INFO CTS-0025]     Width:  0.7295.
+[INFO CTS-0026]     Height: 2.7360.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.7295 X 1.3680
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 2.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2219_.
+[INFO CTS-0028]  Total number of sinks: 5.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(312801, 1078670), (390275, 1251014)].
+[INFO CTS-0024]  Normalized sink region: [(7.97962, 27.5171), (9.95599, 31.9136)].
+[INFO CTS-0025]     Width:  1.9764.
+[INFO CTS-0026]     Height: 4.3965.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 1.9764 X 2.1983
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 5.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2231_.
+[INFO CTS-0028]  Total number of sinks: 3.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(296577, 1109253), (315235, 1383856)].
+[INFO CTS-0024]  Normalized sink region: [(7.56574, 28.2973), (8.04171, 35.3024)].
+[INFO CTS-0025]     Width:  0.4760.
+[INFO CTS-0026]     Height: 7.0052.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 2
+    Sub-region size: 0.4760 X 3.5026
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 3.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2233_.
+[INFO CTS-0028]  Total number of sinks: 5.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(296195, 1171973), (326435, 1226630)].
+[INFO CTS-0024]  Normalized sink region: [(7.55599, 29.8973), (8.32742, 31.2916)].
+[INFO CTS-0025]     Width:  0.7714.
+[INFO CTS-0026]     Height: 1.3943.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 0.7714 X 0.6972
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 5.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _1313_.
+[INFO CTS-0028]  Total number of sinks: 5.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(270984, 1344541), (307611, 1414562)].
+[INFO CTS-0024]  Normalized sink region: [(6.91286, 34.2995), (7.84722, 36.0858)].
+[INFO CTS-0025]     Width:  0.9344.
+[INFO CTS-0026]     Height: 1.7862.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 0.9344 X 0.8931
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 5.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _1332_.
+[INFO CTS-0028]  Total number of sinks: 2.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(300977, 1337328), (310505, 1344575)].
+[INFO CTS-0024]  Normalized sink region: [(7.67798, 34.1155), (7.92105, 34.3004)].
+[INFO CTS-0025]     Width:  0.2431.
+[INFO CTS-0026]     Height: 0.1849.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 1
+    Sub-region size: 0.1215 X 0.1849
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 2.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2225_.
+[INFO CTS-0028]  Total number of sinks: 2.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(342959, 1070768), (352497, 1092711)].
+[INFO CTS-0024]  Normalized sink region: [(8.74895, 27.3155), (8.99227, 27.8753)].
+[INFO CTS-0025]     Width:  0.2433.
+[INFO CTS-0026]     Height: 0.5598.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.2433 X 0.2799
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 2.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2228_.
+[INFO CTS-0028]  Total number of sinks: 2.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(337725, 1085170), (338184, 1093573)].
+[INFO CTS-0024]  Normalized sink region: [(8.61543, 27.6829), (8.62714, 27.8973)].
+[INFO CTS-0025]     Width:  0.0117.
+[INFO CTS-0026]     Height: 0.2144.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.0117 X 0.1072
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 2.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2212_.
+[INFO CTS-0028]  Total number of sinks: 4.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(340245, 1242747), (440720, 1304673)].
+[INFO CTS-0024]  Normalized sink region: [(8.67972, 31.7027), (11.2429, 33.2825)].
+[INFO CTS-0025]     Width:  2.5631.
+[INFO CTS-0026]     Height: 1.5797.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 2
+    Sub-region size: 1.2816 X 1.5797
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 4.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2213_.
+[INFO CTS-0028]  Total number of sinks: 2.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(320880, 1194060), (351680, 1317576)].
+[INFO CTS-0024]  Normalized sink region: [(8.18571, 30.4607), (8.97143, 33.6116)].
+[INFO CTS-0025]     Width:  0.7857.
+[INFO CTS-0026]     Height: 3.1509.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.7857 X 1.5755
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 2.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2221_.
+[INFO CTS-0028]  Total number of sinks: 6.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(296240, 1030530), (397040, 1351730)].
+[INFO CTS-0024]  Normalized sink region: [(7.55714, 26.289), (10.1286, 34.4829)].
+[INFO CTS-0025]     Width:  2.5714.
+[INFO CTS-0026]     Height: 8.1939.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 2.5714 X 4.0969
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 6.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2214_.
+[INFO CTS-0028]  Total number of sinks: 4.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(298050, 1281840), (335780, 1344133)].
+[INFO CTS-0024]  Normalized sink region: [(7.60332, 32.7), (8.56582, 34.2891)].
+[INFO CTS-0025]     Width:  0.9625.
+[INFO CTS-0026]     Height: 1.5891.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 2
+    Sub-region size: 0.9625 X 0.7946
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 4.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _2215_.
+[INFO CTS-0028]  Total number of sinks: 6.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(304420, 1101520), (424642, 1422960)].
+[INFO CTS-0024]  Normalized sink region: [(7.76582, 28.1), (10.8327, 36.3)].
+[INFO CTS-0025]     Width:  3.0669.
+[INFO CTS-0026]     Height: 8.2000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 3.0669 X 4.1000
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 6.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _1316_.
+[INFO CTS-0028]  Total number of sinks: 6.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(256700, 1219120), (288740, 1470000)].
+[INFO CTS-0024]  Normalized sink region: [(6.54847, 31.1), (7.36582, 37.5)].
+[INFO CTS-0025]     Width:  0.8173.
+[INFO CTS-0026]     Height: 6.4000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 0.8173 X 3.2000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 6.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net _1344_.
+[INFO CTS-0028]  Total number of sinks: 2.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 39200  dbu (19 um).
+[INFO CTS-0023]  Original sink region: [(474275, 1633970), (474320, 1696140)].
+[INFO CTS-0024]  Normalized sink region: [(12.0989, 41.6829), (12.1, 43.2689)].
+[INFO CTS-0025]     Width:  0.0011.
+[INFO CTS-0026]     Height: 1.5860.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.0011 X 0.7930
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (8936.499 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 2.
+[INFO CTS-0018]     Created 47 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 47 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:2, 7:4, 8:6, 9:13, 10:9, 11:9, 12:3..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 7:1, 10:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:1, 2:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:1, 4:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:1, 2:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 3:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 3:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0098] Clock net "CLK_IN"
+[INFO CTS-0099]  Sinks 426
+[INFO CTS-0100]  Leaf buffers 42
+[INFO CTS-0101]  Average sink wire length 1180.84 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Dummy loads inserted 38
+[INFO CTS-0098] Clock net "RX_IN_P"
+[INFO CTS-0099]  Sinks 2
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 369.25 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "RX_IN_P_regs"
+[INFO CTS-0099]  Sinks 18
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 108.12 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2197_"
+[INFO CTS-0099]  Sinks 4
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 136.25 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2208_"
+[INFO CTS-0099]  Sinks 3
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 55.92 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2219_"
+[INFO CTS-0099]  Sinks 6
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 63.86 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2231_"
+[INFO CTS-0099]  Sinks 4
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 92.79 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2233_"
+[INFO CTS-0099]  Sinks 6
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 56.53 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_1313_"
+[INFO CTS-0099]  Sinks 6
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 58.10 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_1332_"
+[INFO CTS-0099]  Sinks 3
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 50.26 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2225_"
+[INFO CTS-0099]  Sinks 3
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 54.62 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2228_"
+[INFO CTS-0099]  Sinks 3
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 65.59 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2212_"
+[INFO CTS-0099]  Sinks 5
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 38.98 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2213_"
+[INFO CTS-0099]  Sinks 3
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 60.53 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2221_"
+[INFO CTS-0099]  Sinks 7
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 103.51 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2214_"
+[INFO CTS-0099]  Sinks 5
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 56.19 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "_2215_"
+[INFO CTS-0099]  Sinks 6
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 174.31 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 0
+[INFO CTS-0098] Clock net "_1316_"
+[INFO CTS-0099]  Sinks 6
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 112.84 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 0
+[INFO CTS-0098] Clock net "_1344_"
+[INFO CTS-0099]  Sinks 3
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 57.97 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0033] Balancing latency for clock signal_clock
+[INFO CTS-0036]  inserted 137 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 137
+[INFO CTS-0500] Runtime: 3.69s
+[INFO] Repairing long wires on clock nets…
+[INFO RSZ-0058] Using max wire length 8936um.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 1172 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count        Area
+  Endcap cell                             550     2414.72
+  Tap cell                               4155    18242.11
+  Tie cell                                 25      219.52
+  Buffer                                  338     4706.51
+  Clock buffer                            270    15041.51
+  Timing Repair Buffer                     74     1663.96
+  Inverter                                143     1255.65
+  Clock inverter                           23      364.40
+  Sequential cell                         405    25782.62
+  Multi-Input combinational cell         1867    32980.68
+  Total                                  7850   102671.70
+Writing OpenROAD database to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.odb'…
+Writing netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.nl.v'…
+Writing powered netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.pnl.v'…
+Writing layout to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.def'…
+Writing timing constraints to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.sdc'…
+[INFO] Legalizing…
++ detailed_placement -max_displacement  500 100 
+[INFO DPL-0006] Core area: 637486.08 um^2
+[INFO DPL-0007] Movable instances area: 82014.87 um^2
+[INFO DPL-0008] Fixed instances area within core: 20656.83 um^2
+[INFO DPL-0009] Utilization: 16.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 892 sites horizontally, +/- 25 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-892 sites, +/-25 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 7850 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        977 |       119 |       837
+        1 |        392 |        38 |       330
+        2 |         16 |         2 |        14
+        3 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 3.
+[INFO DPL-0500] Runtime: 0.04s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                1571
+total displacement       8873.0 u
+average displacement        1.1 u
+max displacement           31.9 u
+original HPWL          187079.4 u
+legalized HPWL         192506.2 u
+delta HPWL                    3 %
+
+[INFO DPL-0020] Mirrored 1367 instances
+[INFO DPL-0021] HPWL before          192506.2 u
+[INFO DPL-0022] HPWL after           188670.4 u
+[INFO DPL-0023] HPWL delta               -2.0 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count        Area
+  Endcap cell                             550     2414.72
+  Tap cell                               4155    18242.11
+  Tie cell                                 25      219.52
+  Buffer                                  338     4706.51
+  Clock buffer                            270    15041.51
+  Timing Repair Buffer                     74     1663.96
+  Inverter                                143     1255.65
+  Clock inverter                           23      364.40
+  Sequential cell                         405    25782.62
+  Multi-Input combinational cell         1867    32980.68
+  Total                                  7850   102671.70
+Writing OpenROAD database to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.odb'…
+Writing netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.nl.v'…
+Writing powered netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.pnl.v'…
+Writing layout to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.def'…
+Writing timing constraints to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/35-openroad-cts/top_level.sdc'…
+%OL_CREATE_REPORT cts.rpt
+Total number of Clock Roots: 19.
+Total number of Buffers Inserted: 101.
+Total number of Clock Subnets: 101.
+Total number of Sinks: 466.
+Cells used:
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_2: 61
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_4: 3
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_8: 115
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_16: 60
+Dummys used:
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_2: 21
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_4: 8
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_8: 2
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_1: 1
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_2: 1
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_4: 4
+  gf180mcu_fd_sc_mcu7t5v0__inv_1: 1
+  gf180mcu_fd_sc_mcu7t5v0__inv_2: 11
+  gf180mcu_fd_sc_mcu7t5v0__inv_3: 2
+  gf180mcu_fd_sc_mcu7t5v0__inv_4: 3
+%OL_END_REPORT

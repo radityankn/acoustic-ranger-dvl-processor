@@ -1,0 +1,221 @@
++ define_corners nom_tt_025C_5v00
+Reading timing models for corner nom_tt_025C_5v00…
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+Reading OpenROAD database at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/37-openroad-resizertimingpostcts/top_level.odb'…
++ read_db /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/37-openroad-resizertimingpostcts/top_level.odb
++ read_current_sdc 
+Reading design constraints file at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc'…
++ read_sdc /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ set_propagated_clock _502fb38c05560000_p_Clock _b033b38c05560000_p_Clock
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Sun Dec 27 19:11:56 2026
+###############################################################################
+current_design top_level
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name system_clock -period 100.0000 [get_ports {CLK_IN}]
+set_clock_uncertainty 0.5000 system_clock
+set_propagated_clock [get_clocks {system_clock}]
+create_clock -name signal_clock -period 4000.0000 [get_ports {RX_IN_P}]
+set_propagated_clock [get_clocks {signal_clock}]
+set_clock_groups -name asynchronous_clock -asynchronous \
+ -group [get_clocks {signal_clock}]\
+ -group [get_clocks {system_clock}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_N}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_P}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IN}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_SL}]
+###############################################################################
+# Environment
+###############################################################################
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 3.5000 [current_design]
+set_max_capacitance 0.0790 [get_ports {BPF_OUT}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_SL}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_SL}]
+set_max_capacitance 0.0790 [get_ports {IN_BPF}]
+set_max_capacitance 0.0790 [get_ports {IN_SCHMITT}]
+set_max_capacitance 0.0790 [get_ports {JUNCTION}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {OTA_IN_M}]
+set_max_capacitance 0.0790 [get_ports {SCL_PD}]
+set_max_capacitance 0.0790 [get_ports {SCL_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_CS}]
+set_max_capacitance 0.0790 [get_ports {SDA_IE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OUT}]
+set_max_capacitance 0.0790 [get_ports {SDA_PD}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {SDA_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_SL}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_CS}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_IE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OUT}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PD}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PU}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_SL}]
+%OL_END_REPORT
++ set_routing_layers -signal Metal2-Metal5 -clock Metal2-Metal5
++ global_route -congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: Metal2
+[INFO GRT-0021] Max routing layer: Metal5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer Metal1  Track-Pitch = 0.5600  line-2-Via Pitch: 0.4750
+[INFO GRT-0088] Layer Metal2  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0088] Layer Metal3  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0088] Layer Metal4  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0088] Layer Metal5  Track-Pitch = 0.9000  line-2-Via Pitch: 0.8200
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 323 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 13
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+Metal1     Horizontal          0             0          0.00%
+Metal2     Vertical       130147         86634          33.43%
+Metal3     Horizontal     139414         92627          33.56%
+Metal4     Vertical       129443         86216          33.39%
+Metal5     Horizontal      82098         55399          32.52%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0102] Start extra iteration 2/50
+[INFO GRT-0102] Start extra iteration 3/50
+[INFO GRT-0102] Start extra iteration 4/50
+[INFO GRT-0102] Start extra iteration 5/50
+[INFO GRT-0102] Start extra iteration 6/50
+[INFO GRT-0102] Start extra iteration 7/50
+[INFO GRT-0102] Start extra iteration 8/50
+[INFO GRT-0197] Via related to pin nodes: 16999
+[INFO GRT-0198] Via related Steiner nodes: 389
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 21418
+[INFO GRT-0112] Final usage 3D: 89931
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+Metal1               0             0            0.00%             0 /  0 /  0
+Metal2           86634         17874           20.63%             0 /  0 /  0
+Metal3           92627          7237            7.81%             0 /  0 /  0
+Metal4           86216           551            0.64%             0 /  0 /  0
+Metal5           55399            15            0.03%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           320876         25677            8.00%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 275452 um
+[INFO GRT-0014] Routed nets: 3148
+[INFO GRT-0303] Global routing runtime = 00:00:00
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count        Area
+  Endcap cell                             550     2414.72
+  Tap cell                               4155    18242.11
+  Tie cell                                 25      219.52
+  Buffer                                  338     4706.51
+  Clock buffer                            270    15041.51
+  Timing Repair Buffer                    124     4407.96
+  Inverter                                143     1255.65
+  Clock inverter                           23      364.40
+  Sequential cell                         405    25782.62
+  Multi-Input combinational cell         1867    32980.68
+  Total                                  7900   105415.70
+Writing OpenROAD database to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/39-openroad-globalrouting/top_level.odb'…
+Writing layout to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/39-openroad-globalrouting/top_level.def'…

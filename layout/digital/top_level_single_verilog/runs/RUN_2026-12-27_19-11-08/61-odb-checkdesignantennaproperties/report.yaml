@@ -1,0 +1,11 @@
+- cell: top_level
+  inout:
+  - BPF_OUT
+  - IN_BPF
+  - IN_SCHMITT
+  - JUNCTION
+  - OTA_IN_M
+  input:
+  - RX_IN_N
+  - TRIG_OUT_IN
+  output: []

@@ -1,0 +1,548 @@
++ define_corners max_ff_n40C_5v50 max_tt_025C_5v00 nom_ff_n40C_5v50 nom_tt_025C_5v00 min_ss_125C_4v50 min_ff_n40C_5v50 min_tt_025C_5v00 max_ss_125C_4v50 nom_ss_125C_4v50
+Reading timing models for corner max_ff_n40C_5v50…
+Reading timing library for the 'max_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+Reading timing library for the 'max_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+Reading timing models for corner max_tt_025C_5v00…
+Reading timing library for the 'max_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner max_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+Reading timing library for the 'max_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner max_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+Reading timing models for corner nom_ff_n40C_5v50…
+Reading timing library for the 'nom_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50 already exists.
+Reading timing library for the 'nom_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_io__ff_n40C_5v50 already exists.
+Reading timing models for corner nom_tt_025C_5v00…
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00 already exists.
+Reading timing library for the 'nom_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner nom_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_io__tt_025C_5v00 already exists.
+Reading timing models for corner min_ss_125C_4v50…
+Reading timing library for the 'min_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner min_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+Reading timing library for the 'min_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner min_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+Reading timing models for corner min_ff_n40C_5v50…
+Reading timing library for the 'min_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_5v50 already exists.
+Reading timing library for the 'min_ff_n40C_5v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_5v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ff_n40C_5v50.lib.gz line 17, library gf180mcu_fd_io__ff_n40C_5v50 already exists.
+Reading timing models for corner min_tt_025C_5v00…
+Reading timing library for the 'min_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz'…
++ read_liberty -corner min_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00 already exists.
+Reading timing library for the 'min_tt_025C_5v00' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz'…
++ read_liberty -corner min_tt_025C_5v00 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__tt_025C_5v00.lib.gz line 17, library gf180mcu_fd_io__tt_025C_5v00 already exists.
+Reading timing models for corner max_ss_125C_4v50…
+Reading timing library for the 'max_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner max_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50 already exists.
+Reading timing library for the 'max_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner max_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_io__ss_125C_4v50 already exists.
+Reading timing models for corner nom_ss_125C_4v50…
+Reading timing library for the 'nom_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz'…
++ read_liberty -corner nom_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_4v50 already exists.
+Reading timing library for the 'nom_ss_125C_4v50' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz'…
++ read_liberty -corner nom_ss_125C_4v50 /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz
+[WARNING STA-1140] /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_io/lib/gf180mcu_fd_io__ss_125C_4v50.lib.gz line 17, library gf180mcu_fd_io__ss_125C_4v50 already exists.
+Reading OpenROAD database at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/28-openroad-globalplacement/top_level.odb'…
++ read_db /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/28-openroad-globalplacement/top_level.odb
++ read_current_sdc 
+Reading design constraints file at '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc'…
++ read_sdc /foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/constraint.sdc
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ set_propagated_clock _70ca0a49cf550000_p_Clock _90ce0a49cf550000_p_Clock
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Sun Dec 27 19:11:31 2026
+###############################################################################
+current_design top_level
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name system_clock -period 100.0000 [get_ports {CLK_IN}]
+set_clock_uncertainty 0.5000 system_clock
+set_propagated_clock [get_clocks {system_clock}]
+create_clock -name signal_clock -period 4000.0000 [get_ports {RX_IN_P}]
+set_propagated_clock [get_clocks {signal_clock}]
+set_clock_groups -name asynchronous_clock -asynchronous \
+ -group [get_clocks {signal_clock}]\
+ -group [get_clocks {system_clock}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_N}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {RX_IN_P}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IN}]
+set_input_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IN}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {BPF_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {CLK_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO0_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {GPIO1_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_BPF}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {IN_SCHMITT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {JUNCTION}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {NRST_IN_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {OTA_IN_M}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SCL_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {SDA_SL}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_CS}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_IE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OE}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_OUT}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PD}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV0}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PDRV1}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_PU}]
+set_output_delay 20.0000 -clock [get_clocks {system_clock}] -add_delay [get_ports {TRIG_OUT_SL}]
+###############################################################################
+# Environment
+###############################################################################
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 3.5000 [current_design]
+set_max_capacitance 0.0790 [get_ports {BPF_OUT}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {CLK_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO0_SL}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_CS}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_IE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OE}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_OUT}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PD}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_PU}]
+set_max_capacitance 0.0790 [get_ports {GPIO1_SL}]
+set_max_capacitance 0.0790 [get_ports {IN_BPF}]
+set_max_capacitance 0.0790 [get_ports {IN_SCHMITT}]
+set_max_capacitance 0.0790 [get_ports {JUNCTION}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PD}]
+set_max_capacitance 0.0790 [get_ports {NRST_IN_PU}]
+set_max_capacitance 0.0790 [get_ports {OTA_IN_M}]
+set_max_capacitance 0.0790 [get_ports {SCL_PD}]
+set_max_capacitance 0.0790 [get_ports {SCL_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_CS}]
+set_max_capacitance 0.0790 [get_ports {SDA_IE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OE}]
+set_max_capacitance 0.0790 [get_ports {SDA_OUT}]
+set_max_capacitance 0.0790 [get_ports {SDA_PD}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {SDA_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {SDA_PU}]
+set_max_capacitance 0.0790 [get_ports {SDA_SL}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_CS}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_IE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OE}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_OUT}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PD}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV0}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PDRV1}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_PU}]
+set_max_capacitance 0.0790 [get_ports {TRIG_OUT_SL}]
+%OL_END_REPORT
+[INFO RSZ-0027] Inserted 5 gf180mcu_fd_sc_mcu7t5v0__buf_1 input buffers.
+[INFO RSZ-0028] Inserted 17 gf180mcu_fd_sc_mcu7t5v0__buf_1 output buffers.
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      2814
+       10 |     +0.0% |       0 |       0 |             0 |      2804
+       20 |     +0.0% |       0 |       0 |             0 |      2794
+       30 |     +0.0% |       0 |       0 |             0 |      2784
+       40 |     +0.0% |       0 |       0 |             0 |      2774
+       50 |     +0.0% |       0 |       0 |             0 |      2764
+       60 |     +0.0% |       0 |       0 |             0 |      2754
+       70 |     +0.0% |       0 |       1 |             1 |      2744
+       80 |     +0.1% |       1 |       2 |             2 |      2734
+       90 |     +0.1% |       1 |       2 |             2 |      2724
+      100 |     +0.1% |       1 |       2 |             2 |      2714
+      110 |     +0.1% |       1 |       2 |             2 |      2704
+      120 |     +0.1% |       1 |       2 |             2 |      2694
+      130 |     +0.1% |       1 |       2 |             2 |      2684
+      140 |     +0.1% |       1 |       2 |             2 |      2674
+      150 |     +0.1% |       1 |       2 |             2 |      2664
+      160 |     +0.1% |       1 |       2 |             2 |      2654
+      170 |     +0.1% |       1 |       2 |             2 |      2644
+      180 |     +0.1% |       1 |       2 |             2 |      2634
+      190 |     +0.1% |       1 |       2 |             2 |      2624
+      200 |     +0.1% |       1 |       2 |             2 |      2614
+      210 |     +0.1% |       1 |       2 |             2 |      2604
+      220 |     +0.1% |       1 |       2 |             2 |      2594
+      230 |     +0.1% |       1 |       2 |             2 |      2584
+      240 |     +0.1% |       1 |       2 |             2 |      2574
+      250 |     +0.1% |       1 |       2 |             2 |      2564
+      260 |     +0.1% |       1 |       2 |             2 |      2554
+      270 |     +0.1% |       1 |       2 |             2 |      2544
+      280 |     +0.1% |       1 |       2 |             2 |      2534
+      290 |     +0.1% |       1 |       2 |             2 |      2524
+      300 |     +0.1% |       1 |       2 |             2 |      2514
+      310 |     +0.1% |       1 |       2 |             2 |      2504
+      320 |     +0.1% |       1 |       2 |             2 |      2494
+      330 |     +0.1% |       1 |       2 |             2 |      2484
+      340 |     +0.1% |       1 |       2 |             2 |      2474
+      350 |     +0.1% |       1 |       2 |             2 |      2464
+      360 |     +0.1% |       1 |       2 |             2 |      2454
+      370 |     +0.1% |       1 |       2 |             2 |      2444
+      380 |     +0.1% |       1 |       2 |             2 |      2434
+      390 |     +0.1% |       1 |       2 |             2 |      2424
+      400 |     +0.1% |       1 |       2 |             2 |      2414
+      410 |     +0.1% |       1 |       2 |             2 |      2404
+      420 |     +0.1% |       1 |       2 |             2 |      2394
+      430 |     +0.1% |       1 |       2 |             2 |      2384
+      440 |     +0.1% |       1 |       2 |             2 |      2374
+      450 |     +0.1% |       1 |       2 |             2 |      2364
+      460 |     +0.1% |       1 |       2 |             2 |      2354
+      470 |     +0.1% |       1 |       2 |             2 |      2344
+      480 |     +0.1% |       1 |       2 |             2 |      2334
+      490 |     +0.1% |       1 |       2 |             2 |      2324
+      500 |     +0.1% |       1 |       2 |             2 |      2314
+      510 |     +0.1% |       1 |       2 |             2 |      2304
+      520 |     +0.1% |       1 |       2 |             2 |      2294
+      530 |     +0.1% |       1 |       2 |             2 |      2284
+      540 |     +0.1% |       1 |       2 |             2 |      2274
+      550 |     +0.1% |       1 |       2 |             2 |      2264
+      560 |     +0.1% |       1 |       2 |             2 |      2254
+      570 |     +0.1% |       1 |       4 |             3 |      2244
+      580 |     +0.1% |       1 |       4 |             3 |      2234
+      590 |     +0.1% |       1 |       4 |             3 |      2224
+      600 |     +0.1% |       1 |       4 |             3 |      2214
+      610 |     +0.1% |       1 |       4 |             3 |      2204
+      620 |     +0.1% |       1 |       4 |             3 |      2194
+      630 |     +0.1% |       1 |       4 |             3 |      2184
+      640 |     +0.1% |       1 |       4 |             3 |      2174
+      650 |     +0.1% |       1 |       4 |             3 |      2164
+      660 |     +0.1% |       1 |       4 |             3 |      2154
+      670 |     +0.1% |       1 |       4 |             3 |      2144
+      680 |     +0.1% |       1 |       4 |             3 |      2134
+      690 |     +0.1% |       1 |       4 |             3 |      2124
+      700 |     +0.1% |       1 |       4 |             3 |      2114
+      710 |     +0.1% |       1 |       4 |             3 |      2104
+      720 |     +0.1% |       1 |       4 |             3 |      2094
+      730 |     +0.1% |       1 |       4 |             3 |      2084
+      740 |     +0.1% |       1 |       4 |             3 |      2074
+      750 |     +0.1% |       1 |       4 |             3 |      2064
+      760 |     +0.1% |       1 |       4 |             3 |      2054
+      770 |     +0.1% |       1 |       4 |             3 |      2044
+      780 |     +0.1% |       1 |       4 |             3 |      2034
+      790 |     +0.1% |       1 |       4 |             3 |      2024
+      800 |     +0.1% |       1 |       4 |             3 |      2014
+      810 |     +0.1% |       1 |       4 |             3 |      2004
+      820 |     +0.1% |       1 |       4 |             3 |      1994
+      830 |     +0.1% |       1 |       4 |             3 |      1984
+      840 |     +0.1% |       1 |       4 |             3 |      1974
+      850 |     +0.1% |       1 |       4 |             3 |      1964
+      860 |     +0.1% |       1 |       4 |             3 |      1954
+      870 |     +0.1% |       1 |       4 |             3 |      1944
+      880 |     +0.1% |       1 |       4 |             3 |      1934
+      890 |     +0.1% |       1 |       4 |             3 |      1924
+      900 |     +0.1% |       1 |       4 |             3 |      1914
+      910 |     +0.1% |       1 |       4 |             3 |      1904
+      920 |     +0.1% |       1 |       4 |             3 |      1894
+      930 |     +0.1% |       1 |       4 |             3 |      1884
+      940 |     +0.1% |       1 |       5 |             4 |      1874
+      950 |     +0.1% |       1 |       5 |             4 |      1864
+      960 |     +0.1% |       1 |       5 |             4 |      1854
+      970 |     +0.1% |       1 |       5 |             4 |      1844
+      980 |     +0.1% |       1 |       5 |             4 |      1834
+      990 |     +0.1% |       1 |       5 |             4 |      1824
+     1000 |     +0.1% |       1 |       5 |             4 |      1814
+     1010 |     +0.1% |       1 |       5 |             4 |      1804
+     1020 |     +0.1% |       1 |       5 |             4 |      1794
+     1030 |     +0.1% |       1 |       5 |             4 |      1784
+     1040 |     +0.1% |       1 |       5 |             4 |      1774
+     1050 |     +0.2% |       1 |       7 |             6 |      1764
+     1060 |     +0.2% |       1 |       7 |             6 |      1754
+     1070 |     +0.2% |       1 |       7 |             6 |      1744
+     1080 |     +0.2% |       1 |       7 |             6 |      1734
+     1090 |     +0.2% |       1 |       7 |             6 |      1724
+     1100 |     +0.2% |       1 |       7 |             6 |      1714
+     1110 |     +0.2% |       1 |       7 |             6 |      1704
+     1120 |     +0.2% |       1 |       7 |             6 |      1694
+     1130 |     +0.2% |       1 |       7 |             6 |      1684
+     1140 |     +0.2% |       1 |       7 |             6 |      1674
+     1150 |     +0.2% |       1 |       7 |             6 |      1664
+     1160 |     +0.2% |       1 |       7 |             6 |      1654
+     1170 |     +0.2% |       1 |       7 |             6 |      1644
+     1180 |     +0.2% |       1 |       7 |             6 |      1634
+     1190 |     +0.2% |       1 |       7 |             6 |      1624
+     1200 |     +0.2% |       1 |       7 |             6 |      1614
+     1210 |     +0.2% |       1 |       7 |             6 |      1604
+     1220 |     +0.2% |       1 |       7 |             6 |      1594
+     1230 |     +0.2% |       1 |       7 |             6 |      1584
+     1240 |     +0.2% |       1 |       7 |             6 |      1574
+     1250 |     +0.2% |       1 |       8 |             7 |      1564
+     1260 |     +0.2% |       1 |       8 |             7 |      1554
+     1270 |     +0.2% |       1 |       8 |             7 |      1544
+     1280 |     +0.2% |       1 |       8 |             7 |      1534
+     1290 |     +0.2% |       1 |       8 |             7 |      1524
+     1300 |     +0.2% |       1 |       8 |             7 |      1514
+     1310 |     +0.2% |       1 |       8 |             7 |      1504
+     1320 |     +0.2% |       1 |       8 |             7 |      1494
+     1330 |     +0.2% |       1 |       8 |             7 |      1484
+     1340 |     +0.2% |       1 |       8 |             7 |      1474
+     1350 |     +0.2% |       1 |       8 |             7 |      1464
+     1360 |     +0.2% |       1 |       8 |             7 |      1454
+     1370 |     +0.2% |       1 |       8 |             7 |      1444
+     1380 |     +0.2% |       1 |       8 |             7 |      1434
+     1390 |     +0.2% |       1 |       8 |             7 |      1424
+     1400 |     +0.2% |       1 |       8 |             7 |      1414
+     1410 |     +0.2% |       1 |       8 |             7 |      1404
+     1420 |     +0.2% |       1 |       9 |             8 |      1394
+     1430 |     +0.2% |       2 |      11 |            10 |      1384
+     1440 |     +0.2% |       2 |      11 |            10 |      1374
+     1450 |     +0.2% |       2 |      11 |            10 |      1364
+     1460 |     +0.2% |       2 |      11 |            10 |      1354
+     1470 |     +0.2% |       2 |      11 |            10 |      1344
+     1480 |     +0.2% |       2 |      11 |            10 |      1334
+     1490 |     +0.2% |       2 |      11 |            10 |      1324
+     1500 |     +0.2% |       2 |      11 |            10 |      1314
+     1510 |     +0.2% |       2 |      11 |            10 |      1304
+     1520 |     +0.2% |       2 |      11 |            10 |      1294
+     1530 |     +0.2% |       2 |      11 |            10 |      1284
+     1540 |     +0.3% |       2 |      13 |            12 |      1274
+     1550 |     +0.3% |       2 |      13 |            12 |      1264
+     1560 |     +0.3% |       2 |      13 |            12 |      1254
+     1570 |     +0.3% |       2 |      13 |            12 |      1244
+     1580 |     +0.3% |       2 |      13 |            12 |      1234
+     1590 |     +0.3% |       2 |      13 |            12 |      1224
+     1600 |     +0.3% |       2 |      14 |            13 |      1214
+     1610 |     +0.3% |       2 |      14 |            13 |      1204
+     1620 |     +0.3% |       2 |      14 |            13 |      1194
+     1630 |     +0.3% |       2 |      14 |            13 |      1184
+     1640 |     +0.3% |       2 |      14 |            13 |      1174
+     1650 |     +0.3% |       2 |      17 |            15 |      1164
+     1660 |     +0.3% |       2 |      17 |            15 |      1154
+     1670 |     +0.3% |       2 |      17 |            15 |      1144
+     1680 |     +0.3% |       2 |      17 |            15 |      1134
+     1690 |     +0.3% |       2 |      17 |            15 |      1124
+     1700 |     +0.4% |       2 |      18 |            16 |      1114
+     1710 |     +0.4% |       2 |      18 |            16 |      1104
+     1720 |     +0.4% |       2 |      18 |            16 |      1094
+     1730 |     +0.4% |       2 |      18 |            16 |      1084
+     1740 |     +0.4% |       2 |      18 |            16 |      1074
+     1750 |     +0.4% |       2 |      18 |            16 |      1064
+     1760 |     +0.4% |       2 |      18 |            16 |      1054
+     1770 |     +0.4% |       2 |      18 |            16 |      1044
+     1780 |     +0.4% |       2 |      18 |            16 |      1034
+     1790 |     +0.4% |       2 |      20 |            17 |      1024
+     1800 |     +0.5% |       2 |      21 |            18 |      1014
+     1810 |     +0.5% |       2 |      21 |            18 |      1004
+     1820 |     +0.5% |       2 |      22 |            19 |       994
+     1830 |     +0.5% |       2 |      22 |            19 |       984
+     1840 |     +0.5% |       2 |      22 |            19 |       974
+     1850 |     +0.5% |       2 |      23 |            20 |       964
+     1860 |     +0.5% |       2 |      23 |            20 |       954
+     1870 |     +0.5% |       2 |      23 |            20 |       944
+     1880 |     +0.5% |       2 |      23 |            20 |       934
+     1890 |     +0.5% |       2 |      23 |            20 |       924
+     1900 |     +0.5% |       2 |      23 |            20 |       914
+     1910 |     +0.5% |       2 |      23 |            20 |       904
+     1920 |     +0.5% |       2 |      23 |            20 |       894
+     1930 |     +0.5% |       2 |      23 |            20 |       884
+     1940 |     +0.5% |       2 |      23 |            20 |       874
+     1950 |     +0.5% |       2 |      23 |            20 |       864
+     1960 |     +0.5% |       2 |      23 |            20 |       854
+     1970 |     +0.5% |       2 |      23 |            20 |       844
+     1980 |     +0.5% |       2 |      23 |            20 |       834
+     1990 |     +0.5% |       2 |      23 |            20 |       824
+     2000 |     +0.5% |       2 |      23 |            20 |       814
+     2010 |     +0.6% |       2 |      24 |            21 |       804
+     2020 |     +0.6% |       2 |      24 |            21 |       794
+     2030 |     +0.6% |       2 |      24 |            21 |       784
+     2040 |     +0.6% |       2 |      24 |            21 |       774
+     2050 |     +0.6% |       2 |      24 |            21 |       764
+     2060 |     +0.6% |       3 |      25 |            22 |       754
+     2070 |     +0.6% |       3 |      25 |            22 |       744
+     2080 |     +0.7% |       4 |      26 |            23 |       734
+     2090 |     +0.8% |       8 |      30 |            27 |       724
+     2100 |     +0.8% |       8 |      30 |            27 |       714
+     2110 |     +0.8% |       8 |      31 |            28 |       704
+     2120 |     +0.8% |       8 |      31 |            28 |       694
+     2130 |     +0.8% |       8 |      31 |            28 |       684
+     2140 |     +0.8% |       8 |      31 |            28 |       674
+     2150 |     +0.8% |       8 |      31 |            28 |       664
+     2160 |     +0.8% |       8 |      31 |            28 |       654
+     2170 |     +0.8% |       8 |      31 |            28 |       644
+     2180 |     +0.8% |       8 |      31 |            28 |       634
+     2190 |     +0.8% |       8 |      31 |            28 |       624
+     2200 |     +0.8% |       8 |      31 |            28 |       614
+     2210 |     +0.8% |       8 |      31 |            28 |       604
+     2220 |     +0.9% |       8 |      32 |            29 |       594
+     2230 |     +0.9% |       8 |      32 |            29 |       584
+     2240 |     +0.9% |       8 |      32 |            29 |       574
+     2250 |     +0.9% |       8 |      33 |            30 |       564
+     2260 |     +0.9% |       8 |      33 |            30 |       554
+     2270 |     +0.9% |       8 |      33 |            30 |       544
+     2280 |     +1.0% |       9 |      35 |            32 |       534
+     2290 |     +1.0% |       9 |      36 |            33 |       524
+     2300 |     +1.0% |       9 |      36 |            33 |       514
+     2310 |     +1.0% |       9 |      36 |            33 |       504
+     2320 |     +1.2% |      14 |      41 |            38 |       494
+     2330 |     +1.2% |      15 |      43 |            40 |       484
+     2340 |     +1.3% |      16 |      44 |            41 |       474
+     2350 |     +1.6% |      24 |      52 |            49 |       464
+     2360 |     +1.6% |      24 |      52 |            49 |       454
+     2370 |     +1.6% |      24 |      52 |            49 |       444
+     2380 |     +1.6% |      24 |      52 |            49 |       434
+     2390 |     +1.6% |      24 |      52 |            49 |       424
+     2400 |     +1.6% |      24 |      52 |            49 |       414
+     2410 |     +1.6% |      24 |      52 |            49 |       404
+     2420 |     +1.6% |      24 |      52 |            49 |       394
+     2430 |     +1.6% |      24 |      52 |            49 |       384
+     2440 |     +1.6% |      24 |      52 |            49 |       374
+     2450 |     +1.6% |      24 |      52 |            49 |       364
+     2460 |     +1.6% |      24 |      52 |            49 |       354
+     2470 |     +1.6% |      24 |      52 |            49 |       344
+     2480 |     +1.6% |      24 |      52 |            49 |       334
+     2490 |     +1.6% |      24 |      52 |            49 |       324
+     2500 |     +1.6% |      24 |      52 |            49 |       314
+     2510 |     +1.6% |      24 |      52 |            49 |       304
+     2520 |     +1.6% |      24 |      52 |            49 |       294
+     2530 |     +1.6% |      24 |      52 |            49 |       284
+     2540 |     +1.6% |      24 |      52 |            49 |       274
+     2550 |     +1.6% |      24 |      52 |            49 |       264
+     2560 |     +1.6% |      24 |      52 |            49 |       254
+     2570 |     +1.6% |      24 |      52 |            49 |       244
+     2580 |     +1.6% |      24 |      52 |            49 |       234
+     2590 |     +1.6% |      24 |      52 |            49 |       224
+     2600 |     +1.6% |      24 |      52 |            49 |       214
+     2610 |     +1.6% |      24 |      52 |            49 |       204
+     2620 |     +1.6% |      24 |      52 |            49 |       194
+     2630 |     +1.6% |      24 |      52 |            49 |       184
+     2640 |     +1.6% |      24 |      52 |            49 |       174
+     2650 |     +1.6% |      24 |      52 |            49 |       164
+     2660 |     +1.6% |      24 |      52 |            49 |       154
+     2670 |     +1.6% |      24 |      52 |            49 |       144
+     2680 |     +1.6% |      24 |      52 |            49 |       134
+     2690 |     +1.6% |      24 |      52 |            49 |       124
+     2700 |     +1.6% |      24 |      52 |            49 |       114
+     2710 |     +1.6% |      24 |      52 |            49 |       104
+     2720 |     +1.6% |      24 |      52 |            49 |        94
+     2730 |     +1.6% |      24 |      52 |            49 |        84
+     2740 |     +1.6% |      24 |      52 |            49 |        74
+     2750 |     +1.6% |      24 |      52 |            49 |        64
+     2760 |     +1.6% |      24 |      52 |            49 |        54
+     2770 |     +1.6% |      24 |      52 |            49 |        44
+     2780 |     +1.6% |      24 |      52 |            49 |        34
+     2790 |     +1.6% |      24 |      52 |            49 |        24
+     2800 |     +1.6% |      24 |      52 |            49 |        14
+     2810 |     +1.6% |      24 |      52 |            49 |         4
+    final |     +1.6% |      24 |      52 |            49 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 49 slew violations.
+[INFO RSZ-0036] Found 2 capacitance violations.
+[INFO RSZ-0039] Resized 24 instances.
+[INFO RSZ-0038] Inserted 52 buffers in 49 nets.
+[INFO RSZ-0504] Runtime: 1.30s
+[INFO RSZ-0042] Inserted 11 tie gf180mcu_fd_sc_mcu7t5v0__tiel instances.
+[INFO RSZ-0042] Inserted 14 tie gf180mcu_fd_sc_mcu7t5v0__tieh instances.
++ detailed_placement -max_displacement  500 100 
+[INFO DPL-0006] Core area: 637486.08 um^2
+[INFO DPL-0007] Movable instances area: 66608.95 um^2
+[INFO DPL-0008] Fixed instances area within core: 20656.83 um^2
+[INFO DPL-0009] Utilization: 13.7%
+[INFO DPL-0005] Diamond search max displacement: +/- 892 sites horizontally, +/- 25 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-892 sites, +/-25 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 7557 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        211 |        57 |       154
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.04s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                2827
+total displacement       9872.3 u
+average displacement        1.3 u
+max displacement           13.8 u
+original HPWL          172604.4 u
+legalized HPWL         176179.0 u
+delta HPWL                    2 %
+
+[INFO DPL-0020] Mirrored 1250 instances
+[INFO DPL-0021] HPWL before          176179.0 u
+[INFO DPL-0022] HPWL after           173034.1 u
+[INFO DPL-0023] HPWL delta               -1.8 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 396 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Endcap cell                             550    2414.72
+  Tap cell                               4155   18242.11
+  Tie cell                                 25     219.52
+  Buffer                                  338    4706.51
+  Timing Repair Buffer                     74    1663.96
+  Inverter                                143    1255.65
+  Sequential cell                         405   25782.62
+  Multi-Input combinational cell         1867   32980.68
+  Total                                  7557   87265.79
+Writing OpenROAD database to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/32-openroad-repairdesignpostgpl/top_level.odb'…
+Writing netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/32-openroad-repairdesignpostgpl/top_level.nl.v'…
+Writing powered netlist to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/32-openroad-repairdesignpostgpl/top_level.pnl.v'…
+Writing layout to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/32-openroad-repairdesignpostgpl/top_level.def'…
+Writing timing constraints to '/foss/designs/acoustic-ranger-dvl-processor/layout/digital/top_level_single_verilog/runs/RUN_2026-12-27_19-11-08/32-openroad-repairdesignpostgpl/top_level.sdc'…

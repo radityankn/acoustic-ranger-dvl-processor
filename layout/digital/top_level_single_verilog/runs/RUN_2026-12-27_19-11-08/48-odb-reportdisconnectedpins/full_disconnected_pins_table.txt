@@ -1,0 +1,53 @@
+┏━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃ Macro/Instance ┃ Power Pins ┃ Disconnected ┃ Signal Pins    ┃ Disconnected ┃
+┡━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ top_level      │ VDD        │              │ CLK_IN         │ BPF_OUT      │
+│                │ VSS        │              │ CLK_IN_PD      │ IN_BPF       │
+│                │            │              │ CLK_IN_PU      │ IN_SCHMITT   │
+│                │            │              │ GPIO0_CS       │ JUNCTION     │
+│                │            │              │ GPIO0_IE       │ OTA_IN_M     │
+│                │            │              │ GPIO0_IN       │ RX_IN_N      │
+│                │            │              │ GPIO0_OE       │ TRIG_OUT_IN  │
+│                │            │              │ GPIO0_OUT      │              │
+│                │            │              │ GPIO0_PD       │              │
+│                │            │              │ GPIO0_PDRV0    │              │
+│                │            │              │ GPIO0_PDRV1    │              │
+│                │            │              │ GPIO0_PU       │              │
+│                │            │              │ GPIO0_SL       │              │
+│                │            │              │ GPIO1_CS       │              │
+│                │            │              │ GPIO1_IE       │              │
+│                │            │              │ GPIO1_IN       │              │
+│                │            │              │ GPIO1_OE       │              │
+│                │            │              │ GPIO1_OUT      │              │
+│                │            │              │ GPIO1_PD       │              │
+│                │            │              │ GPIO1_PDRV0    │              │
+│                │            │              │ GPIO1_PDRV1    │              │
+│                │            │              │ GPIO1_PU       │              │
+│                │            │              │ GPIO1_SL       │              │
+│                │            │              │ NRST_IN        │              │
+│                │            │              │ NRST_IN_PD     │              │
+│                │            │              │ NRST_IN_PU     │              │
+│                │            │              │ RX_IN_P        │              │
+│                │            │              │ SCL            │              │
+│                │            │              │ SCL_PD         │              │
+│                │            │              │ SCL_PU         │              │
+│                │            │              │ SDA_CS         │              │
+│                │            │              │ SDA_IE         │              │
+│                │            │              │ SDA_IN         │              │
+│                │            │              │ SDA_OE         │              │
+│                │            │              │ SDA_OUT        │              │
+│                │            │              │ SDA_PD         │              │
+│                │            │              │ SDA_PDRV0      │              │
+│                │            │              │ SDA_PDRV1      │              │
+│                │            │              │ SDA_PU         │              │
+│                │            │              │ SDA_SL         │              │
+│                │            │              │ TRIG_OUT_CS    │              │
+│                │            │              │ TRIG_OUT_IE    │              │
+│                │            │              │ TRIG_OUT_OE    │              │
+│                │            │              │ TRIG_OUT_OUT   │              │
+│                │            │              │ TRIG_OUT_PD    │              │
+│                │            │              │ TRIG_OUT_PDRV0 │              │
+│                │            │              │ TRIG_OUT_PDRV1 │              │
+│                │            │              │ TRIG_OUT_PU    │              │
+│                │            │              │ TRIG_OUT_SL    │              │
+└────────────────┴────────────┴──────────────┴────────────────┴──────────────┘

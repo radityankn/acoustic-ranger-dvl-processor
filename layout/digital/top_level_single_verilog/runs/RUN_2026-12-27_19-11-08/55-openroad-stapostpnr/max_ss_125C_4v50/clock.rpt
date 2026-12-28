@@ -1,0 +1,93 @@
+Clock: system_clock
+Sources: CLK_IN 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 100.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+system_clock        100.000000    0.000000 50.000000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock system_clock
+rise -> rise
+    min     max
+0.000000 0.000000 source latency
+1.866271         network latency _4973_/CLK
+        21.285980 network latency _4777_/CLK
+---------------
+1.866271 21.285980 latency
+        19.419708 skew
+
+rise -> fall
+    min     max
+0.000000 0.000000 source latency
+21.255228         network latency _4792_/CLK
+        21.262428 network latency _4777_/CLK
+---------------
+21.255228 21.262428 latency
+        0.007201 skew
+
+fall -> fall
+    min     max
+0.000000 0.000000 source latency
+1.937810         network latency _4973_/CLK
+        2.079098 network latency _4906_/CLK
+---------------
+1.937810 2.079098 latency
+        0.141288 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+system_clock period_min = 21.54 fmax = 46.43
+Clock: signal_clock
+Sources: RX_IN_P 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 4000.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+signal_clock        4000.000000    0.0000002000.000000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock signal_clock
+rise -> rise
+    min     max
+0.000000 0.000000 source latency
+1.279212         network latency _4792_/CLK
+        1.285980 network latency _4777_/CLK
+---------------
+1.279212 1.285980 latency
+        0.006768 skew
+
+fall -> fall
+    min     max
+0.000000 0.000000 source latency
+1.255330         network latency _4792_/CLK
+        1.262379 network latency _4777_/CLK
+---------------
+1.255330 1.262379 latency
+        0.007049 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+signal_clock period_min = 11.26 fmax = 88.78
